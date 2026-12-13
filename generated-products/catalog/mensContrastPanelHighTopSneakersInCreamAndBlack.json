@@ -1,0 +1,279 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "mensContrastPanelHighTopSneakersInCreamAndBlack",
+  "styleCode": "DEMO-FTW-0002",
+  "colourSku": "DEMO-FTW-0002-CRMBLK",
+  "name": "Contrast Panel High Top Sneakers In Cream And Black",
+  "category": {
+    "department": "Men",
+    "major": "Shoes",
+    "category": "Sneakers",
+    "subcategory": "High-Top Sneakers"
+  },
+  "colour": {
+    "name": "Cream / Black",
+    "code": "CRMBLK",
+    "swatchImage": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_c01.webp"
+  },
+  "price": {
+    "amount": 390,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A high-top canvas sneaker distinguished by a sculpted black contrast panel and tonal stitching. The cream upper, ribbed rubber toe cap and substantial sole balance familiar court influences with a graphic, contemporary silhouette. Finished with flat laces, silver-tone eyelets and a heel pull tab.",
+  "details": {
+    "Colour": "Cream / Black",
+    "Composition [Outer]": "100% Cotton Canvas",
+    "Composition [Lining]": "100% Cotton",
+    "Composition [Outsole]": "100% Rubber",
+    "Closure": "Lace-up",
+    "Toe Shape": "Round Toe",
+    "Hardware": "Silver-tone eyelets",
+    "Construction": "Contrast panel with visible topstitching, ribbed rubber toe cap and heel pull tab",
+    "Sole Height": "3.5 cm",
+    "Made in": "Vietnam",
+    "Fit": "Regular fit",
+    "Model [Wears]": "EU 42 (illustrative reference only)",
+    "Model [Height]": "182 cm (illustrative reference only)",
+    "SKU": "DEMO-FTW-0002-CRMBLK"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "fit": "Regular fit",
+    "availableSizes": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "note": "Illustrative portfolio size range. Measurements and fit have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "39",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-CRMBLK-39",
+      "colourCode": "CRMBLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "40",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-CRMBLK-40",
+      "colourCode": "CRMBLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "41",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-CRMBLK-41",
+      "colourCode": "CRMBLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "42",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-CRMBLK-42",
+      "colourCode": "CRMBLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "43",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-CRMBLK-43",
+      "colourCode": "CRMBLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-CRMBLK-44",
+      "colourCode": "CRMBLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "45",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-CRMBLK-45",
+      "colourCode": "CRMBLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-CRMBLK-46",
+      "colourCode": "CRMBLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Remove loose dirt using a soft brush.",
+    "Spot-clean the canvas with a lightly dampened cloth.",
+    "Air dry away from direct heat.",
+    "Do not machine wash."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a01.webp",
+    "hoverImage": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a07.webp",
+    "generationMethod": "Built-in image generation; 13 independently generated images, not crops from the reference collage.",
+    "qualityNote": "Concept imagery may exhibit small construction differences between independently generated views."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product side profile",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a01.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — Product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product three-quarter view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a02.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — Product three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product front view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a03.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — Product front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a04.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — Product rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Outsole view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a05.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — Outsole view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Canvas, stitching and eyelet detail",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a06.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — Canvas, stitching and eyelet detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a07.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — Model front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model side view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a08.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — Model side view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a09.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a10.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — Model three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model seated",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a11.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — Model seated",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a12.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "On-foot detail",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a13.webp",
+      "alt": "Contrast Panel High Top Sneakers In Cream And Black — On-foot detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInCreamAndBlack_a01.webp"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "status": "PORTFOLIO_DEMO",
+  "countBasis": "One style-colour equals one catalogue product. Size variants are excluded.",
+  "targetStyleCount": 41,
+  "targetProductCount": 82,
+  "targetGalleryImages": 1066,
+  "targetSwatchImages": 82,
+  "targetTotalImages": 1148,
+  "categories": [
+    {
+      "name": "Outerwear",
+      "target": 16,
+      "subcategories": [
+        {
+          "name": "Trench Coat",
+          "target": 4
+        },
+        {
+          "name": "Single Coat",
+          "target": 2
+        },
+        {
+          "name": "Parka",
+          "target": 2
+        },
+        {
+          "name": "Anorak",
+          "target": 4
+        },
+        {
+          "name": "Vest",
+          "target": 4
+        }
+      ]
+    },
+    {
+      "name": "Tops",
+      "target": 6,
+      "subcategories": [
+        {
+          "name": "Sleeveless",
+          "target": 2
+        },
+        {
+          "name": "Blouse",
+          "target": 2
+        },
+        {
+          "name": "Knit Vest",
+          "target": 2
+        }
+      ]
+    },
+    {
+      "name": "Bottoms",
+      "target": 14,
+      "subcategories": [
+        {
+          "name": "Wide Pants",
+          "target": 2
+        },
+        {
+          "name": "Jogger",
+          "target": 2
+        },
+        {
+          "name": "Wide Denim",
+          "target": 2
+        },
+        {
+          "name": "Skinny",
+          "target": 4
+        },
+        {
+          "name": "Mini Skirt",
+          "target": 2
+        },
+        {
+          "name": "Midi Skirt",
+          "target": 2
+        }
+      ]
+    },
+    {
+      "name": "Dresses",
+      "target": 4,
+      "subcategories": [
+        {
+          "name": "Jumpsuit",
+          "target": 4
+        }
+      ]
+    },
+    {
+      "name": "Shoes",
+      "target": 22,
+      "subcategories": [
+        {
+          "name": "Low-Top Sneakers",
+          "target": 4
+        },
+        {
+          "name": "High-Top Sneakers",
+          "target": 4
+        },
+        {
+          "name": "Running Sneakers",
+          "target": 4
+        },
+        {
+          "name": "Derby / Oxford",
+          "target": 4
+        },
+        {
+          "name": "Pumps",
+          "target": 4
+        },
+        {
+          "name": "Long Boots",
+          "target": 2
+        }
+      ]
+    },
+    {
+      "name": "Bags",
+      "target": 6,
+      "subcategories": [
+        {
+          "name": "Crossbody",
+          "target": 2
+        },
+        {
+          "name": "Backpack",
+          "target": 4
+        }
+      ]
+    },
+    {
+      "name": "Accessories",
+      "target": 14,
+      "subcategories": [
+        {
+          "name": "Bucket Hat",
+          "target": 4
+        },
+        {
+          "name": "Belt",
+          "target": 4
+        },
+        {
+          "name": "Muffler",
+          "target": 2
+        },
+        {
+          "name": "Gloves",
+          "target": 4
+        }
+      ]
+    }
+  ],
+  "completedProductKeys": [
+    "mensSculptedMeshRunnerSneakersInCreamAndTaupe",
+    "mensContrastPanelHighTopSneakersInCreamAndBlack"
+  ],
+  "completedProductCount": 2,
+  "remainingProductCount": 80
+}
