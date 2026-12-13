@@ -1,0 +1,277 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "mensSculptedMeshRunnerSneakersInCreamAndTaupe",
+  "styleCode": "DEMO-FTW-0001",
+  "colourSku": "DEMO-FTW-0001-CRMTP",
+  "name": "Sculpted Mesh Runner Sneakers In Cream And Taupe",
+  "category": {
+    "department": "Men",
+    "major": "Shoes",
+    "category": "Sneakers",
+    "subcategory": "Running-inspired Sneakers"
+  },
+  "colour": {
+    "name": "Cream / Taupe",
+    "code": "CRMTP",
+    "swatchImage": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_c01.webp"
+  },
+  "price": {
+    "amount": 490,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A contemporary runner featuring a layered cream mesh upper with contrasting taupe suede panels. Defined by its sculptural sole, oversized looped laces and gum tread outsole, the silhouette brings together athletic references and a modern, understated aesthetic.",
+  "details": {
+    "Colour": "Cream / Taupe",
+    "Composition [Outer]": "60% Polyester | 40% Suede Leather",
+    "Composition [Lining]": "100% Polyester",
+    "Composition [Outsole]": "100% Rubber",
+    "Composition [Midsole]": "EVA",
+    "Closure": "Lace-up",
+    "Toe Shape": "Round Toe",
+    "Sole Height": "4.5 cm",
+    "Made in": "Vietnam",
+    "Fit": "Regular fit",
+    "Model [Wears]": "EU 42 (illustrative reference only)",
+    "Model [Height]": "185 cm (illustrative reference only)",
+    "SKU": "DEMO-FTW-0001-CRMTP"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "fit": "Regular fit",
+    "availableSizes": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "note": "Illustrative portfolio size range. Measurements and fit have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "39",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-CRMTP-39",
+      "colourCode": "CRMTP",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "40",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-CRMTP-40",
+      "colourCode": "CRMTP",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "41",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-CRMTP-41",
+      "colourCode": "CRMTP",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "42",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-CRMTP-42",
+      "colourCode": "CRMTP",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "43",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-CRMTP-43",
+      "colourCode": "CRMTP",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-CRMTP-44",
+      "colourCode": "CRMTP",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "45",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-CRMTP-45",
+      "colourCode": "CRMTP",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-CRMTP-46",
+      "colourCode": "CRMTP",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Brush gently with a soft dry brush.",
+    "Wipe the mesh with a lightly dampened cloth; avoid soaking the suede panels.",
+    "Air dry away from direct heat.",
+    "Do not machine wash."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a01.webp",
+    "hoverImage": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a07.webp",
+    "generationMethod": "Built-in image generation; 13 independently generated images, not crops from the reference collage."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product side profile",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a01.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — Product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product three-quarter view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a02.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — Product three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product front view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a03.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — Product front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a04.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — Product rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Outsole view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a05.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — Outsole view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Material and loop-lace detail",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a06.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — Material and loop-lace detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a07.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — Model front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model side view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a08.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — Model side view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a09.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a10.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — Model three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model seated",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a11.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — Model seated",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a12.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "On-foot detail",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a13.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Cream And Taupe — On-foot detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInCreamAndTaupe_a01.webp"
+  }
+}
