@@ -111,7 +111,8 @@
     "primaryImage": "images/generated-products/accessories/accLeatherGlovesInDarkBrown_a01.webp",
     "hoverImage": "images/generated-products/accessories/accLeatherGlovesInDarkBrown_a07.webp",
     "generationMethod": "Built-in image generation; 13 independently generated images, not crops from the reference collage.",
-    "qualityNote": "AI-generated concept photographs may show small differences in leather texture, seam position, cuff appearance and fit between views."
+    "qualityNote": "AI-generated concept photographs may show small differences in leather texture, seam position, cuff appearance and fit between views.",
+    "modelStyling": "Youthful contemporary editorial: original fictional clean-shaven slender adult model, boxy charcoal work jacket, ivory knit, relaxed indigo denim and pale warm-grey studio backdrop."
   },
   "images": [
     {
@@ -198,9 +199,9 @@
     {
       "position": 10,
       "role": "MODEL_WEAR",
-      "view": "Model holding coat lapels",
+      "view": "Model touching jacket front",
       "path": "images/generated-products/accessories/accLeatherGlovesInDarkBrown_a10.webp",
-      "alt": "Leather Gloves In Dark Brown — Model holding coat lapels",
+      "alt": "Leather Gloves In Dark Brown — Model touching jacket front",
       "width": 700,
       "height": 880
     },
