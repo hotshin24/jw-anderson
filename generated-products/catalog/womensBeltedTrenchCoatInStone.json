@@ -1,0 +1,307 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "womensBeltedTrenchCoatInStone",
+  "styleCode": "DEMO-OUT-0001",
+  "colourSku": "DEMO-OUT-0001-STNE",
+  "name": "Belted Trench Coat In Stone",
+  "category": {
+    "department": "Women",
+    "major": "Outerwear",
+    "category": "Trench Coat",
+    "subcategory": "Belted Trench Coat"
+  },
+  "colour": {
+    "name": "Stone",
+    "code": "STNE",
+    "swatchImage": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_c01.webp"
+  },
+  "price": {
+    "amount": 1090,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A longline trench coat in stone cotton gabardine, shaped with a relaxed raglan shoulder and a gently flared silhouette. The double-breasted front features an asymmetric storm flap, pronounced collar and dark horn-effect buttons. A self-fabric belt with rectangular buckle defines the waist, while adjustable cuff straps, shoulder epaulettes and angled welt pockets reference classic outerwear construction. Designed to be worn cinched or open over everyday layers.",
+  "details": {
+    "Colour": "Stone",
+    "Composition [Outer]": "100% Cotton",
+    "Composition [Lining]": "100% Cupro",
+    "Fabric": "Matte cotton gabardine",
+    "Silhouette": "Relaxed mid-calf A-line silhouette",
+    "Neckline": "Wide pointed collar and lapels",
+    "Closure": "Double-breasted button fastening",
+    "Sleeves": "Long raglan sleeves with adjustable buckled cuffs",
+    "Shoulders": "Buttoned epaulettes",
+    "Waist": "Removable self-fabric belt with rectangular buckle and belt loops",
+    "Pockets": "Two angled front welt pockets",
+    "Back": "Storm yoke and centre-back vent",
+    "Hardware": "Dark horn-effect buttons and dark rectangular buckles",
+    "Fit": "Relaxed fit with adjustable waist; designed for layering",
+    "Length [Size UK 10]": "115 cm, centre back",
+    "Made in": "Portugal",
+    "Model [Height]": "178 cm (illustrative reference only)",
+    "Model [Wears]": "UK 10 (illustrative reference only)",
+    "SKU": "DEMO-OUT-0001-STNE"
+  },
+  "sizeGuide": {
+    "system": "UK",
+    "availableSizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "measurements": [
+      {
+        "size": "6",
+        "garmentChestCm": 104,
+        "garmentWaistCm": 104,
+        "garmentHipCm": 118,
+        "centreBackLengthCm": 113,
+        "sleeveFromCentreBackCm": 81,
+        "euEquivalent": "34",
+        "usEquivalent": "2"
+      },
+      {
+        "size": "8",
+        "garmentChestCm": 108,
+        "garmentWaistCm": 108,
+        "garmentHipCm": 122,
+        "centreBackLengthCm": 114,
+        "sleeveFromCentreBackCm": 82,
+        "euEquivalent": "36",
+        "usEquivalent": "4"
+      },
+      {
+        "size": "10",
+        "garmentChestCm": 112,
+        "garmentWaistCm": 112,
+        "garmentHipCm": 126,
+        "centreBackLengthCm": 115,
+        "sleeveFromCentreBackCm": 83,
+        "euEquivalent": "38",
+        "usEquivalent": "6"
+      },
+      {
+        "size": "12",
+        "garmentChestCm": 116,
+        "garmentWaistCm": 116,
+        "garmentHipCm": 130,
+        "centreBackLengthCm": 116,
+        "sleeveFromCentreBackCm": 84,
+        "euEquivalent": "40",
+        "usEquivalent": "8"
+      },
+      {
+        "size": "14",
+        "garmentChestCm": 120,
+        "garmentWaistCm": 120,
+        "garmentHipCm": 134,
+        "centreBackLengthCm": 117,
+        "sleeveFromCentreBackCm": 85,
+        "euEquivalent": "42",
+        "usEquivalent": "10"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Measure a similar relaxed-fitting coat laid flat and double the chest, waist and hip widths. Fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "6",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0001-STNE-06",
+      "colourCode": "STNE",
+      "priceAmount": 1090,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "8",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0001-STNE-08",
+      "colourCode": "STNE",
+      "priceAmount": 1090,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "10",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0001-STNE-10",
+      "colourCode": "STNE",
+      "priceAmount": 1090,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "12",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0001-STNE-12",
+      "colourCode": "STNE",
+      "priceAmount": 1090,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "14",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0001-STNE-14",
+      "colourCode": "STNE",
+      "priceAmount": 1090,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Professional dry clean only.",
+    "Do not bleach or tumble dry.",
+    "Cool iron on reverse with a pressing cloth.",
+    "Remove the belt before cleaning and store on a broad hanger.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a01.webp",
+    "hoverImage": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a07.webp",
+    "generationMethod": "Built-in image generation; 13 independently generated photographs, not crops from a collage.",
+    "qualityNote": "AI-generated concept photographs may show small differences in button count or position, seam structure, fabric texture and fit between views.",
+    "modelStyling": "Youthful contemporary editorial: original fictional adult woman with short chestnut bob, natural expression, ivory knit, black wide-leg tailoring and chunky black derbies in pale warm-grey studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a01.webp",
+      "alt": "Belted Trench Coat In Stone — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a02.webp",
+      "alt": "Belted Trench Coat In Stone — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a03.webp",
+      "alt": "Belted Trench Coat In Stone — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Collar, storm flap and epaulette detail",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a04.webp",
+      "alt": "Belted Trench Coat In Stone — Collar, storm flap and epaulette detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Waist belt, button and welt pocket detail",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a05.webp",
+      "alt": "Belted Trench Coat In Stone — Waist belt, button and welt pocket detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Buckle cuff and stitching detail",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a06.webp",
+      "alt": "Belted Trench Coat In Stone — Buckle cuff and stitching detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, front view",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a07.webp",
+      "alt": "Belted Trench Coat In Stone — Model wearing coat, front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, three-quarter view",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a08.webp",
+      "alt": "Belted Trench Coat In Stone — Model wearing coat, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, rear view",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a09.webp",
+      "alt": "Belted Trench Coat In Stone — Model wearing coat, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, side profile",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a10.webp",
+      "alt": "Belted Trench Coat In Stone — Model wearing coat, side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking, belted coat",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a11.webp",
+      "alt": "Belted Trench Coat In Stone — Model walking, belted coat",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat open",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a12.webp",
+      "alt": "Belted Trench Coat In Stone — Model wearing coat open",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, upper-body and belt detail",
+      "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a13.webp",
+      "alt": "Belted Trench Coat In Stone — Model wearing coat, upper-body and belt detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/outerwear/womensBeltedTrenchCoatInStone_a01.webp"
+  }
+}
