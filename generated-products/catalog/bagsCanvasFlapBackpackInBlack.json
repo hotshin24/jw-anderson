@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "bagsCanvasFlapBackpackInBlack",
+  "styleCode": "DEMO-BAG-0001",
+  "colourSku": "DEMO-BAG-0001-BLK",
+  "name": "Canvas Flap Backpack In Black",
+  "category": {
+    "department": "Unisex",
+    "major": "Bags",
+    "category": "Backpacks",
+    "subcategory": "Backpacks"
+  },
+  "colour": {
+    "name": "Black",
+    "code": "BLK",
+    "swatchImage": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_c01.webp"
+  },
+  "price": {
+    "amount": 590,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A softly structured backpack crafted in matte black canvas with a rounded front flap and a leather buckle fastening. A drawstring opening, two generous exterior flap pockets and a lined compartment with an internal zip pocket offer practical organisation. Finished with a top handle and adjustable shoulder straps, the silhouette pairs utilitarian detailing with understated everyday styling.",
+  "details": {
+    "Colour": "Black",
+    "Composition [Outer]": "100% Cotton Canvas",
+    "Composition [Trim]": "100% Leather",
+    "Composition [Lining]": "100% Cotton",
+    "Composition [Straps]": "Polyester Webbing",
+    "Hardware": "Silver-tone metal",
+    "Closure": "Drawstring opening with buckle-fastened flap",
+    "Exterior": "Two front flap pockets",
+    "Interior": "One main compartment and one zip pocket",
+    "Carry Options": "Adjustable padded shoulder straps and top carry handle",
+    "Dimensions [H x W x D]": "42 x 31 x 15 cm",
+    "Shoulder Strap Length": "45–85 cm, adjustable",
+    "Top Handle Drop": "8 cm",
+    "Made in": "Vietnam",
+    "Model [Height]": "185 cm (illustrative reference only)",
+    "SKU": "DEMO-BAG-0001-BLK"
+  },
+  "sizeGuide": {
+    "system": "ONE_SIZE",
+    "availableSizes": [
+      "One Size"
+    ],
+    "dimensions": {
+      "heightCm": 42,
+      "widthCm": 31,
+      "depthCm": 15
+    },
+    "note": "Illustrative portfolio dimensions. Capacity, fit and measurements have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "One Size",
+      "sizeSystem": "ONE_SIZE",
+      "sku": "DEMO-BAG-0001-BLK-OS",
+      "colourCode": "BLK",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Remove surface dirt with a soft brush.",
+    "Spot-clean the canvas with a damp cloth. Avoid soaking the leather trim.",
+    "Air dry away from direct heat.",
+    "Store in a breathable dust bag. Do not machine wash."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a01.webp",
+    "hoverImage": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a07.webp",
+    "generationMethod": "Built-in image generation; 13 independently generated images, not crops from the reference collage.",
+    "qualityNote": "AI-generated concept photographs may show minor differences in folds, proportions and hardware between views."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product front view",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a01.webp",
+      "alt": "Canvas Flap Backpack In Black — Product front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product three-quarter view",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a02.webp",
+      "alt": "Canvas Flap Backpack In Black — Product three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product side profile",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a03.webp",
+      "alt": "Canvas Flap Backpack In Black — Product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear view",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a04.webp",
+      "alt": "Canvas Flap Backpack In Black — Product rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Open main compartment and interior zip pocket",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a05.webp",
+      "alt": "Canvas Flap Backpack In Black — Open main compartment and interior zip pocket",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Canvas and buckle detail",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a06.webp",
+      "alt": "Canvas Flap Backpack In Black — Canvas and buckle detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model rear three-quarter view",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a07.webp",
+      "alt": "Canvas Flap Backpack In Black — Model rear three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a08.webp",
+      "alt": "Canvas Flap Backpack In Black — Model side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a09.webp",
+      "alt": "Canvas Flap Backpack In Black — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model front three-quarter, one-shoulder carry",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a10.webp",
+      "alt": "Canvas Flap Backpack In Black — Model front three-quarter, one-shoulder carry",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model seated",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a11.webp",
+      "alt": "Canvas Flap Backpack In Black — Model seated",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a12.webp",
+      "alt": "Canvas Flap Backpack In Black — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Backpack worn close-up",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a13.webp",
+      "alt": "Canvas Flap Backpack In Black — Backpack worn close-up",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/bags/bagsCanvasFlapBackpackInBlack_a01.webp"
+  }
+}
