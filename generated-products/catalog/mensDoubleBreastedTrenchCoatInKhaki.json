@@ -1,0 +1,307 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "careInstructions": [
+    "Professional dry clean only.",
+    "Do not bleach or tumble dry.",
+    "Cool iron on reverse with a pressing cloth.",
+    "Remove the belt before cleaning and store on a broad hanger.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "productKey": "mensDoubleBreastedTrenchCoatInKhaki",
+  "styleCode": "DEMO-OUT-0002",
+  "colourSku": "DEMO-OUT-0002-KHK",
+  "name": "Double-Breasted Trench Coat In Khaki",
+  "category": {
+    "department": "Men",
+    "major": "Outerwear",
+    "category": "Trench Coat",
+    "subcategory": "Double-Breasted Trench Coat"
+  },
+  "colour": {
+    "name": "Khaki",
+    "code": "KHK",
+    "swatchImage": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_c01.webp"
+  },
+  "price": {
+    "amount": 1190,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A longline double-breasted trench coat in muted olive khaki, cut from structured cotton gabardine for a relaxed, straight silhouette. Wide notched lapels, raglan sleeves and an asymmetric storm flap lend a softened architectural shape, while the removable belt and buckled cuffs define the proportions. Finished with dark horn-effect buttons, angled welt pockets and a rear storm yoke. Wear belted over lightweight knitwear or open over tailored trousers.",
+  "details": {
+    "Colour": "Khaki",
+    "Composition [Outer]": "100% Cotton",
+    "Composition [Lining]": "100% Cupro",
+    "Fabric": "Matte cotton gabardine",
+    "Silhouette": "Relaxed straight mid-calf silhouette",
+    "Neckline": "Wide notched lapels and pointed collar",
+    "Closure": "Six-button double-breasted fastening",
+    "Sleeves": "Long raglan sleeves with adjustable buckled cuffs",
+    "Shoulders": "Buttoned epaulettes",
+    "Waist": "Removable self-fabric belt with dark rectangular buckle and belt loops",
+    "Pockets": "Two angled front welt pockets",
+    "Back": "Storm yoke and centre-back vent",
+    "Hardware": "Dark horn-effect buttons and rectangular buckles",
+    "Fit": "Relaxed fit, designed for layering; adjustable waist",
+    "Length [Size EU 48]": "120 cm, centre back",
+    "Made in": "Portugal",
+    "Model [Height]": "186 cm (illustrative reference only)",
+    "Model [Wears]": "EU 48 (illustrative reference only)",
+    "SKU": "DEMO-OUT-0002-KHK"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "availableSizes": [
+      "44",
+      "46",
+      "48",
+      "50",
+      "52"
+    ],
+    "measurements": [
+      {
+        "size": "44",
+        "garmentChestCm": 110,
+        "garmentWaistCm": 108,
+        "garmentHipCm": 114,
+        "centreBackLengthCm": 118,
+        "sleeveFromCentreBackCm": 84,
+        "ukEquivalent": "34",
+        "usEquivalent": "34"
+      },
+      {
+        "size": "46",
+        "garmentChestCm": 114,
+        "garmentWaistCm": 112,
+        "garmentHipCm": 118,
+        "centreBackLengthCm": 119,
+        "sleeveFromCentreBackCm": 85,
+        "ukEquivalent": "36",
+        "usEquivalent": "36"
+      },
+      {
+        "size": "48",
+        "garmentChestCm": 118,
+        "garmentWaistCm": 116,
+        "garmentHipCm": 122,
+        "centreBackLengthCm": 120,
+        "sleeveFromCentreBackCm": 86,
+        "ukEquivalent": "38",
+        "usEquivalent": "38"
+      },
+      {
+        "size": "50",
+        "garmentChestCm": 122,
+        "garmentWaistCm": 120,
+        "garmentHipCm": 126,
+        "centreBackLengthCm": 121,
+        "sleeveFromCentreBackCm": 87,
+        "ukEquivalent": "40",
+        "usEquivalent": "40"
+      },
+      {
+        "size": "52",
+        "garmentChestCm": 126,
+        "garmentWaistCm": 124,
+        "garmentHipCm": 130,
+        "centreBackLengthCm": 122,
+        "sleeveFromCentreBackCm": 88,
+        "ukEquivalent": "42",
+        "usEquivalent": "42"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Compare a similar relaxed-fitting coat laid flat and double chest, waist and hip widths. Fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0002-KHK-44",
+      "colourCode": "KHK",
+      "priceAmount": 1190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0002-KHK-46",
+      "colourCode": "KHK",
+      "priceAmount": 1190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "48",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0002-KHK-48",
+      "colourCode": "KHK",
+      "priceAmount": 1190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "50",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0002-KHK-50",
+      "colourCode": "KHK",
+      "priceAmount": 1190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "52",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0002-KHK-52",
+      "colourCode": "KHK",
+      "priceAmount": 1190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a01.webp",
+    "hoverImage": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a07.webp",
+    "generationMethod": "Built-in image generation: individually generated original product and wearing views using approved master images. No collage cropping; one targeted button consistency revision for a12.",
+    "qualityNote": "AI-generated concept photographs may show minor differences in seam position, button appearance, fabric texture and garment drape between views.",
+    "modelStyling": "Same fictional adult male model with tousled brown hair, ivory fine-gauge crew-neck knit, charcoal straight-leg tailored trousers, black leather derbies and warm pale-grey studio background."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a01.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a02.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a03.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Collar, storm flap and epaulette detail",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a04.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Collar, storm flap and epaulette detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Waist belt, button and welt pocket detail",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a05.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Waist belt, button and welt pocket detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Buckle cuff and stitching detail",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a06.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Buckle cuff and stitching detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, front view",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a07.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Model wearing coat, front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, three-quarter view",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a08.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Model wearing coat, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, rear view",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a09.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Model wearing coat, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, side profile",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a10.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Model wearing coat, side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking, belted coat",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a11.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Model walking, belted coat",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat open",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a12.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Model wearing coat open",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, upper-body and belt detail",
+      "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a13.webp",
+      "alt": "Double-Breasted Trench Coat In Khaki — Model wearing coat, upper-body and belt detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/outerwear/mensDoubleBreastedTrenchCoatInKhaki_a01.webp"
+  }
+}
