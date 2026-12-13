@@ -1,0 +1,240 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "accDenimBucketHatInIndigo",
+  "styleCode": "DEMO-ACC-0001",
+  "colourSku": "DEMO-ACC-0001-IND",
+  "name": "Denim Bucket Hat In Indigo",
+  "category": {
+    "department": "Unisex",
+    "major": "Accessories",
+    "category": "Hats",
+    "subcategory": "Bucket Hats"
+  },
+  "colour": {
+    "name": "Indigo",
+    "code": "IND",
+    "swatchImage": "images/generated-products/accessories/accDenimBucketHatInIndigo_c01.webp"
+  },
+  "price": {
+    "amount": 190,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A softly structured bucket hat crafted from washed indigo cotton denim. Defined by a slightly tapered crown and a gently sloping brim with concentric contrast topstitching, it brings a tactile, utilitarian finish to everyday styling. A cream cotton lining completes the design.",
+  "details": {
+    "Colour": "Indigo",
+    "Composition [Outer]": "100% Cotton Denim",
+    "Composition [Lining]": "100% Cotton",
+    "Finish": "Washed denim with subtle tonal variation",
+    "Construction": "Tapered crown, flat top and downward-sloping brim",
+    "Stitching": "Golden-brown contrast topstitching",
+    "Brim Width": "5.5 cm",
+    "Crown Height": "9 cm",
+    "Fit": "Regular fit",
+    "Made in": "Vietnam",
+    "Model [Wears]": "M (illustrative reference only)",
+    "SKU": "DEMO-ACC-0001-IND"
+  },
+  "sizeGuide": {
+    "system": "INT",
+    "availableSizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "measurements": [
+      {
+        "size": "S",
+        "headCircumferenceCm": 56
+      },
+      {
+        "size": "M",
+        "headCircumferenceCm": 58
+      },
+      {
+        "size": "L",
+        "headCircumferenceCm": 60
+      }
+    ],
+    "note": "Illustrative portfolio dimensions. Measure around the head where the hat will sit. Fit and measurements have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "S",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0001-IND-S",
+      "colourCode": "IND",
+      "priceAmount": 190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "M",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0001-IND-M",
+      "colourCode": "IND",
+      "priceAmount": 190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "L",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0001-IND-L",
+      "colourCode": "IND",
+      "priceAmount": 190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Spot-clean gently with cold water and a soft cloth.",
+    "Wash darker denim separately if hand washing is necessary.",
+    "Avoid bleach and tumble drying.",
+    "Reshape while damp and air dry in the shade."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/accessories/accDenimBucketHatInIndigo_a01.webp",
+    "hoverImage": "images/generated-products/accessories/accDenimBucketHatInIndigo_a07.webp",
+    "generationMethod": "Built-in image generation; 13 independently generated images, not crops from the reference collage.",
+    "qualityNote": "AI-generated concept photographs may show small differences in folds, shade and stitch spacing between independently generated views."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product front view",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a01.webp",
+      "alt": "Denim Bucket Hat In Indigo — Product front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product three-quarter view",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a02.webp",
+      "alt": "Denim Bucket Hat In Indigo — Product three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product side profile",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a03.webp",
+      "alt": "Denim Bucket Hat In Indigo — Product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Direct overhead crown and brim view",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a04.webp",
+      "alt": "Denim Bucket Hat In Indigo — Direct overhead crown and brim view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Interior and cotton lining view",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a05.webp",
+      "alt": "Denim Bucket Hat In Indigo — Interior and cotton lining view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Denim weave and contrast stitching detail",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a06.webp",
+      "alt": "Denim Bucket Hat In Indigo — Denim weave and contrast stitching detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front portrait",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a07.webp",
+      "alt": "Denim Bucket Hat In Indigo — Model front portrait",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a08.webp",
+      "alt": "Denim Bucket Hat In Indigo — Model side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear portrait",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a09.webp",
+      "alt": "Denim Bucket Hat In Indigo — Model rear portrait",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter portrait",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a10.webp",
+      "alt": "Denim Bucket Hat In Indigo — Model three-quarter portrait",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model seated",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a11.webp",
+      "alt": "Denim Bucket Hat In Indigo — Model seated",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a12.webp",
+      "alt": "Denim Bucket Hat In Indigo — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Hat worn close-up",
+      "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_a13.webp",
+      "alt": "Denim Bucket Hat In Indigo — Hat worn close-up",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/accessories/accDenimBucketHatInIndigo_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/accessories/accDenimBucketHatInIndigo_a01.webp"
+  }
+}
