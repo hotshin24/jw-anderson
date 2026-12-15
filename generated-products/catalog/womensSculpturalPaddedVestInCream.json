@@ -1,0 +1,308 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Gentle cold wash on a delicate cycle.",
+    "Close zip before washing.",
+    "Do not bleach, tumble dry or iron.",
+    "Dry flat, reshape while damp.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "productKey": "womensSculpturalPaddedVestInCream",
+  "styleCode": "DEMO-OUT-0008",
+  "colourSku": "DEMO-OUT-0008-CRM",
+  "name": "Sculptural Padded Vest In Cream",
+  "category": {
+    "department": "Women",
+    "major": "Outerwear",
+    "category": "Vest",
+    "subcategory": "Sculptural Padded Vest"
+  },
+  "colour": {
+    "name": "Cream",
+    "code": "CRM",
+    "swatchImage": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_c01.webp"
+  },
+  "price": {
+    "amount": 520,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A sculptural padded vest in a soft cream cotton-nylon blend, cut to a cropped, boxy profile with softly extended shoulders. Three horizontal quilting seams create broad padded channels, while a high stand collar and concealed centre-front zip emphasise the clean geometry of the silhouette. Slanted welt pockets, tonal bound armholes and a gently curved hem complete a refined layering piece designed to be worn with fine-knit separates and relaxed tailoring.",
+  "details": {
+    "Colour": "Cream",
+    "Composition [Outer]": "65% Cotton, 35% Polyamide",
+    "Lining": "100% Polyester",
+    "Padding": "100% Polyester",
+    "Fabric": "Matte cotton-nylon plain weave",
+    "Silhouette": "Cropped boxy padded silhouette",
+    "Collar": "High padded stand collar",
+    "Closure": "Full-length concealed centre-front zip under cream placket",
+    "Shoulders": "Softly extended shoulder line",
+    "Armholes": "Tonal bound sleeveless armholes",
+    "Pockets": "Two slanted welt pockets",
+    "Quilting": "Three horizontal stitch lines form four broad padded channels",
+    "Back": "Clean horizontal quilting across back",
+    "Hem": "Gently curved bound hem",
+    "Fit": "Relaxed fit; intended for layering",
+    "Length [Size UK 10]": "54 cm, centre back excluding collar",
+    "Made in": "Portugal",
+    "Model [Height]": "178 cm (illustrative reference only)",
+    "Model [Wears]": "UK 10 (illustrative reference only)",
+    "SKU": "DEMO-OUT-0008-CRM"
+  },
+  "sizeGuide": {
+    "system": "UK",
+    "availableSizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "measurements": [
+      {
+        "size": "6",
+        "garmentChestCm": 108,
+        "garmentWaistCm": 106,
+        "garmentHipCm": 104,
+        "centreBackLengthCm": 52,
+        "shoulderWidthCm": 45,
+        "euEquivalent": "34",
+        "usEquivalent": "2"
+      },
+      {
+        "size": "8",
+        "garmentChestCm": 112,
+        "garmentWaistCm": 110,
+        "garmentHipCm": 108,
+        "centreBackLengthCm": 53,
+        "shoulderWidthCm": 46,
+        "euEquivalent": "36",
+        "usEquivalent": "4"
+      },
+      {
+        "size": "10",
+        "garmentChestCm": 116,
+        "garmentWaistCm": 114,
+        "garmentHipCm": 112,
+        "centreBackLengthCm": 54,
+        "shoulderWidthCm": 47,
+        "euEquivalent": "38",
+        "usEquivalent": "6"
+      },
+      {
+        "size": "12",
+        "garmentChestCm": 120,
+        "garmentWaistCm": 118,
+        "garmentHipCm": 116,
+        "centreBackLengthCm": 55,
+        "shoulderWidthCm": 48,
+        "euEquivalent": "40",
+        "usEquivalent": "8"
+      },
+      {
+        "size": "14",
+        "garmentChestCm": 124,
+        "garmentWaistCm": 122,
+        "garmentHipCm": 120,
+        "centreBackLengthCm": 56,
+        "shoulderWidthCm": 49,
+        "euEquivalent": "42",
+        "usEquivalent": "10"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Compare a similar padded vest laid flat and double the chest, waist and lower hem widths. Centre-back length excludes collar. Fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "6",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0008-CRM-06",
+      "colourCode": "CRM",
+      "priceAmount": 520,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "8",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0008-CRM-08",
+      "colourCode": "CRM",
+      "priceAmount": 520,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "10",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0008-CRM-10",
+      "colourCode": "CRM",
+      "priceAmount": 520,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "12",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0008-CRM-12",
+      "colourCode": "CRM",
+      "priceAmount": 520,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "14",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0008-CRM-14",
+      "colourCode": "CRM",
+      "priceAmount": 520,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a01.webp",
+    "hoverImage": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a07.webp",
+    "generationMethod": "Built-in image generation: 13 individual original photographs, guided by the product master and model anchor. Separate files, not crops of a collage.",
+    "qualityNote": "AI-generated concept photographs may show minor differences in seam position, hardware appearance, fabric texture and garment drape between views and colourways.",
+    "modelStyling": "Original fictional adult female editorial model with dark espresso blunt bob, charcoal fine-gauge knit, charcoal wide tailored trousers and black chunky leather derby shoes on a warm pale-grey studio backdrop."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a01.webp",
+      "alt": "Sculptural Padded Vest In Cream — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a02.webp",
+      "alt": "Sculptural Padded Vest In Cream — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a03.webp",
+      "alt": "Sculptural Padded Vest In Cream — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Padded stand collar and concealed zip placket detail",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a04.webp",
+      "alt": "Sculptural Padded Vest In Cream — Padded stand collar and concealed zip placket detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Slanted welt pocket and curved bound hem detail",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a05.webp",
+      "alt": "Sculptural Padded Vest In Cream — Slanted welt pocket and curved bound hem detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Bound armhole and quilted shell detail",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a06.webp",
+      "alt": "Sculptural Padded Vest In Cream — Bound armhole and quilted shell detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing vest, front view",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a07.webp",
+      "alt": "Sculptural Padded Vest In Cream — Model wearing vest, front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing vest, three-quarter view",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a08.webp",
+      "alt": "Sculptural Padded Vest In Cream — Model wearing vest, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing vest, rear view",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a09.webp",
+      "alt": "Sculptural Padded Vest In Cream — Model wearing vest, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing vest, side profile",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a10.webp",
+      "alt": "Sculptural Padded Vest In Cream — Model wearing vest, side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in vest",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a11.webp",
+      "alt": "Sculptural Padded Vest In Cream — Model walking in vest",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing vest, open zip",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a12.webp",
+      "alt": "Sculptural Padded Vest In Cream — Model wearing vest, open zip",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing vest, upper-body portrait",
+      "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a13.webp",
+      "alt": "Sculptural Padded Vest In Cream — Model wearing vest, upper-body portrait",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/outerwear/womensSculpturalPaddedVestInCream_a01.webp"
+  }
+}
