@@ -1,0 +1,307 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Gentle cold wash on a delicate cycle.",
+    "Do not bleach or tumble dry.",
+    "Line dry away from direct heat.",
+    "Do not iron; close zip before cleaning.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "productKey": "womensSculpturalZipAnorakInSageGreen",
+  "styleCode": "DEMO-OUT-0006",
+  "colourSku": "DEMO-OUT-0006-SGE",
+  "name": "Sculptural Zip Anorak In Sage Green",
+  "category": {
+    "department": "Women",
+    "major": "Outerwear",
+    "category": "Anorak",
+    "subcategory": "Sculptural Zip Anorak"
+  },
+  "colour": {
+    "name": "Sage Green",
+    "code": "SGE",
+    "swatchImage": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_c01.webp"
+  },
+  "price": {
+    "amount": 650,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A cropped anorak in muted sage green technical nylon, cut with a sculptural cocoon silhouette. The deep integrated hood, exposed full-length black zip and softly curved sleeves balance practical detailing with refined proportion. Two discreet slanted welt pockets sit above the gathered hem, while the dropped shoulder and elasticated cuffs bring soft volume to the shape. The grey-green tone brings a subtle colour accent to relaxed tailoring and lightweight layers.",
+  "details": {
+    "Colour": "Sage Green",
+    "Composition [Outer]": "100% Polyamide",
+    "Lining": "Unlined",
+    "Fabric": "Matte lightweight washed technical nylon",
+    "Silhouette": "Cropped, boxy cocoon silhouette",
+    "Hood": "Integrated structured three-panel hood",
+    "Closure": "Exposed full-length centre-front black zip",
+    "Sleeves": "Curved long sleeves with narrow elasticated cuffs",
+    "Shoulders": "Dropped shoulders",
+    "Pockets": "Two slanted welt pockets",
+    "Back": "Clean back with minimal panel seams",
+    "Hem": "Broad lightly elasticated hem band",
+    "Hardware": "Dark charcoal-black zip teeth and pull; matching sage green zipper tape",
+    "Fit": "Relaxed fit; designed for layering",
+    "Length [Size UK 10]": "56 cm, centre back",
+    "Made in": "Portugal",
+    "Model [Height]": "178 cm (illustrative reference only)",
+    "Model [Wears]": "UK 10 (illustrative reference only)",
+    "SKU": "DEMO-OUT-0006-SGE"
+  },
+  "sizeGuide": {
+    "system": "UK",
+    "availableSizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "measurements": [
+      {
+        "size": "6",
+        "garmentChestCm": 112,
+        "garmentWaistCm": 106,
+        "garmentHipCm": 100,
+        "centreBackLengthCm": 54,
+        "sleeveFromCentreBackCm": 78,
+        "euEquivalent": "34",
+        "usEquivalent": "2"
+      },
+      {
+        "size": "8",
+        "garmentChestCm": 116,
+        "garmentWaistCm": 110,
+        "garmentHipCm": 104,
+        "centreBackLengthCm": 55,
+        "sleeveFromCentreBackCm": 79,
+        "euEquivalent": "36",
+        "usEquivalent": "4"
+      },
+      {
+        "size": "10",
+        "garmentChestCm": 120,
+        "garmentWaistCm": 114,
+        "garmentHipCm": 108,
+        "centreBackLengthCm": 56,
+        "sleeveFromCentreBackCm": 80,
+        "euEquivalent": "38",
+        "usEquivalent": "6"
+      },
+      {
+        "size": "12",
+        "garmentChestCm": 124,
+        "garmentWaistCm": 118,
+        "garmentHipCm": 112,
+        "centreBackLengthCm": 57,
+        "sleeveFromCentreBackCm": 81,
+        "euEquivalent": "40",
+        "usEquivalent": "8"
+      },
+      {
+        "size": "14",
+        "garmentChestCm": 128,
+        "garmentWaistCm": 122,
+        "garmentHipCm": 116,
+        "centreBackLengthCm": 58,
+        "sleeveFromCentreBackCm": 82,
+        "euEquivalent": "42",
+        "usEquivalent": "10"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Compare a similar relaxed-fitting jacket laid flat and double the chest, waist and lower hem widths. Fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "6",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0006-SGE-06",
+      "colourCode": "SGE",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "8",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0006-SGE-08",
+      "colourCode": "SGE",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "10",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0006-SGE-10",
+      "colourCode": "SGE",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "12",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0006-SGE-12",
+      "colourCode": "SGE",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "14",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0006-SGE-14",
+      "colourCode": "SGE",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a01.webp",
+    "hoverImage": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a07.webp",
+    "generationMethod": "Built-in image generation: 13 individual Sage Green colourway edits of the original Black gallery, guided by the Sage Green product master. Separate files, not crops of a collage.",
+    "qualityNote": "AI-generated concept photographs may show minor differences in seam position, hardware appearance, fabric texture and garment drape between views and colourways.",
+    "modelStyling": "Same original fictional adult woman with short dark chestnut bob, ivory fine-gauge crew-neck knit, charcoal-grey wide tailored trousers and black chunky leather derby shoes, on a warm pale-grey studio backdrop; matched styling and compositions across colourways."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a01.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a02.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a03.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Hood and zip detail",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a04.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Hood and zip detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Slanted welt pocket and elasticated hem detail",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a05.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Slanted welt pocket and elasticated hem detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Elasticated cuff and nylon texture detail",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a06.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Elasticated cuff and nylon texture detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing anorak, front view",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a07.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Model wearing anorak, front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing anorak, three-quarter view",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a08.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Model wearing anorak, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing anorak, rear view",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a09.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Model wearing anorak, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing anorak, side profile",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a10.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Model wearing anorak, side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in anorak",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a11.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Model walking in anorak",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing anorak, open zip",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a12.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Model wearing anorak, open zip",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing anorak, hood raised",
+      "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a13.webp",
+      "alt": "Sculptural Zip Anorak In Sage Green — Model wearing anorak, hood raised",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/outerwear/womensSculpturalZipAnorakInSageGreen_a01.webp"
+  }
+}

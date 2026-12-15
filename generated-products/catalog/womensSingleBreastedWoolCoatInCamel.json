@@ -1,0 +1,307 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "productKey": "womensSingleBreastedWoolCoatInCamel",
+  "styleCode": "DEMO-OUT-0003",
+  "colourSku": "DEMO-OUT-0003-CML",
+  "name": "Single-Breasted Wool Coat In Camel",
+  "category": {
+    "department": "Women",
+    "major": "Outerwear",
+    "category": "Single Coat",
+    "subcategory": "Single-Breasted Wool Coat"
+  },
+  "colour": {
+    "name": "Camel",
+    "code": "CML",
+    "swatchImage": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_c01.webp"
+  },
+  "price": {
+    "amount": 1290,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A longline single-breasted coat in richly heathered camel wool and cashmere melton. The relaxed straight silhouette is shaped by softly rounded dropped shoulders and broad notched lapels, with three contrasting dark horn-effect buttons and generous rounded-corner patch pockets. Plain cuffs and a centre-back walking vent complete the understated design. Layer over ivory knitwear and tailored separates for a balanced winter look.",
+  "details": {
+    "Colour": "Camel",
+    "Composition [Outer]": "90% Wool, 10% Cashmere",
+    "Composition [Lining]": "100% Cupro",
+    "Fabric": "Brushed heather wool-cashmere melton",
+    "Silhouette": "Relaxed straight longline silhouette",
+    "Neckline": "Broad angular notched lapels",
+    "Closure": "Three-button single-breasted fastening",
+    "Sleeves": "Long sleeves with clean plain cuffs",
+    "Shoulders": "Softly rounded dropped shoulders",
+    "Pockets": "Two oversized rounded-corner front patch pockets",
+    "Back": "Centre-back seam and walking vent",
+    "Hardware": "Dark charcoal four-hole horn-effect buttons",
+    "Lining": "Full lining in dark cupro",
+    "Fit": "Relaxed fit; designed for layering",
+    "Length [Size UK 10]": "112 cm, centre back",
+    "Made in": "Portugal",
+    "Model [Height]": "178 cm (illustrative reference only)",
+    "Model [Wears]": "UK 10 (illustrative reference only)",
+    "SKU": "DEMO-OUT-0003-CML"
+  },
+  "sizeGuide": {
+    "system": "UK",
+    "availableSizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "measurements": [
+      {
+        "size": "6",
+        "garmentChestCm": 108,
+        "garmentWaistCm": 108,
+        "garmentHipCm": 112,
+        "centreBackLengthCm": 110,
+        "sleeveFromCentreBackCm": 80,
+        "euEquivalent": "34",
+        "usEquivalent": "2"
+      },
+      {
+        "size": "8",
+        "garmentChestCm": 112,
+        "garmentWaistCm": 112,
+        "garmentHipCm": 116,
+        "centreBackLengthCm": 111,
+        "sleeveFromCentreBackCm": 81,
+        "euEquivalent": "36",
+        "usEquivalent": "4"
+      },
+      {
+        "size": "10",
+        "garmentChestCm": 116,
+        "garmentWaistCm": 116,
+        "garmentHipCm": 120,
+        "centreBackLengthCm": 112,
+        "sleeveFromCentreBackCm": 82,
+        "euEquivalent": "38",
+        "usEquivalent": "6"
+      },
+      {
+        "size": "12",
+        "garmentChestCm": 120,
+        "garmentWaistCm": 120,
+        "garmentHipCm": 124,
+        "centreBackLengthCm": 113,
+        "sleeveFromCentreBackCm": 83,
+        "euEquivalent": "40",
+        "usEquivalent": "8"
+      },
+      {
+        "size": "14",
+        "garmentChestCm": 124,
+        "garmentWaistCm": 124,
+        "garmentHipCm": 128,
+        "centreBackLengthCm": 114,
+        "sleeveFromCentreBackCm": 84,
+        "euEquivalent": "42",
+        "usEquivalent": "10"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Compare a similar relaxed-fitting coat laid flat and double the chest, waist and hip widths. Fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "6",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0003-CML-06",
+      "colourCode": "CML",
+      "priceAmount": 1290,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "8",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0003-CML-08",
+      "colourCode": "CML",
+      "priceAmount": 1290,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "10",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0003-CML-10",
+      "colourCode": "CML",
+      "priceAmount": 1290,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "12",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0003-CML-12",
+      "colourCode": "CML",
+      "priceAmount": 1290,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "14",
+      "sizeSystem": "UK",
+      "sku": "DEMO-OUT-0003-CML-14",
+      "colourCode": "CML",
+      "priceAmount": 1290,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Professional dry clean only.",
+    "Do not wash, bleach or tumble dry.",
+    "Cool iron on reverse with a pressing cloth if necessary.",
+    "Air after wear and store on a broad hanger.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a01.webp",
+    "hoverImage": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a07.webp",
+    "generationMethod": "Built-in image generation: individually generated Camel colourway edits of 13 approved original Charcoal photographs, guided by the Camel product front master. Separate images, not crops of a collage.",
+    "qualityNote": "AI-generated concept photographs may show minor differences in seam position, button appearance, fabric texture and garment drape between views and colourways.",
+    "modelStyling": "Same original fictional adult female model with short dark chestnut bob, ivory crew-neck knit, black wide-leg tailoring, chunky black leather derbies and pale warm-grey studio background; matched styling across colourways."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a01.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a02.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a03.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Collar, notched lapel and shoulder detail",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a04.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Collar, notched lapel and shoulder detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Patch pocket, button and wool texture detail",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a05.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Patch pocket, button and wool texture detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Plain sleeve cuff and brushed wool detail",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a06.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Plain sleeve cuff and brushed wool detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, front view",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a07.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Model wearing coat, front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, three-quarter view",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a08.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Model wearing coat, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, rear view",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a09.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Model wearing coat, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, side profile",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a10.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Model wearing coat, side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking, buttoned coat",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a11.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Model walking, buttoned coat",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat open",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a12.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Model wearing coat open",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing coat, upper-body and patch pocket detail",
+      "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a13.webp",
+      "alt": "Single-Breasted Wool Coat In Camel — Model wearing coat, upper-body and patch pocket detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/outerwear/womensSingleBreastedWoolCoatInCamel_a01.webp"
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "productKey": "mensHalfZipTechnicalAnorakInBlack",
+  "styleCode": "DEMO-OUT-0005",
+  "colourSku": "DEMO-OUT-0005-BLK",
+  "name": "Half-Zip Technical Anorak In Black",
+  "category": {
+    "department": "Men",
+    "major": "Outerwear",
+    "category": "Anorak",
+    "subcategory": "Half-Zip Technical Anorak"
+  },
+  "colour": {
+    "name": "Black",
+    "code": "BLK",
+    "swatchImage": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_c01.webp"
+  },
+  "price": {
+    "amount": 590,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A cropped, generously proportioned pullover anorak in matte black technical nylon. The integrated three-panel hood and exposed half-zip sit above a single oversized front pouch, balancing practical detailing with a pared-back silhouette. Dropped shoulders, gathered cuffs and a softly elasticated hem define its sculptural volume. Layer over fine-gauge knitwear and relaxed tailoring for a modern utility look.",
+  "details": {
+    "Colour": "Black",
+    "Composition [Outer]": "100% Polyamide",
+    "Lining": "Unlined",
+    "Fabric": "Matte lightweight crinkled technical nylon",
+    "Silhouette": "Relaxed boxy upper-hip-length silhouette",
+    "Hood": "Integrated three-panel hood with matching drawcord",
+    "Closure": "Exposed centre-front half-zip fastening",
+    "Sleeves": "Long sleeves with gathered elasticated cuffs",
+    "Shoulders": "Dropped shoulders",
+    "Pockets": "One oversized flap pouch with side-entry hand openings",
+    "Back": "Horizontal shoulder yoke",
+    "Hem": "Elasticated straight hem",
+    "Hardware": "Tonal matte black zip and drawcord tips",
+    "Fit": "Relaxed fit, designed for layering",
+    "Length [Size EU 48]": "66 cm, centre back",
+    "Made in": "Portugal",
+    "Model [Height]": "186 cm (illustrative reference only)",
+    "Model [Wears]": "EU 48 (illustrative reference only)",
+    "SKU": "DEMO-OUT-0005-BLK"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "availableSizes": [
+      "44",
+      "46",
+      "48",
+      "50",
+      "52"
+    ],
+    "measurements": [
+      {
+        "size": "44",
+        "garmentChestCm": 120,
+        "garmentWaistCm": 120,
+        "garmentHipCm": 116,
+        "centreBackLengthCm": 64,
+        "sleeveFromCentreBackCm": 84,
+        "ukEquivalent": "34",
+        "usEquivalent": "34"
+      },
+      {
+        "size": "46",
+        "garmentChestCm": 124,
+        "garmentWaistCm": 124,
+        "garmentHipCm": 120,
+        "centreBackLengthCm": 65,
+        "sleeveFromCentreBackCm": 85,
+        "ukEquivalent": "36",
+        "usEquivalent": "36"
+      },
+      {
+        "size": "48",
+        "garmentChestCm": 128,
+        "garmentWaistCm": 128,
+        "garmentHipCm": 124,
+        "centreBackLengthCm": 66,
+        "sleeveFromCentreBackCm": 86,
+        "ukEquivalent": "38",
+        "usEquivalent": "38"
+      },
+      {
+        "size": "50",
+        "garmentChestCm": 132,
+        "garmentWaistCm": 132,
+        "garmentHipCm": 128,
+        "centreBackLengthCm": 67,
+        "sleeveFromCentreBackCm": 87,
+        "ukEquivalent": "40",
+        "usEquivalent": "40"
+      },
+      {
+        "size": "52",
+        "garmentChestCm": 136,
+        "garmentWaistCm": 136,
+        "garmentHipCm": 132,
+        "centreBackLengthCm": 68,
+        "sleeveFromCentreBackCm": 88,
+        "ukEquivalent": "42",
+        "usEquivalent": "42"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Compare a similar relaxed-fitting pullover laid flat and double chest, waist and hip widths. Fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0005-BLK-44",
+      "colourCode": "BLK",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0005-BLK-46",
+      "colourCode": "BLK",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "48",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0005-BLK-48",
+      "colourCode": "BLK",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "50",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0005-BLK-50",
+      "colourCode": "BLK",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "52",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0005-BLK-52",
+      "colourCode": "BLK",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Gentle cold wash on a delicate cycle.",
+    "Do not bleach or tumble dry.",
+    "Line dry away from direct heat.",
+    "Do not iron; close zip before cleaning.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a01.webp",
+    "hoverImage": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a07.webp",
+    "generationMethod": "Built-in image generation: individually generated original product and model photographs, guided by the approved Black product and fictional model masters. Separate files, not crops from a collage.",
+    "qualityNote": "AI-generated concept imagery may show minor variations in seams, folds, pocket details and hardware between views.",
+    "modelStyling": "Original fictional adult male model with tousled brown hair, ivory fine-gauge crew-neck knit, charcoal tailored trousers, black leather derbies and warm pale-grey studio background."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a01.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a02.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a03.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Hood, drawcord and half-zip detail",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a04.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Hood, drawcord and half-zip detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Front pouch and flap detail",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a05.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Front pouch and flap detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Elasticated cuff and nylon texture detail",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a06.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Elasticated cuff and nylon texture detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing anorak, front view",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a07.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Model wearing anorak, front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing anorak, three-quarter view",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a08.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Model wearing anorak, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing anorak, rear view",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a09.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Model wearing anorak, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing anorak, side profile",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a10.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Model wearing anorak, side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in anorak",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a11.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Model walking in anorak",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing anorak with half-zip lowered",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a12.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Model wearing anorak with half-zip lowered",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing anorak, hood raised",
+      "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a13.webp",
+      "alt": "Half-Zip Technical Anorak In Black — Model wearing anorak, hood raised",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/outerwear/mensHalfZipTechnicalAnorakInBlack_a01.webp"
+  }
+}

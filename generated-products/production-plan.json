@@ -167,8 +167,18 @@
     "womensBeltedTrenchCoatInStone",
     "womensBeltedTrenchCoatInBlack",
     "mensDoubleBreastedTrenchCoatInKhaki",
-    "mensDoubleBreastedTrenchCoatInBlack"
+    "mensDoubleBreastedTrenchCoatInBlack",
+    "womensSingleBreastedWoolCoatInCharcoal",
+    "womensSingleBreastedWoolCoatInCamel",
+    "mensHoodedUtilityParkaInOlive",
+    "mensHoodedUtilityParkaInBlack",
+    "mensHalfZipTechnicalAnorakInBlack",
+    "mensHalfZipTechnicalAnorakInStone",
+    "womensSculpturalZipAnorakInBlack",
+    "womensSculpturalZipAnorakInSageGreen",
+    "mensQuiltedUtilityVestInCharcoal",
+    "mensQuiltedUtilityVestInOliveGreen"
   ],
-  "completedProductCount": 9,
-  "remainingProductCount": 73
+  "completedProductCount": 19,
+  "remainingProductCount": 63
 }

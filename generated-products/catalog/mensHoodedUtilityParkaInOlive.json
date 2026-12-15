@@ -1,0 +1,307 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "productKey": "mensHoodedUtilityParkaInOlive",
+  "styleCode": "DEMO-OUT-0004",
+  "colourSku": "DEMO-OUT-0004-OLV",
+  "name": "Hooded Utility Parka In Olive",
+  "category": {
+    "department": "Men",
+    "major": "Outerwear",
+    "category": "Parka",
+    "subcategory": "Hooded Utility Parka"
+  },
+  "colour": {
+    "name": "Olive",
+    "code": "OLV",
+    "swatchImage": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_c01.webp"
+  },
+  "price": {
+    "amount": 890,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A relaxed mid-length utility parka cut from a matte cotton-nylon twill in muted olive green. The sculpted three-panel hood and exposed two-way zip frame a clean, straight silhouette, while oversized flap patch pockets and adjustable snap cuffs lend a functional expression. Softly dropped shoulders and a generous cut allow the jacket to layer easily over fine-gauge knitwear and everyday tailoring. A quiet balance of practical detailing and contemporary proportion.",
+  "details": {
+    "Colour": "Olive",
+    "Composition [Outer]": "65% Cotton, 35% Polyamide",
+    "Composition [Lining]": "100% Cotton",
+    "Fabric": "Matte washed cotton-nylon twill",
+    "Silhouette": "Relaxed straight mid-thigh silhouette",
+    "Hood": "Integrated three-panel hood with adjustable matching drawcord",
+    "Closure": "Exposed two-way centre-front zip fastening",
+    "Sleeves": "Long sleeves with adjustable snap-tab cuffs",
+    "Shoulders": "Dropped shoulders",
+    "Pockets": "Two oversized front patch pockets with snap-fastening flaps",
+    "Back": "Centre-back seam",
+    "Hem": "Straight hem",
+    "Hardware": "Matte charcoal zip and snap fastenings",
+    "Fit": "Relaxed fit, designed for layering",
+    "Length [Size EU 48]": "88 cm, centre back",
+    "Made in": "Portugal",
+    "Model [Height]": "186 cm (illustrative reference only)",
+    "Model [Wears]": "EU 48 (illustrative reference only)",
+    "SKU": "DEMO-OUT-0004-OLV"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "availableSizes": [
+      "44",
+      "46",
+      "48",
+      "50",
+      "52"
+    ],
+    "measurements": [
+      {
+        "size": "44",
+        "garmentChestCm": 116,
+        "garmentWaistCm": 116,
+        "garmentHipCm": 120,
+        "centreBackLengthCm": 86,
+        "sleeveFromCentreBackCm": 84,
+        "ukEquivalent": "34",
+        "usEquivalent": "34"
+      },
+      {
+        "size": "46",
+        "garmentChestCm": 120,
+        "garmentWaistCm": 120,
+        "garmentHipCm": 124,
+        "centreBackLengthCm": 87,
+        "sleeveFromCentreBackCm": 85,
+        "ukEquivalent": "36",
+        "usEquivalent": "36"
+      },
+      {
+        "size": "48",
+        "garmentChestCm": 124,
+        "garmentWaistCm": 124,
+        "garmentHipCm": 128,
+        "centreBackLengthCm": 88,
+        "sleeveFromCentreBackCm": 86,
+        "ukEquivalent": "38",
+        "usEquivalent": "38"
+      },
+      {
+        "size": "50",
+        "garmentChestCm": 128,
+        "garmentWaistCm": 128,
+        "garmentHipCm": 132,
+        "centreBackLengthCm": 89,
+        "sleeveFromCentreBackCm": 87,
+        "ukEquivalent": "40",
+        "usEquivalent": "40"
+      },
+      {
+        "size": "52",
+        "garmentChestCm": 132,
+        "garmentWaistCm": 132,
+        "garmentHipCm": 136,
+        "centreBackLengthCm": 90,
+        "sleeveFromCentreBackCm": 88,
+        "ukEquivalent": "42",
+        "usEquivalent": "42"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Compare a similar relaxed-fitting jacket laid flat and double chest, waist and hip widths. Fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0004-OLV-44",
+      "colourCode": "OLV",
+      "priceAmount": 890,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0004-OLV-46",
+      "colourCode": "OLV",
+      "priceAmount": 890,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "48",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0004-OLV-48",
+      "colourCode": "OLV",
+      "priceAmount": 890,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "50",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0004-OLV-50",
+      "colourCode": "OLV",
+      "priceAmount": 890,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "52",
+      "sizeSystem": "EU",
+      "sku": "DEMO-OUT-0004-OLV-52",
+      "colourCode": "OLV",
+      "priceAmount": 890,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Professional gentle dry clean recommended.",
+    "Do not bleach or tumble dry.",
+    "Cool iron on reverse with a pressing cloth if necessary.",
+    "Close zip and snaps before cleaning; air dry after wear.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a01.webp",
+    "hoverImage": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a07.webp",
+    "generationMethod": "Built-in image generation: individually generated original product and model photographs, guided by the approved Olive product and fictional model masters. Separate files, not crops from a collage.",
+    "qualityNote": "AI-generated concept imagery may show minor variations in seams, folds, pocket details and hardware between views.",
+    "modelStyling": "Original fictional adult male model with tousled brown hair, ivory fine-gauge crew-neck knit, charcoal tailored trousers, black leather derbies and warm pale-grey studio background."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a01.webp",
+      "alt": "Hooded Utility Parka In Olive — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a02.webp",
+      "alt": "Hooded Utility Parka In Olive — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a03.webp",
+      "alt": "Hooded Utility Parka In Olive — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Hood, drawcord and zip detail",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a04.webp",
+      "alt": "Hooded Utility Parka In Olive — Hood, drawcord and zip detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Flap patch pocket and snap detail",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a05.webp",
+      "alt": "Hooded Utility Parka In Olive — Flap patch pocket and snap detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Adjustable cuff tab and twill detail",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a06.webp",
+      "alt": "Hooded Utility Parka In Olive — Adjustable cuff tab and twill detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing parka, front view",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a07.webp",
+      "alt": "Hooded Utility Parka In Olive — Model wearing parka, front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing parka, three-quarter view",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a08.webp",
+      "alt": "Hooded Utility Parka In Olive — Model wearing parka, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing parka, rear view",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a09.webp",
+      "alt": "Hooded Utility Parka In Olive — Model wearing parka, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing parka, side profile",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a10.webp",
+      "alt": "Hooded Utility Parka In Olive — Model wearing parka, side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking, zipped parka",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a11.webp",
+      "alt": "Hooded Utility Parka In Olive — Model walking, zipped parka",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing parka open",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a12.webp",
+      "alt": "Hooded Utility Parka In Olive — Model wearing parka open",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing parka, hood raised",
+      "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a13.webp",
+      "alt": "Hooded Utility Parka In Olive — Model wearing parka, hood raised",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/outerwear/mensHoodedUtilityParkaInOlive_a01.webp"
+  }
+}
