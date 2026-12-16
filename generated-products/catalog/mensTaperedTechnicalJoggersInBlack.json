@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Gentle machine wash at 30°C with similar colours.",
+    "Close zips and loosen drawcord before washing.",
+    "Do not bleach or tumble dry.",
+    "Line dry in shade; do not iron elastic trim.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "productKey": "mensTaperedTechnicalJoggersInBlack",
+  "styleCode": "DEMO-BTM-0002",
+  "colourSku": "DEMO-BTM-0002-BLK",
+  "name": "Tapered Technical Joggers In Black",
+  "category": {
+    "department": "Men",
+    "major": "Bottoms",
+    "category": "Jogger",
+    "subcategory": "Tapered Technical Joggers"
+  },
+  "colour": {
+    "name": "Black",
+    "code": "BLK",
+    "swatchImage": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_c01.webp"
+  },
+  "price": {
+    "amount": 390,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "Cut from a lightweight matte technical stretch-nylon, these joggers balance an easy upper-leg silhouette with a refined taper through the ankle. A gathered elasticated waistband with an adjustable drawcord offers a flexible fit, while discreet tonal zipped pockets keep the lines clean. Elasticated ankle cuffs retain the sculpted shape. Style with a fine-knit crew neck and minimal trainers for a considered off-duty look.",
+  "details": {
+    "Colour": "Black",
+    "Composition": "92% Polyamide, 8% Elastane",
+    "Pocket lining": "100% Polyester",
+    "Fabric": "Lightweight matte stretch technical nylon",
+    "Silhouette": "Mid-rise with relaxed thigh and tapered lower leg",
+    "Waistband": "Elasticated waistband with adjustable tonal round drawcord",
+    "Closure": "Pull-on with drawcord adjuster",
+    "Pockets": "Two diagonal tonal zipped hand pockets and one rear zipped welt pocket",
+    "Leg": "Full-length tapered leg",
+    "Hem": "Gathered elasticated ankle cuffs",
+    "Hardware": "Tonal matte black zips and drawcord tips",
+    "Fit": "Relaxed through hip and thigh, tapered towards ankles",
+    "Inseam [Size EU 48]": "74 cm",
+    "Front rise [Size EU 48]": "30 cm",
+    "Made in": "Portugal",
+    "Model [Height]": "186 cm (illustrative reference only)",
+    "Model [Wears]": "EU 48 (illustrative reference only)",
+    "SKU": "DEMO-BTM-0002-BLK"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "availableSizes": [
+      "44",
+      "46",
+      "48",
+      "50",
+      "52"
+    ],
+    "measurements": [
+      {
+        "size": "44",
+        "garmentWaistCm": 72,
+        "garmentWaistStretchedCm": 90,
+        "garmentHipCm": 104,
+        "frontRiseCm": 28,
+        "backRiseCm": 38,
+        "inseamCm": 74,
+        "outerLegLengthCm": 100,
+        "thighCircumferenceCm": 62,
+        "hemOpeningCircumferenceCm": 24,
+        "ukEquivalent": "34",
+        "usEquivalent": "34"
+      },
+      {
+        "size": "46",
+        "garmentWaistCm": 76,
+        "garmentWaistStretchedCm": 94,
+        "garmentHipCm": 108,
+        "frontRiseCm": 29,
+        "backRiseCm": 39,
+        "inseamCm": 74,
+        "outerLegLengthCm": 101,
+        "thighCircumferenceCm": 64,
+        "hemOpeningCircumferenceCm": 25,
+        "ukEquivalent": "36",
+        "usEquivalent": "36"
+      },
+      {
+        "size": "48",
+        "garmentWaistCm": 80,
+        "garmentWaistStretchedCm": 98,
+        "garmentHipCm": 112,
+        "frontRiseCm": 30,
+        "backRiseCm": 40,
+        "inseamCm": 74,
+        "outerLegLengthCm": 102,
+        "thighCircumferenceCm": 66,
+        "hemOpeningCircumferenceCm": 26,
+        "ukEquivalent": "38",
+        "usEquivalent": "38"
+      },
+      {
+        "size": "50",
+        "garmentWaistCm": 84,
+        "garmentWaistStretchedCm": 102,
+        "garmentHipCm": 116,
+        "frontRiseCm": 31,
+        "backRiseCm": 41,
+        "inseamCm": 74,
+        "outerLegLengthCm": 103,
+        "thighCircumferenceCm": 68,
+        "hemOpeningCircumferenceCm": 27,
+        "ukEquivalent": "40",
+        "usEquivalent": "40"
+      },
+      {
+        "size": "52",
+        "garmentWaistCm": 88,
+        "garmentWaistStretchedCm": 106,
+        "garmentHipCm": 120,
+        "frontRiseCm": 32,
+        "backRiseCm": 42,
+        "inseamCm": 74,
+        "outerLegLengthCm": 104,
+        "thighCircumferenceCm": 70,
+        "hemOpeningCircumferenceCm": 28,
+        "ukEquivalent": "42",
+        "usEquivalent": "42"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Waist measurements are relaxed and comfortably extended, respectively. Waist, hip, thigh and hem opening are full garment circumferences, measured flat and doubled. Inseam and rise are measured from the crotch seam. Dimensions and fit have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0002-BLK-44",
+      "colourCode": "BLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0002-BLK-46",
+      "colourCode": "BLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "48",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0002-BLK-48",
+      "colourCode": "BLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "50",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0002-BLK-50",
+      "colourCode": "BLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "52",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0002-BLK-52",
+      "colourCode": "BLK",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a01.webp",
+    "hoverImage": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a07.webp",
+    "generationMethod": "Built-in image generation: 13 individually generated original portfolio photographs using the approved product and fictional model masters. Each image is a standalone asset, never cropped from a collage.",
+    "qualityNote": "AI-generated concept photographs may show minor differences in seam position, hardware appearance, texture and drape between views. These are fictional product visualizations.",
+    "modelStyling": "Original fictional adult male editorial model with tousled dark brown curls, clean-shaven angular features, ivory fine-gauge crew-neck knitted top, black tapered technical joggers and understated off-white low-top leather trainers, warm light grey seamless studio backdrop."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a01.webp",
+      "alt": "Tapered Technical Joggers In Black — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a02.webp",
+      "alt": "Tapered Technical Joggers In Black — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a03.webp",
+      "alt": "Tapered Technical Joggers In Black — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Waistband, drawcord and diagonal zip pocket detail",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a04.webp",
+      "alt": "Tapered Technical Joggers In Black — Waistband, drawcord and diagonal zip pocket detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Rear pocket and waistband detail",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a05.webp",
+      "alt": "Tapered Technical Joggers In Black — Rear pocket and waistband detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Tapered ankle cuff and technical fabric detail",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a06.webp",
+      "alt": "Tapered Technical Joggers In Black — Tapered ankle cuff and technical fabric detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing joggers, front view",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a07.webp",
+      "alt": "Tapered Technical Joggers In Black — Model wearing joggers, front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing joggers, three-quarter view",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a08.webp",
+      "alt": "Tapered Technical Joggers In Black — Model wearing joggers, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing joggers, rear view",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a09.webp",
+      "alt": "Tapered Technical Joggers In Black — Model wearing joggers, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing joggers, side profile",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a10.webp",
+      "alt": "Tapered Technical Joggers In Black — Model wearing joggers, side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in joggers",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a11.webp",
+      "alt": "Tapered Technical Joggers In Black — Model walking in joggers",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing joggers, relaxed editorial stance",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a12.webp",
+      "alt": "Tapered Technical Joggers In Black — Model wearing joggers, relaxed editorial stance",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing joggers, waist-to-shoes detail",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a13.webp",
+      "alt": "Tapered Technical Joggers In Black — Model wearing joggers, waist-to-shoes detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInBlack_a01.webp"
+  }
+}
