@@ -1,0 +1,317 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Hand wash cold with a wool detergent.",
+    "Do not bleach, wring or tumble dry.",
+    "Reshape while damp and dry flat away from direct heat.",
+    "Cool iron under a pressing cloth if necessary.",
+    "Store folded rather than hanging.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "productKey": "womensRibbedVNeckKnitVestInCharcoal",
+  "styleCode": "DEMO-TOP-0003",
+  "colourSku": "DEMO-TOP-0003-CHR",
+  "name": "Ribbed V-Neck Knit Vest In Charcoal",
+  "category": {
+    "department": "Women",
+    "major": "Tops",
+    "category": "Knit Vest",
+    "subcategory": "Ribbed V-Neck Knit Vest"
+  },
+  "colour": {
+    "name": "Charcoal",
+    "code": "CHR",
+    "swatchImage": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_c01.webp"
+  },
+  "price": {
+    "amount": 325,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A study in texture and proportion, this sleeveless knit vest is crafted from a substantial wool-cotton blend in charcoal grey. The deep V-neckline and generous armholes are framed with broad ribbed trims, while subtly extended shoulders introduce a sculptural, boxy silhouette. Vertical ribbing elongates the body and a compact ribbed hem adds definition. Designed to layer effortlessly over a fine shirt or wear alone with tailored trousers.",
+  "details": {
+    "Colour": "Charcoal",
+    "Composition": "65% Wool, 35% Cotton",
+    "Lining": "Unlined",
+    "Fabric": "Medium-gauge 2x2 rib knit",
+    "Silhouette": "Relaxed, boxy upper-hip-length silhouette",
+    "Neckline": "Deep V-neck with wide ribbed trim",
+    "Shoulders": "Subtly extended shoulders",
+    "Sleeves": "Sleeveless",
+    "Armholes": "Generous armholes with ribbed trim",
+    "Closure": "Pull-on style",
+    "Hem": "Broad compact ribbed hem with small side slits",
+    "Pockets": "No pockets",
+    "Fit": "Relaxed fit with room for layering",
+    "Length [Size UK 10]": "58 cm, measured from high shoulder point",
+    "Made in": "Portugal",
+    "Model [Height]": "178 cm (illustrative reference only)",
+    "Model [Wears]": "UK 10 (illustrative reference only)",
+    "SKU": "DEMO-TOP-0003-CHR"
+  },
+  "sizeGuide": {
+    "system": "UK",
+    "availableSizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "measurements": [
+      {
+        "size": "6",
+        "garmentChestCm": 100,
+        "garmentWaistCm": 100,
+        "hemCircumferenceCm": 94,
+        "bodyLengthCm": 56,
+        "shoulderWidthCm": 43,
+        "armholeDepthCm": 24,
+        "vNeckDepthCm": 23,
+        "euEquivalent": "34",
+        "usEquivalent": "2"
+      },
+      {
+        "size": "8",
+        "garmentChestCm": 104,
+        "garmentWaistCm": 104,
+        "hemCircumferenceCm": 98,
+        "bodyLengthCm": 57,
+        "shoulderWidthCm": 44,
+        "armholeDepthCm": 25,
+        "vNeckDepthCm": 24,
+        "euEquivalent": "36",
+        "usEquivalent": "4"
+      },
+      {
+        "size": "10",
+        "garmentChestCm": 108,
+        "garmentWaistCm": 108,
+        "hemCircumferenceCm": 102,
+        "bodyLengthCm": 58,
+        "shoulderWidthCm": 45,
+        "armholeDepthCm": 26,
+        "vNeckDepthCm": 25,
+        "euEquivalent": "38",
+        "usEquivalent": "6"
+      },
+      {
+        "size": "12",
+        "garmentChestCm": 112,
+        "garmentWaistCm": 112,
+        "hemCircumferenceCm": 106,
+        "bodyLengthCm": 59,
+        "shoulderWidthCm": 46,
+        "armholeDepthCm": 27,
+        "vNeckDepthCm": 26,
+        "euEquivalent": "40",
+        "usEquivalent": "8"
+      },
+      {
+        "size": "14",
+        "garmentChestCm": 116,
+        "garmentWaistCm": 116,
+        "hemCircumferenceCm": 110,
+        "bodyLengthCm": 60,
+        "shoulderWidthCm": 47,
+        "armholeDepthCm": 28,
+        "vNeckDepthCm": 27,
+        "euEquivalent": "42",
+        "usEquivalent": "10"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Chest, waist and hem are full garment circumferences with knit relaxed and laid flat. Length runs from high shoulder point to hem. Fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "6",
+      "sizeSystem": "UK",
+      "sku": "DEMO-TOP-0003-CHR-06",
+      "colourCode": "CHR",
+      "priceAmount": 325,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "8",
+      "sizeSystem": "UK",
+      "sku": "DEMO-TOP-0003-CHR-08",
+      "colourCode": "CHR",
+      "priceAmount": 325,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "10",
+      "sizeSystem": "UK",
+      "sku": "DEMO-TOP-0003-CHR-10",
+      "colourCode": "CHR",
+      "priceAmount": 325,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "12",
+      "sizeSystem": "UK",
+      "sku": "DEMO-TOP-0003-CHR-12",
+      "colourCode": "CHR",
+      "priceAmount": 325,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "14",
+      "sizeSystem": "UK",
+      "sku": "DEMO-TOP-0003-CHR-14",
+      "colourCode": "CHR",
+      "priceAmount": 325,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a01.webp",
+    "hoverImage": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a07.webp",
+    "generationMethod": "Built-in image generation: 13 separate colourway edits of original cream product and model photographs. Each image individually generated, not cropped from a collage.",
+    "qualityNote": "AI-generated concept photographs may show minor differences in seam position, hardware appearance, fabric texture and garment drape between views and colourways.",
+    "modelStyling": "Original fictional adult female editorial model with shoulder-length straight centre-parted dark ash-brown hair, olive skin, subtle freckles and calm expression, wearing the charcoal knit vest alone, charcoal-black wide straight tailored trousers and black square-toe leather flats in a warm light grey studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a01.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a02.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a03.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "V-neckline and ribbed trim detail",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a04.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — V-neckline and ribbed trim detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Shoulder and armhole detail",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a05.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — Shoulder and armhole detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Ribbed hem and side slit detail",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a06.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — Ribbed hem and side slit detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing knit vest, front view",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a07.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — Model wearing knit vest, front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing knit vest, three-quarter view",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a08.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — Model wearing knit vest, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing knit vest, rear view",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a09.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — Model wearing knit vest, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing knit vest, right side profile",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a10.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — Model wearing knit vest, right side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in knit vest",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a11.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — Model walking in knit vest",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing knit vest, relaxed editorial stance",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a12.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — Model wearing knit vest, relaxed editorial stance",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing knit vest, upper-body portrait",
+      "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a13.webp",
+      "alt": "Ribbed V-Neck Knit Vest In Charcoal — Model wearing knit vest, upper-body portrait",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/tops/womensRibbedVNeckKnitVestInCharcoal_a01.webp"
+  }
+}
