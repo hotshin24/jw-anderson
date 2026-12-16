@@ -1,0 +1,321 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Professional dry clean only.",
+    "Do not bleach, tumble dry or machine wash.",
+    "Cool iron with a pressing cloth.",
+    "Hang on a trouser hanger to maintain the pressed creases.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "productKey": "womensPleatedWideLegTailoredTrousersInStone",
+  "styleCode": "DEMO-BTM-0001",
+  "colourSku": "DEMO-BTM-0001-STN",
+  "name": "Pleated Wide-Leg Tailored Trousers In Stone",
+  "category": {
+    "department": "Women",
+    "major": "Bottoms",
+    "category": "Wide Pants",
+    "subcategory": "Pleated Wide-Leg Tailored Trousers"
+  },
+  "colour": {
+    "name": "Stone",
+    "code": "STN",
+    "swatchImage": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_c01.webp"
+  },
+  "price": {
+    "amount": 480,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "Defined by their elongated silhouette, these high-rise trousers are cut from a softly structured stone-coloured wool-blend twill. A single forward-facing pleat on each leg releases into a generous straight fit, balanced by a clean waistband and sharply pressed centre creases. Slanted side pockets, discreet welt pockets at the back and a concealed fastening maintain a refined tailored finish. The full-length legs fall fluidly to the hem. Pair with a fitted knit or crisp shirt to emphasise the contrast in volume.",
+  "details": {
+    "Colour": "Stone",
+    "Composition": "98% Wool, 2% Elastane",
+    "Pocket lining": "100% Cotton",
+    "Fabric": "Fine matte wool-blend suiting twill",
+    "Silhouette": "High-rise, wide straight-leg silhouette",
+    "Waistband": "Structured waistband with narrow belt loops",
+    "Pleats": "One forward-facing pleat per leg",
+    "Closure": "Concealed hook-and-bar and zip fly",
+    "Pockets": "Two slanted side pockets and two rear welt pockets",
+    "Leg": "Full-length wide straight legs with pressed centre creases",
+    "Hem": "Plain blind-stitched hem, no cuffs",
+    "Fit": "Fitted at waist, relaxed through hips and legs",
+    "Inseam [Size UK 10]": "82 cm",
+    "Front rise [Size UK 10]": "32 cm",
+    "Made in": "Portugal",
+    "Model [Height]": "178 cm (illustrative reference only)",
+    "Model [Wears]": "UK 10 (illustrative reference only)",
+    "SKU": "DEMO-BTM-0001-STN"
+  },
+  "sizeGuide": {
+    "system": "UK",
+    "availableSizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "measurements": [
+      {
+        "size": "6",
+        "garmentWaistCm": 68,
+        "garmentHipCm": 100,
+        "frontRiseCm": 30,
+        "backRiseCm": 40,
+        "inseamCm": 82,
+        "outerLegLengthCm": 110,
+        "thighCircumferenceCm": 70,
+        "hemOpeningCircumferenceCm": 62,
+        "euEquivalent": "34",
+        "usEquivalent": "2"
+      },
+      {
+        "size": "8",
+        "garmentWaistCm": 72,
+        "garmentHipCm": 104,
+        "frontRiseCm": 31,
+        "backRiseCm": 41,
+        "inseamCm": 82,
+        "outerLegLengthCm": 111,
+        "thighCircumferenceCm": 72,
+        "hemOpeningCircumferenceCm": 64,
+        "euEquivalent": "36",
+        "usEquivalent": "4"
+      },
+      {
+        "size": "10",
+        "garmentWaistCm": 76,
+        "garmentHipCm": 108,
+        "frontRiseCm": 32,
+        "backRiseCm": 42,
+        "inseamCm": 82,
+        "outerLegLengthCm": 112,
+        "thighCircumferenceCm": 74,
+        "hemOpeningCircumferenceCm": 66,
+        "euEquivalent": "38",
+        "usEquivalent": "6"
+      },
+      {
+        "size": "12",
+        "garmentWaistCm": 80,
+        "garmentHipCm": 112,
+        "frontRiseCm": 33,
+        "backRiseCm": 43,
+        "inseamCm": 82,
+        "outerLegLengthCm": 113,
+        "thighCircumferenceCm": 76,
+        "hemOpeningCircumferenceCm": 68,
+        "euEquivalent": "40",
+        "usEquivalent": "8"
+      },
+      {
+        "size": "14",
+        "garmentWaistCm": 84,
+        "garmentHipCm": 116,
+        "frontRiseCm": 34,
+        "backRiseCm": 44,
+        "inseamCm": 82,
+        "outerLegLengthCm": 114,
+        "thighCircumferenceCm": 78,
+        "hemOpeningCircumferenceCm": 70,
+        "euEquivalent": "42",
+        "usEquivalent": "10"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Waist, hip, thigh and hem opening are full garment circumferences, measured flat and doubled. Inseam is measured from crotch seam to hem, outer leg length from top of waistband to hem, rise from crotch seam to waistband. Fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "6",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0001-STN-06",
+      "colourCode": "STN",
+      "priceAmount": 480,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "8",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0001-STN-08",
+      "colourCode": "STN",
+      "priceAmount": 480,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "10",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0001-STN-10",
+      "colourCode": "STN",
+      "priceAmount": 480,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "12",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0001-STN-12",
+      "colourCode": "STN",
+      "priceAmount": 480,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "14",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0001-STN-14",
+      "colourCode": "STN",
+      "priceAmount": 480,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a01.webp",
+    "hoverImage": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a07.webp",
+    "generationMethod": "Built-in image generation: 13 separate colourway edits of original charcoal product and model photographs. Each image individually generated, not cropped from a collage.",
+    "qualityNote": "AI-generated concept photographs may show minor differences in seam position, hardware appearance, fabric texture and garment drape between views and colourways.",
+    "modelStyling": "Original fictional adult female editorial model with medium olive skin, angular oval face and slick centre-parted dark espresso hair in a low bun, cream fine-knit short-sleeve fitted crewneck tucked into the stone tailored trousers, black square-toe leather flats, warm light grey studio backdrop."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a01.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a02.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a03.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Waistband and forward pleat detail",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a04.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Waistband and forward pleat detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Rear welt pockets and waistband detail",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a05.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Rear welt pockets and waistband detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Pressed crease and blind-stitched hem detail",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a06.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Pressed crease and blind-stitched hem detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing trousers, front view",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a07.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Model wearing trousers, front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing trousers, three-quarter view",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a08.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Model wearing trousers, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing trousers, rear view",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a09.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Model wearing trousers, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing trousers, right side profile",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a10.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Model wearing trousers, right side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in trousers",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a11.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Model walking in trousers",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing trousers, relaxed editorial stance",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a12.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Model wearing trousers, relaxed editorial stance",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing trousers, waist-to-shoes detail",
+      "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a13.webp",
+      "alt": "Pleated Wide-Leg Tailored Trousers In Stone — Model wearing trousers, waist-to-shoes detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/bottoms/womensPleatedWideLegTailoredTrousersInStone_a01.webp"
+  }
+}
