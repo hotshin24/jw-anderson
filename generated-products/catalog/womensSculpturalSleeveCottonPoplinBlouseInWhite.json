@@ -1,0 +1,323 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Machine wash at 30°C on a gentle cycle with similar colours.",
+    "Do not bleach.",
+    "Do not tumble dry.",
+    "Line dry in shade and reshape while damp.",
+    "Medium-temperature iron on reverse.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "productKey": "womensSculpturalSleeveCottonPoplinBlouseInWhite",
+  "styleCode": "DEMO-TOP-0002",
+  "colourSku": "DEMO-TOP-0002-WHT",
+  "name": "Sculptural Sleeve Cotton Poplin Blouse In White",
+  "category": {
+    "department": "Women",
+    "major": "Tops",
+    "category": "Blouse",
+    "subcategory": "Sculptural Sleeve Cotton Poplin Blouse"
+  },
+  "colour": {
+    "name": "White",
+    "code": "WHT",
+    "swatchImage": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_c01.webp"
+  },
+  "price": {
+    "amount": 390,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "An architectural take on a classic white blouse, cut from crisp cotton poplin. A sharp elongated collar and concealed button placket give the front a clean line, while dropped shoulders extend into generously sculpted sleeves gathered at deep double-button cuffs. The back yoke and inverted centre pleat create ease through the body. A curved shirttail hem, longer at the back, completes the relaxed silhouette. Wear untucked with tailored trousers to highlight the contrast in proportions.",
+  "details": {
+    "Colour": "White",
+    "Composition": "100% Cotton",
+    "Lining": "Unlined",
+    "Fabric": "Crisp fine-woven cotton poplin",
+    "Silhouette": "Relaxed straight hip-length silhouette",
+    "Collar": "Elongated pointed spread collar",
+    "Shoulders": "Dropped shoulder seams",
+    "Sleeves": "Long sculptural balloon sleeves gathered at the wrist",
+    "Cuffs": "Deep rectangular cuffs with two tonal buttons",
+    "Closure": "Concealed centre-front button placket with visible collar button",
+    "Back": "Horizontal back yoke with centred inverted box pleat",
+    "Hem": "Curved shirttail hem, longer at back",
+    "Pockets": "No pockets",
+    "Fit": "Relaxed fit; designed to sit loosely over the body",
+    "Length [Size UK 10]": "70 cm front and 75 cm back, measured from high shoulder point",
+    "Made in": "Portugal",
+    "Model [Height]": "178 cm (illustrative reference only)",
+    "Model [Wears]": "UK 10 (illustrative reference only)",
+    "SKU": "DEMO-TOP-0002-WHT"
+  },
+  "sizeGuide": {
+    "system": "UK",
+    "availableSizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "measurements": [
+      {
+        "size": "6",
+        "garmentChestCm": 108,
+        "garmentWaistCm": 108,
+        "garmentHipCm": 112,
+        "frontLengthCm": 68,
+        "backLengthCm": 73,
+        "shoulderWidthCm": 49,
+        "sleeveLengthFromDroppedShoulderCm": 53,
+        "cuffLengthCm": 10,
+        "euEquivalent": "34",
+        "usEquivalent": "2"
+      },
+      {
+        "size": "8",
+        "garmentChestCm": 112,
+        "garmentWaistCm": 112,
+        "garmentHipCm": 116,
+        "frontLengthCm": 69,
+        "backLengthCm": 74,
+        "shoulderWidthCm": 50,
+        "sleeveLengthFromDroppedShoulderCm": 54,
+        "cuffLengthCm": 10,
+        "euEquivalent": "36",
+        "usEquivalent": "4"
+      },
+      {
+        "size": "10",
+        "garmentChestCm": 116,
+        "garmentWaistCm": 116,
+        "garmentHipCm": 120,
+        "frontLengthCm": 70,
+        "backLengthCm": 75,
+        "shoulderWidthCm": 51,
+        "sleeveLengthFromDroppedShoulderCm": 55,
+        "cuffLengthCm": 10,
+        "euEquivalent": "38",
+        "usEquivalent": "6"
+      },
+      {
+        "size": "12",
+        "garmentChestCm": 120,
+        "garmentWaistCm": 120,
+        "garmentHipCm": 124,
+        "frontLengthCm": 71,
+        "backLengthCm": 76,
+        "shoulderWidthCm": 52,
+        "sleeveLengthFromDroppedShoulderCm": 56,
+        "cuffLengthCm": 10,
+        "euEquivalent": "40",
+        "usEquivalent": "8"
+      },
+      {
+        "size": "14",
+        "garmentChestCm": 124,
+        "garmentWaistCm": 124,
+        "garmentHipCm": 128,
+        "frontLengthCm": 72,
+        "backLengthCm": 77,
+        "shoulderWidthCm": 53,
+        "sleeveLengthFromDroppedShoulderCm": 57,
+        "cuffLengthCm": 10,
+        "euEquivalent": "42",
+        "usEquivalent": "10"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Chest, waist and hip are full garment circumferences when laid flat. Lengths run from high shoulder point to front or back hem. Sleeve length is measured from dropped shoulder seam to cuff end. Fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "6",
+      "sizeSystem": "UK",
+      "sku": "DEMO-TOP-0002-WHT-06",
+      "colourCode": "WHT",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "8",
+      "sizeSystem": "UK",
+      "sku": "DEMO-TOP-0002-WHT-08",
+      "colourCode": "WHT",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "10",
+      "sizeSystem": "UK",
+      "sku": "DEMO-TOP-0002-WHT-10",
+      "colourCode": "WHT",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "12",
+      "sizeSystem": "UK",
+      "sku": "DEMO-TOP-0002-WHT-12",
+      "colourCode": "WHT",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "14",
+      "sizeSystem": "UK",
+      "sku": "DEMO-TOP-0002-WHT-14",
+      "colourCode": "WHT",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a01.webp",
+    "hoverImage": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a07.webp",
+    "generationMethod": "Built-in image generation: 13 individually generated original product and fictional model photographs, using the product master and model reference. Separate files, not crops of a collage.",
+    "qualityNote": "AI-generated concept photographs may show minor differences in seam position, hardware appearance, fabric texture and garment drape between views and colourways.",
+    "modelStyling": "Original fictional adult female editorial model with sleek centre-parted chin-length dark brown bob, natural pale olive skin and restrained expression, charcoal tailored wide straight trousers and black square-toe flats, untucked buttoned blouse, warm light grey studio backdrop."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a01.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a02.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a03.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Pointed collar and concealed placket detail",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a04.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Pointed collar and concealed placket detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Balloon sleeve and double-button cuff detail",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a05.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Balloon sleeve and double-button cuff detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Curved shirttail hem and poplin detail",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a06.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Curved shirttail hem and poplin detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing blouse, front view",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a07.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Model wearing blouse, front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing blouse, three-quarter view",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a08.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Model wearing blouse, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing blouse, rear view",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a09.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Model wearing blouse, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing blouse, right side profile",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a10.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Model wearing blouse, right side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in blouse",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a11.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Model walking in blouse",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing blouse, relaxed editorial stance",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a12.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Model wearing blouse, relaxed editorial stance",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing blouse, upper-body portrait",
+      "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a13.webp",
+      "alt": "Sculptural Sleeve Cotton Poplin Blouse In White — Model wearing blouse, upper-body portrait",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/tops/womensSculpturalSleeveCottonPoplinBlouseInWhite_a01.webp"
+  }
+}
