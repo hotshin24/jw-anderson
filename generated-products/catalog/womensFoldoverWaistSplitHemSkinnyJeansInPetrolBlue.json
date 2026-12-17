@@ -1,0 +1,324 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Fasten closures and wash inside out on a cold gentle cycle.",
+    "Wash separately or with similar colours; dye may transfer.",
+    "Do not bleach or tumble dry.",
+    "Line dry in shade; iron inside out on low heat, avoiding hardware.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "productKey": "womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue",
+  "styleCode": "DEMO-BTM-0005",
+  "colourSku": "DEMO-BTM-0005-PTB",
+  "name": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue",
+  "category": {
+    "department": "Women",
+    "major": "Bottoms",
+    "category": "Skinny",
+    "subcategory": "Foldover Waist Skinny Jeans"
+  },
+  "colour": {
+    "name": "Petrol Blue",
+    "code": "PTB",
+    "swatchImage": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_c01.webp"
+  },
+  "price": {
+    "amount": 450,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A directional take on the skinny jean in deep petrol-blue stretch denim. The asymmetric sculptural foldover waistband sweeps diagonally across the front to an oversized silver-tone button. Tonal, curved panel seams trace the thighs and narrow legs, terminating in clean front splits at the ankles. Subtle side-entry pockets and angular rear patch pockets preserve the streamlined silhouette. The blue-green wash brings depth to the architectural construction, particularly when styled with a citron cropped top and polished pointed footwear.",
+  "details": {
+    "Colour": "Petrol Blue (deep muted blue-green)",
+    "Composition": "98% Cotton, 2% Elastane",
+    "Pocket lining": "100% Cotton",
+    "Fabric": "Cotton stretch denim with visible twill, 11 oz (illustrative specification)",
+    "Wash": "Subtle tonal wash",
+    "Silhouette": "High waist, closely fitted thigh and tapered skinny leg",
+    "Waistband": "Asymmetric folded-over denim front panel",
+    "Closure": "Single offset silver-tone button and concealed zip fly",
+    "Pockets": "Two slanted side-entry front pockets and two angular rear patch pockets",
+    "Back construction": "Structured back waistband, shallow yoke and centre seam",
+    "Panel construction": "Diagonal thigh seams continuing into long front shin seams",
+    "Stitching": "Tonal petrol-blue topstitching",
+    "Hem": "Front split at each narrow ankle hem, approximately 7 cm",
+    "Hardware": "Polished silver-tone oversized button",
+    "Fit": "Skinny fit, close through hip, thigh, calf and ankle",
+    "Inseam [Size UK 8]": "74 cm",
+    "Front rise [Size UK 8]": "29 cm",
+    "Made in": "Portugal",
+    "Model [Height]": "178 cm (illustrative reference only)",
+    "Model [Wears]": "UK 8 (illustrative reference only)",
+    "SKU": "DEMO-BTM-0005-PTB"
+  },
+  "sizeGuide": {
+    "system": "UK",
+    "availableSizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "measurements": [
+      {
+        "size": "6",
+        "garmentWaistCm": 64,
+        "garmentHipCm": 82,
+        "frontRiseCm": 28,
+        "backRiseCm": 35,
+        "inseamCm": 74,
+        "outerLegLengthCm": 100,
+        "thighCircumferenceCm": 46,
+        "hemOpeningCircumferenceCm": 24,
+        "euEquivalent": "34",
+        "usEquivalent": "2"
+      },
+      {
+        "size": "8",
+        "garmentWaistCm": 68,
+        "garmentHipCm": 86,
+        "frontRiseCm": 29,
+        "backRiseCm": 36,
+        "inseamCm": 74,
+        "outerLegLengthCm": 101,
+        "thighCircumferenceCm": 48,
+        "hemOpeningCircumferenceCm": 25,
+        "euEquivalent": "36",
+        "usEquivalent": "4"
+      },
+      {
+        "size": "10",
+        "garmentWaistCm": 72,
+        "garmentHipCm": 90,
+        "frontRiseCm": 30,
+        "backRiseCm": 37,
+        "inseamCm": 74,
+        "outerLegLengthCm": 102,
+        "thighCircumferenceCm": 50,
+        "hemOpeningCircumferenceCm": 26,
+        "euEquivalent": "38",
+        "usEquivalent": "6"
+      },
+      {
+        "size": "12",
+        "garmentWaistCm": 76,
+        "garmentHipCm": 94,
+        "frontRiseCm": 31,
+        "backRiseCm": 38,
+        "inseamCm": 74,
+        "outerLegLengthCm": 103,
+        "thighCircumferenceCm": 52,
+        "hemOpeningCircumferenceCm": 27,
+        "euEquivalent": "40",
+        "usEquivalent": "8"
+      },
+      {
+        "size": "14",
+        "garmentWaistCm": 80,
+        "garmentHipCm": 98,
+        "frontRiseCm": 32,
+        "backRiseCm": 39,
+        "inseamCm": 74,
+        "outerLegLengthCm": 104,
+        "thighCircumferenceCm": 54,
+        "hemOpeningCircumferenceCm": 28,
+        "euEquivalent": "42",
+        "usEquivalent": "10"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Waist, hip, thigh and hem opening are full garment circumferences, measured flat and doubled; thigh and hem are for one leg. The hem measurement represents the opening before the slit spreads. Inseam and rise are measured from the crotch seam. Stretch recovery, fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "6",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0005-PTB-06",
+      "colourCode": "PTB",
+      "priceAmount": 450,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "8",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0005-PTB-08",
+      "colourCode": "PTB",
+      "priceAmount": 450,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "10",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0005-PTB-10",
+      "colourCode": "PTB",
+      "priceAmount": 450,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "12",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0005-PTB-12",
+      "colourCode": "PTB",
+      "priceAmount": 450,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "14",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0005-PTB-14",
+      "colourCode": "PTB",
+      "priceAmount": 450,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a01.webp",
+    "hoverImage": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen individually generated standalone colourway photographs, retaining the original fictional garment and model references. No collage crops.",
+    "qualityNote": "AI-generated original concept visuals. Minor variations in hardware appearance, seams, folds, or drape between views are possible.",
+    "modelStyling": "Original fictional adult female editorial model with an angular face and short dark sculptural bob, a pale citron yellow-green cropped architectural origami-collar cotton top, and polished black pointed-toe low-heel shoes. Warm neutral off-white studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a01.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a02.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a03.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Asymmetric folded waistband, offset silver-tone button and angled seam detail",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a04.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Asymmetric folded waistband, offset silver-tone button and angled seam detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Narrow front split hems and tonal seam detail",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a05.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Narrow front split hems and tonal seam detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Rear yoke and angular patch pocket detail",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a06.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Rear yoke and angular patch pocket detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, front editorial view",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a07.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Model wearing jeans, front editorial view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, three-quarter view",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a08.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Model wearing jeans, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, rear view",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a09.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Model wearing jeans, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, side profile",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a10.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Model wearing jeans, side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in jeans",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a11.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Model walking in jeans",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, alternate editorial stance",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a12.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Model wearing jeans, alternate editorial stance",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, waist-to-shoes detail",
+      "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a13.webp",
+      "alt": "Foldover Waist Split Hem Skinny Jeans In Petrol Blue — Model wearing jeans, waist-to-shoes detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/bottoms/womensFoldoverWaistSplitHemSkinnyJeansInPetrolBlue_a01.webp"
+  }
+}
