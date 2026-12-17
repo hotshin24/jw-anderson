@@ -1,0 +1,326 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Wash separately inside out in cold water on a gentle cycle.",
+    "Wash with similar dark colours; dark dye may transfer to light fabrics and upholstery.",
+    "Do not bleach or tumble dry.",
+    "Line dry in shade and iron inside out at medium temperature if needed.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "productKey": "mensGodetPanelWideLegJeansInWashedBlack",
+  "styleCode": "DEMO-BTM-0003",
+  "colourSku": "DEMO-BTM-0003-BLK",
+  "name": "Godet Panel Wide Leg Jeans In Washed Black",
+  "category": {
+    "department": "Men",
+    "major": "Bottoms",
+    "category": "Wide Denim",
+    "subcategory": "Godet Panel Wide Leg Jeans"
+  },
+  "colour": {
+    "name": "Washed Black",
+    "code": "BLK",
+    "swatchImage": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_c01.webp"
+  },
+  "price": {
+    "amount": 490,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "An architectural study in two-tone denim, these jeans expand from a defined waistband into dramatic, sweeping A-line legs. Deep inverted front pleats and triangular smoky-charcoal godets create a graphic contrast against the washed-black body, with muted warm-grey stitching tracing the construction. Angular rear pockets, a shallow V-shaped yoke and an antique copper-tone button lend a tailored precision to the oversized silhouette. The generous full-length hem falls over the shoe. Pair with a cropped cobalt knit and an exaggerated lemon-yellow collar to highlight the sculptural proportions.",
+  "details": {
+    "Colour": "Washed black / smoky charcoal contrast",
+    "Composition": "100% Cotton",
+    "Contrast panels": "100% Cotton",
+    "Pocket lining": "100% Cotton",
+    "Fabric": "Rigid denim with visible twill, 13 oz (illustrative specification)",
+    "Wash": "Subtly faded washed black main denim with charcoal contrast panels",
+    "Silhouette": "High-mid waist, exaggerated full-length A-line wide leg",
+    "Waistband": "Structured waistband with belt loops",
+    "Closure": "Antique copper-tone button and concealed zip fly",
+    "Pleats": "Two deep inverted front pleats",
+    "Pockets": "Two slanted front hand pockets and two angular rear patch pockets",
+    "Back construction": "Shallow V-shaped rear yoke and centre seam",
+    "Panel construction": "Triangular contrast denim godet at each outer knee, widening towards hem",
+    "Stitching": "Muted warm-grey contrast topstitching",
+    "Hem": "Extra-wide full-length topstitched hem",
+    "Hardware": "Antique copper-tone button",
+    "Fit": "Fitted at waist, intentionally oversized through leg; hem falls over shoe",
+    "Inseam [Size EU 48]": "82 cm",
+    "Front rise [Size EU 48]": "34 cm",
+    "Made in": "Portugal",
+    "Model [Height]": "188 cm (illustrative reference only)",
+    "Model [Wears]": "EU 48 (illustrative reference only)",
+    "SKU": "DEMO-BTM-0003-BLK"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "availableSizes": [
+      "44",
+      "46",
+      "48",
+      "50",
+      "52"
+    ],
+    "measurements": [
+      {
+        "size": "44",
+        "garmentWaistCm": 74,
+        "garmentHipCm": 112,
+        "frontRiseCm": 32,
+        "backRiseCm": 41,
+        "inseamCm": 82,
+        "outerLegLengthCm": 111,
+        "thighCircumferenceCm": 76,
+        "hemOpeningCircumferenceCm": 88,
+        "ukEquivalent": "34",
+        "usEquivalent": "34"
+      },
+      {
+        "size": "46",
+        "garmentWaistCm": 78,
+        "garmentHipCm": 116,
+        "frontRiseCm": 33,
+        "backRiseCm": 42,
+        "inseamCm": 82,
+        "outerLegLengthCm": 112,
+        "thighCircumferenceCm": 78,
+        "hemOpeningCircumferenceCm": 90,
+        "ukEquivalent": "36",
+        "usEquivalent": "36"
+      },
+      {
+        "size": "48",
+        "garmentWaistCm": 82,
+        "garmentHipCm": 120,
+        "frontRiseCm": 34,
+        "backRiseCm": 43,
+        "inseamCm": 82,
+        "outerLegLengthCm": 113,
+        "thighCircumferenceCm": 80,
+        "hemOpeningCircumferenceCm": 92,
+        "ukEquivalent": "38",
+        "usEquivalent": "38"
+      },
+      {
+        "size": "50",
+        "garmentWaistCm": 86,
+        "garmentHipCm": 124,
+        "frontRiseCm": 35,
+        "backRiseCm": 44,
+        "inseamCm": 82,
+        "outerLegLengthCm": 114,
+        "thighCircumferenceCm": 82,
+        "hemOpeningCircumferenceCm": 94,
+        "ukEquivalent": "40",
+        "usEquivalent": "40"
+      },
+      {
+        "size": "52",
+        "garmentWaistCm": 90,
+        "garmentHipCm": 128,
+        "frontRiseCm": 36,
+        "backRiseCm": 45,
+        "inseamCm": 82,
+        "outerLegLengthCm": 115,
+        "thighCircumferenceCm": 84,
+        "hemOpeningCircumferenceCm": 96,
+        "ukEquivalent": "42",
+        "usEquivalent": "42"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Waist, hip, thigh and hem opening are full garment circumferences, measured flat and doubled; thigh and hem are for one leg. Inseam and rise are measured from the crotch seam. The denim has no designed stretch; fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0003-BLK-44",
+      "colourCode": "BLK",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0003-BLK-46",
+      "colourCode": "BLK",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "48",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0003-BLK-48",
+      "colourCode": "BLK",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "50",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0003-BLK-50",
+      "colourCode": "BLK",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "52",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0003-BLK-52",
+      "colourCode": "BLK",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a01.webp",
+    "hoverImage": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen individually generated standalone washed-black colourway views referencing the original indigo concept. No collage crops.",
+    "qualityNote": "AI-generated original concept visuals. Minor variations in hardware appearance, seams, folds, or drape between views are possible.",
+    "modelStyling": "Original fictional adult male with close-cropped natural coiled hair, cobalt-blue cropped brushed knit, oversized lemon-yellow pointed shirt collar and square-toed black leather loafers. Warm neutral off-white studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a01.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a02.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a03.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Pleated waistband, centre button and slanted pocket detail",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a04.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Pleated waistband, centre button and slanted pocket detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Contrast triangular godet and wide hem detail",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a05.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Contrast triangular godet and wide hem detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Rear yoke and angular patch pocket detail",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a06.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Rear yoke and angular patch pocket detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, front editorial view",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a07.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Model wearing jeans, front editorial view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, three-quarter view",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a08.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Model wearing jeans, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, rear view",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a09.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Model wearing jeans, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, side profile",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a10.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Model wearing jeans, side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in jeans",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a11.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Model walking in jeans",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, alternate editorial stance",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a12.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Model wearing jeans, alternate editorial stance",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, waist-to-shoes detail",
+      "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a13.webp",
+      "alt": "Godet Panel Wide Leg Jeans In Washed Black — Model wearing jeans, waist-to-shoes detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/bottoms/mensGodetPanelWideLegJeansInWashedBlack_a01.webp"
+  }
+}
