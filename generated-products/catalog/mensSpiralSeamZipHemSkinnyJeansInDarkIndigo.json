@@ -1,0 +1,325 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Fasten zips and wash inside out on a cold gentle cycle.",
+    "Wash separately or with similar dark colours; indigo dye may transfer.",
+    "Do not bleach or tumble dry.",
+    "Line dry in shade; iron inside out on low heat, avoiding hardware.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "productKey": "mensSpiralSeamZipHemSkinnyJeansInDarkIndigo",
+  "styleCode": "DEMO-BTM-0004",
+  "colourSku": "DEMO-BTM-0004-IND",
+  "name": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo",
+  "category": {
+    "department": "Men",
+    "major": "Bottoms",
+    "category": "Skinny",
+    "subcategory": "Spiral Seam Skinny Jeans"
+  },
+  "colour": {
+    "name": "Dark Indigo",
+    "code": "IND",
+    "swatchImage": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_c01.webp"
+  },
+  "price": {
+    "amount": 420,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A graphic exploration of the close-cut silhouette, these skinny jeans trace the contours of the leg with sculptural curved panels in contrasting indigo denim. The sweeping saddle-stitched seams bring movement to the tailored, tapered proportion, while antique brass zip details at the ankles add an unexpected hardware accent. The deep-rinse body is balanced by a lighter blue insert, with a structured waistband and angular front pockets. Cut in cotton stretch denim for a close fit, the jeans are styled here with a boldly coloured cropped knit and refined leather shoes.",
+  "details": {
+    "Colour": "Dark indigo / medium indigo contrast",
+    "Composition": "98% Cotton, 2% Elastane",
+    "Contrast panels": "98% Cotton, 2% Elastane",
+    "Pocket lining": "100% Cotton",
+    "Fabric": "Cotton stretch denim with visible twill, 11 oz (illustrative specification)",
+    "Wash": "Dark rinse main denim with lighter indigo insert panels",
+    "Silhouette": "High-mid waist, close-fitting thigh and narrow tapered full-length leg",
+    "Waistband": "Structured waistband with belt loops",
+    "Closure": "Antique brass-tone button and concealed zip fly",
+    "Pockets": "Two angled front pockets and two rear patch pockets",
+    "Back construction": "Rear yoke and centre seam",
+    "Panel construction": "Curved contrasting indigo insert at each leg",
+    "Stitching": "Saddle-tan contrast topstitching",
+    "Hem": "Narrow hem with short antique brass-tone ankle zips",
+    "Hardware": "Antique brass-tone button and ankle zips",
+    "Fit": "Skinny fit, close through hip, thigh, calf and ankle",
+    "Inseam [Size EU 48]": "78 cm",
+    "Front rise [Size EU 48]": "28 cm",
+    "Made in": "Portugal",
+    "Model [Height]": "185 cm (illustrative reference only)",
+    "Model [Wears]": "EU 48 (illustrative reference only)",
+    "SKU": "DEMO-BTM-0004-IND"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "availableSizes": [
+      "44",
+      "46",
+      "48",
+      "50",
+      "52"
+    ],
+    "measurements": [
+      {
+        "size": "44",
+        "garmentWaistCm": 74,
+        "garmentHipCm": 90,
+        "frontRiseCm": 26,
+        "backRiseCm": 35,
+        "inseamCm": 78,
+        "outerLegLengthCm": 103,
+        "thighCircumferenceCm": 50,
+        "hemOpeningCircumferenceCm": 29,
+        "ukEquivalent": "34",
+        "usEquivalent": "34"
+      },
+      {
+        "size": "46",
+        "garmentWaistCm": 78,
+        "garmentHipCm": 94,
+        "frontRiseCm": 27,
+        "backRiseCm": 36,
+        "inseamCm": 78,
+        "outerLegLengthCm": 104,
+        "thighCircumferenceCm": 52,
+        "hemOpeningCircumferenceCm": 30,
+        "ukEquivalent": "36",
+        "usEquivalent": "36"
+      },
+      {
+        "size": "48",
+        "garmentWaistCm": 82,
+        "garmentHipCm": 98,
+        "frontRiseCm": 28,
+        "backRiseCm": 37,
+        "inseamCm": 78,
+        "outerLegLengthCm": 105,
+        "thighCircumferenceCm": 54,
+        "hemOpeningCircumferenceCm": 31,
+        "ukEquivalent": "38",
+        "usEquivalent": "38"
+      },
+      {
+        "size": "50",
+        "garmentWaistCm": 86,
+        "garmentHipCm": 102,
+        "frontRiseCm": 29,
+        "backRiseCm": 38,
+        "inseamCm": 78,
+        "outerLegLengthCm": 106,
+        "thighCircumferenceCm": 56,
+        "hemOpeningCircumferenceCm": 32,
+        "ukEquivalent": "40",
+        "usEquivalent": "40"
+      },
+      {
+        "size": "52",
+        "garmentWaistCm": 90,
+        "garmentHipCm": 106,
+        "frontRiseCm": 30,
+        "backRiseCm": 39,
+        "inseamCm": 78,
+        "outerLegLengthCm": 107,
+        "thighCircumferenceCm": 58,
+        "hemOpeningCircumferenceCm": 33,
+        "ukEquivalent": "42",
+        "usEquivalent": "42"
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Waist, hip, thigh and hem opening are full garment circumferences, measured flat and doubled; thigh and hem are for one leg. Inseam and rise are measured from the crotch seam. Stretch recovery, fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0004-IND-44",
+      "colourCode": "IND",
+      "priceAmount": 420,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0004-IND-46",
+      "colourCode": "IND",
+      "priceAmount": 420,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "48",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0004-IND-48",
+      "colourCode": "IND",
+      "priceAmount": 420,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "50",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0004-IND-50",
+      "colourCode": "IND",
+      "priceAmount": 420,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "52",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0004-IND-52",
+      "colourCode": "IND",
+      "priceAmount": 420,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a01.webp",
+    "hoverImage": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen individually generated standalone photographs using original product and fictional model references. No collage crops.",
+    "qualityNote": "AI-generated original concept visuals. Minor variations in hardware appearance, seams, folds, or drape between views are possible.",
+    "modelStyling": "Original fictional adult male editorial model with a slender angular face and slightly tousled dark hair, cropped rust-orange brushed knit over a powder-blue pointed shirt collar and dark burgundy leather derby shoes. Warm neutral off-white studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a01.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a02.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a03.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Waistband, button, angular front pocket and curved seam detail",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a04.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Waistband, button, angular front pocket and curved seam detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Contrast curved seam and closed ankle zipper detail",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a05.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Contrast curved seam and closed ankle zipper detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Rear yoke and patch pocket detail",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a06.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Rear yoke and patch pocket detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, front editorial view",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a07.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Model wearing jeans, front editorial view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, three-quarter view",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a08.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Model wearing jeans, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, rear view",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a09.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Model wearing jeans, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, side profile",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a10.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Model wearing jeans, side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in jeans",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a11.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Model walking in jeans",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, alternate editorial stance",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a12.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Model wearing jeans, alternate editorial stance",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jeans, waist-to-shoes detail",
+      "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a13.webp",
+      "alt": "Spiral Seam Zip Hem Skinny Jeans In Dark Indigo — Model wearing jeans, waist-to-shoes detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/bottoms/mensSpiralSeamZipHemSkinnyJeansInDarkIndigo_a01.webp"
+  }
+}
