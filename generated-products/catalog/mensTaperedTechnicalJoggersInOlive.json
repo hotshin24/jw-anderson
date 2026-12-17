@@ -1,0 +1,327 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Gentle machine wash at 30°C with similar colours.",
+    "Fasten buckle and snaps before washing; wash in a laundry bag.",
+    "Do not bleach or tumble dry.",
+    "Line dry in shade; cool iron on reverse away from hardware.",
+    "Follow the verified garment care label before cleaning."
+  ],
+  "productKey": "mensTaperedTechnicalJoggersInOlive",
+  "styleCode": "DEMO-BTM-0002",
+  "colourSku": "DEMO-BTM-0002-OLV",
+  "name": "Tapered Technical Joggers In Olive",
+  "category": {
+    "department": "Men",
+    "major": "Bottoms",
+    "category": "Jogger",
+    "subcategory": "Tapered Technical Joggers"
+  },
+  "colour": {
+    "name": "Olive",
+    "code": "OLV",
+    "swatchImage": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_c01.webp"
+  },
+  "price": {
+    "amount": 390,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "Realised in a deep moss-olive technical nylon, these sculptural joggers recast utility dressing through exaggerated barrel-leg proportions and an architectural construction. An angular fold-over waistband fastens with an offset buckle, while a sweeping curved panel wraps the left thigh around a single envelope flap pocket. The clean opposite leg balances the asymmetry. Cropped hems are finished with adjustable snap tabs, creating a sharply tapered silhouette. Pair with unexpectedly rich colour and refined leather footwear to accentuate the interplay between functional details and playful shape.",
+  "details": {
+    "Colour": "Olive (dark moss green)",
+    "Composition": "92% Polyamide, 8% Elastane",
+    "Pocket lining": "100% Polyester",
+    "Fabric": "Dense, structured matte stretch technical nylon",
+    "Silhouette": "Mid-high rise, sculptural rounded barrel leg with pronounced taper",
+    "Waistband": "Asymmetrical angular fold-over waistband with tonal webbing adjuster",
+    "Closure": "Offset side-release buckle with concealed front fly",
+    "Pockets": "Concealed slash hand pockets and one asymmetric angular envelope flap pocket",
+    "Panel construction": "Sweeping curved overlap panel and curved articulated knee seam on the left leg",
+    "Leg": "Rounded thigh volume, narrow cropped ankle",
+    "Hem": "Flat adjustable snap-tab cuffs",
+    "Hardware": "Dark matte gunmetal-tone buckle and round snaps",
+    "Fit": "Roomy at the hip and thigh, narrow at the ankle",
+    "Inseam [Size EU 48]": "66 cm",
+    "Front rise [Size EU 48]": "34 cm",
+    "Made in": "Portugal",
+    "Model [Height]": "186 cm (illustrative reference only)",
+    "Model [Wears]": "EU 48 (illustrative reference only)",
+    "SKU": "DEMO-BTM-0002-OLV"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "availableSizes": [
+      "44",
+      "46",
+      "48",
+      "50",
+      "52"
+    ],
+    "measurements": [
+      {
+        "size": "44",
+        "garmentWaistCm": 72,
+        "garmentHipCm": 112,
+        "frontRiseCm": 32,
+        "backRiseCm": 41,
+        "inseamCm": 66,
+        "outerLegLengthCm": 94,
+        "thighCircumferenceCm": 72,
+        "hemOpeningCircumferenceCm": 26,
+        "ukEquivalent": "34",
+        "usEquivalent": "34",
+        "garmentWaistAdjustedMinCm": 68
+      },
+      {
+        "size": "46",
+        "garmentWaistCm": 76,
+        "garmentHipCm": 116,
+        "frontRiseCm": 33,
+        "backRiseCm": 42,
+        "inseamCm": 66,
+        "outerLegLengthCm": 95,
+        "thighCircumferenceCm": 74,
+        "hemOpeningCircumferenceCm": 27,
+        "ukEquivalent": "36",
+        "usEquivalent": "36",
+        "garmentWaistAdjustedMinCm": 72
+      },
+      {
+        "size": "48",
+        "garmentWaistCm": 80,
+        "garmentHipCm": 120,
+        "frontRiseCm": 34,
+        "backRiseCm": 43,
+        "inseamCm": 66,
+        "outerLegLengthCm": 96,
+        "thighCircumferenceCm": 76,
+        "hemOpeningCircumferenceCm": 28,
+        "ukEquivalent": "38",
+        "usEquivalent": "38",
+        "garmentWaistAdjustedMinCm": 76
+      },
+      {
+        "size": "50",
+        "garmentWaistCm": 84,
+        "garmentHipCm": 124,
+        "frontRiseCm": 35,
+        "backRiseCm": 44,
+        "inseamCm": 66,
+        "outerLegLengthCm": 97,
+        "thighCircumferenceCm": 78,
+        "hemOpeningCircumferenceCm": 29,
+        "ukEquivalent": "40",
+        "usEquivalent": "40",
+        "garmentWaistAdjustedMinCm": 80
+      },
+      {
+        "size": "52",
+        "garmentWaistCm": 88,
+        "garmentHipCm": 128,
+        "frontRiseCm": 36,
+        "backRiseCm": 45,
+        "inseamCm": 66,
+        "outerLegLengthCm": 98,
+        "thighCircumferenceCm": 80,
+        "hemOpeningCircumferenceCm": 30,
+        "ukEquivalent": "42",
+        "usEquivalent": "42",
+        "garmentWaistAdjustedMinCm": 84
+      }
+    ],
+    "note": "Illustrative garment measurements, not body measurements. Waist figures represent the nominal and minimum adjusted circumference; no elastic stretch is implied. Waist, hip, thigh and hem opening are full garment circumferences, measured flat and doubled. Inseam and rise are measured from the crotch seam. Fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0002-OLV-44",
+      "colourCode": "OLV",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0002-OLV-46",
+      "colourCode": "OLV",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "48",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0002-OLV-48",
+      "colourCode": "OLV",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "50",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0002-OLV-50",
+      "colourCode": "OLV",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "52",
+      "sizeSystem": "EU",
+      "sku": "DEMO-BTM-0002-OLV-52",
+      "colourCode": "OLV",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a01.webp",
+    "hoverImage": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen individually generated olive colourway views referencing the original black concept, with the back product view regenerated after quality review. No collage crops.",
+    "qualityNote": "AI-generated original concept visuals. Minor variations in hardware appearance, seams, folds, or drape between views are possible.",
+    "modelStyling": "Original fictional angular-faced adult male editorial model with short dark textured hair, deep wine-plum cropped knit over a slate-blue shirt collar, sculptural moss-olive technical joggers and dark chocolate square-toed derby shoes; neutral off-white studio backdrop."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front view",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a01.webp",
+      "alt": "Tapered Technical Joggers In Olive — Front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back view",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a02.webp",
+      "alt": "Tapered Technical Joggers In Olive — Back view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a03.webp",
+      "alt": "Tapered Technical Joggers In Olive — Three-quarter product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Asymmetric folded waistband and offset buckle detail",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a04.webp",
+      "alt": "Tapered Technical Joggers In Olive — Asymmetric folded waistband and offset buckle detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Curved overlay and envelope flap pocket detail",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a05.webp",
+      "alt": "Tapered Technical Joggers In Olive — Curved overlay and envelope flap pocket detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Tapered ankle and flat snap-tab cuff detail",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a06.webp",
+      "alt": "Tapered Technical Joggers In Olive — Tapered ankle and flat snap-tab cuff detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing joggers, front editorial view",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a07.webp",
+      "alt": "Tapered Technical Joggers In Olive — Model wearing joggers, front editorial view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing joggers, three-quarter view",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a08.webp",
+      "alt": "Tapered Technical Joggers In Olive — Model wearing joggers, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing joggers, rear view",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a09.webp",
+      "alt": "Tapered Technical Joggers In Olive — Model wearing joggers, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing joggers, left side profile",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a10.webp",
+      "alt": "Tapered Technical Joggers In Olive — Model wearing joggers, left side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in joggers",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a11.webp",
+      "alt": "Tapered Technical Joggers In Olive — Model walking in joggers",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing joggers, contrasting editorial stance",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a12.webp",
+      "alt": "Tapered Technical Joggers In Olive — Model wearing joggers, contrasting editorial stance",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing joggers, waist-to-shoes detail",
+      "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a13.webp",
+      "alt": "Tapered Technical Joggers In Olive — Model wearing joggers, waist-to-shoes detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/bottoms/mensTaperedTechnicalJoggersInOlive_a01.webp"
+  }
+}
