@@ -1,0 +1,337 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "mensFoldedSaddleLowTopSneakersInOxbloodAndChalk",
+  "styleCode": "DEMO-FTW-0003",
+  "colourSku": "DEMO-FTW-0003-OXBCHK",
+  "name": "Folded Saddle Low Top Sneakers In Oxblood And Chalk",
+  "category": {
+    "department": "Men",
+    "major": "Shoes",
+    "category": "Sneakers",
+    "subcategory": "Low-Top Sneakers"
+  },
+  "colour": {
+    "name": "Oxblood / Chalk",
+    "code": "OXBCHK",
+    "swatchImage": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_c01.webp"
+  },
+  "price": {
+    "amount": 620,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "An exploration of folded volume in a low-profile sneaker, crafted in deep oxblood calf leather with a sharply articulated chalk suede saddle. A raised diagonal ridge catches the light across the quarter, creating the impression of a folded plane suspended above the supple leather upper. The integrated suede lace facing, elongated almond toe and angular stepped heel of the molded cupsole combine the restraint of a tailored shoe with a sculptural, everyday silhouette. Finished with flat chalk laces and a slim oxblood rubber tread. Pair with cropped, generous tailoring and tonal knitwear to reveal the contrast of materials and the geometric sole.",
+  "details": {
+    "Colour": "Deep oxblood burgundy / chalk off-white",
+    "Composition [Outer]": "70% Calf Leather | 30% Calf Suede (illustrative component proportion)",
+    "Composition [Lining]": "100% Calf Leather",
+    "Composition [Insole]": "Leather-covered cushioned foam footbed",
+    "Composition [Outsole]": "100% Rubber",
+    "Composition [Midsole]": "Molded chalk rubber cupsole",
+    "Fabric": "Fine-grain matte leather body; lightly napped suede saddle and lace facing",
+    "Silhouette": "Low-top, elongated broad almond toe, low padded collar",
+    "Toe Shape": "Broad almond toe",
+    "Closure": "Flat chalk laces through four pairs of blind eyelets",
+    "Hardware": "No exposed metal hardware",
+    "Construction": "Angular folded suede saddle with raised diagonal ridge, integrated eyestay and tonal topstitching; oxblood toe, tongue and heel; faceted stepped heel bevel",
+    "Padded Collar": "Low padded leather collar",
+    "Sole Height": "3.2 cm heel / 2.3 cm forefoot (illustrative)",
+    "Outsole": "Thin oxblood rubber tread with herringbone areas and central bridge",
+    "Fit": "Regular fit; low-profile silhouette and generous almond-shaped toe",
+    "Made in": "Portugal",
+    "Model [Wears]": "EU 42 (illustrative reference only)",
+    "Model [Height]": "186 cm (illustrative reference only)",
+    "SKU": "DEMO-FTW-0003-OXBCHK"
+  },
+  "careInstructions": [
+    "Brush suede gently with a dedicated suede brush when dry.",
+    "Wipe smooth leather with a soft, lightly dampened cloth; avoid wetting the contrast suede.",
+    "Apply an appropriate leather conditioner to the smooth leather only, testing on a concealed area first.",
+    "Air dry away from direct sunlight and heat; avoid immersion and machine washing.",
+    "Store in a dust bag with shoe trees or soft paper to preserve shape. Follow verified manufacturer care labels before cleaning."
+  ],
+  "sizeGuide": {
+    "system": "EU",
+    "fit": "Regular fit",
+    "availableSizes": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "measurements": [
+      {
+        "size": "39",
+        "recommendedFootLengthCm": 24.5,
+        "illustrativeInternalLengthCm": 25.5,
+        "illustrativeForefootWidthCm": 9.2
+      },
+      {
+        "size": "40",
+        "recommendedFootLengthCm": 25.2,
+        "illustrativeInternalLengthCm": 26.2,
+        "illustrativeForefootWidthCm": 9.3
+      },
+      {
+        "size": "41",
+        "recommendedFootLengthCm": 25.8,
+        "illustrativeInternalLengthCm": 26.8,
+        "illustrativeForefootWidthCm": 9.4
+      },
+      {
+        "size": "42",
+        "recommendedFootLengthCm": 26.5,
+        "illustrativeInternalLengthCm": 27.5,
+        "illustrativeForefootWidthCm": 9.6
+      },
+      {
+        "size": "43",
+        "recommendedFootLengthCm": 27.2,
+        "illustrativeInternalLengthCm": 28.2,
+        "illustrativeForefootWidthCm": 9.7
+      },
+      {
+        "size": "44",
+        "recommendedFootLengthCm": 27.9,
+        "illustrativeInternalLengthCm": 28.9,
+        "illustrativeForefootWidthCm": 9.8
+      },
+      {
+        "size": "45",
+        "recommendedFootLengthCm": 28.5,
+        "illustrativeInternalLengthCm": 29.5,
+        "illustrativeForefootWidthCm": 9.9
+      },
+      {
+        "size": "46",
+        "recommendedFootLengthCm": 29.2,
+        "illustrativeInternalLengthCm": 30.2,
+        "illustrativeForefootWidthCm": 10.0
+      }
+    ],
+    "note": "Fictional size and last measurements for portfolio demonstration only. Foot length is measured from heel to longest toe; internal length includes approximately 1 cm allowance. Actual fit and footbed dimensions are untested."
+  },
+  "variants": [
+    {
+      "size": "39",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0003-OXBCHK-39",
+      "colourCode": "OXBCHK",
+      "priceAmount": 620,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "40",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0003-OXBCHK-40",
+      "colourCode": "OXBCHK",
+      "priceAmount": 620,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "41",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0003-OXBCHK-41",
+      "colourCode": "OXBCHK",
+      "priceAmount": 620,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "42",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0003-OXBCHK-42",
+      "colourCode": "OXBCHK",
+      "priceAmount": 620,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "43",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0003-OXBCHK-43",
+      "colourCode": "OXBCHK",
+      "priceAmount": 620,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0003-OXBCHK-44",
+      "colourCode": "OXBCHK",
+      "priceAmount": 620,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "45",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0003-OXBCHK-45",
+      "colourCode": "OXBCHK",
+      "priceAmount": 620,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0003-OXBCHK-46",
+      "colourCode": "OXBCHK",
+      "priceAmount": 620,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a01.webp",
+    "hoverImage": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen separately generated standalone photographs. The approved a01 defines exact shoe construction and colour; a02 and a03 support alternate angles and a07 establishes fictional model identity and styling. No collage crops. The swatch is derived from a01.",
+    "qualityNote": "AI-generated fictional product photography. Visual contact-sheet inspection checked leather and suede colour, folded saddle geometry, lace count, toe and heel shape, sole, model and styling continuity. Minor differences in fold depth, surface texture, lace tension, tread and drape may persist; construction and fitting specifications are illustrative.",
+    "modelStyling": "Fictional adult male model with dark brown skin, pronounced cheekbones and close-cropped bleached-blond hair. Tobacco-cinnamon sculpturally draped long-sleeve knit, dark pine-green cropped wide pleated trousers and oatmeal ribbed socks; no accessories. Warm neutral studio and understated editorial posture."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Lateral product side profile",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a01.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — Lateral product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear heel view",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a02.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — Product rear heel view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product front three-quarter view",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a03.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — Product front three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Folded saddle suede and eyestay detail",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a04.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — Folded saddle suede and eyestay detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Outsole tread view",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a05.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — Outsole tread view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Elevated collar and lining view",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a06.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — Elevated collar and lining view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front view",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a07.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — Model front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter view",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a08.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — Model three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a09.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a10.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — Model side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a11.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model alternate editorial pose",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a12.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — Model alternate editorial pose",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "On-foot close-up",
+      "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a13.webp",
+      "alt": "Folded Saddle Low Top Sneakers In Oxblood And Chalk — On-foot close-up",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/shoes/mensFoldedSaddleLowTopSneakersInOxbloodAndChalk_a01.webp"
+  }
+}
