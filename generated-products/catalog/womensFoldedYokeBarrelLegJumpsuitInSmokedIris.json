@@ -1,0 +1,334 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Professional dry clean only; inform cleaner of the structured folded yoke and cotton-wool blend.",
+    "Do not wash, bleach or tumble dry.",
+    "Steam gently from the reverse using a pressing cloth; do not flatten the folded shoulder construction.",
+    "Hang on a padded hanger with the sculptural fold supported; avoid crushing the shoulder in storage.",
+    "Follow verified care label before cleaning."
+  ],
+  "productKey": "womensFoldedYokeBarrelLegJumpsuitInSmokedIris",
+  "styleCode": "DEMO-DRS-0001",
+  "colourSku": "DEMO-DRS-0001-SIR",
+  "name": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris",
+  "category": {
+    "department": "Women",
+    "major": "Dresses",
+    "category": "Jumpsuit",
+    "subcategory": "Sculptural Tailored Barrel Leg Jumpsuit"
+  },
+  "colour": {
+    "name": "Smoked Iris",
+    "code": "SIR",
+    "swatchImage": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_c01.webp"
+  },
+  "price": {
+    "amount": 990,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A study in architectural proportion, this sleeveless jumpsuit is cut from compact cotton-wool gabardine in Smoked Iris, a nuanced cool violet with a muted blue undertone. A layered, angular yoke folds over the right shoulder and sweeps diagonally across the tailored bodice, meeting the opposite waist in a sharp point. The defined waist seam opens into voluminous barrel legs shaped by curved front panel seams and tapered at the ankle. Back shaping darts and a concealed zip maintain a clean rear silhouette. Pair with chalk ivory pointed slingbacks to offset the subdued jewel-like hue and accentuate the sculptural lines.",
+  "details": {
+    "Colour": "Smoked Iris, a muted cool medium-dark iris violet with a blue undertone",
+    "Composition": "Main: 65% Cotton, 35% Wool",
+    "Fabric": "Compact matte cotton-wool gabardine with fine diagonal twill and structured hand (approximately 320 gsm; illustrative specification)",
+    "Lining": "Bodice: 100% Cupro; legs unlined (illustrative specification)",
+    "Silhouette": "Sleeveless fitted bodice, high defined waist and voluminous tapered barrel legs",
+    "Neckline": "Round jewel neck",
+    "Shoulder construction": "Single layered angular folded yoke over the right shoulder, with diagonal triangular extension to the opposite waist; left armhole plain",
+    "Front construction": "Integrated one-piece bodice and trouser construction with uninterrupted horizontal waist seam; curved panel seam on each outer-front leg",
+    "Back construction": "Clean fitted back with two shaping darts, centre seam and restrained rear shoulder projection",
+    "Closure": "Concealed centre-back zip with tonal pull at neckline; design intent extends below waist for entry",
+    "Hardware": "Tonal concealed zipper only",
+    "Pockets": "No exterior pockets",
+    "Stitching": "Tonal tailoring; clean folded yoke edges and curved panel seams",
+    "Hem": "Tapered ankle-length legs with narrow stitched hems",
+    "Fit": "Fitted through bust and waist, generous through hip and thigh, curved leg tapered towards ankle",
+    "Inseam [Size UK 8]": "71 cm",
+    "Shoulder to hem [Size UK 8]": "144 cm",
+    "Made in": "Italy",
+    "Model [Height]": "179 cm (illustrative reference only)",
+    "Model [Wears]": "UK 8 (illustrative reference only)",
+    "SKU": "DEMO-DRS-0001-SIR"
+  },
+  "sizeGuide": {
+    "system": "UK",
+    "availableSizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "measurements": [
+      {
+        "size": "6",
+        "garmentBustCm": 84,
+        "garmentWaistCm": 66,
+        "garmentHipCm": 100,
+        "thighCircumferenceCm": 70,
+        "kneeCircumferenceCm": 63,
+        "hemCircumferenceCm": 32,
+        "inseamCm": 70,
+        "frontRiseCm": 31.5,
+        "shoulderToWaistCm": 40.5,
+        "shoulderToHemCm": 142.5,
+        "euEquivalent": "34",
+        "usEquivalent": "2"
+      },
+      {
+        "size": "8",
+        "garmentBustCm": 88,
+        "garmentWaistCm": 70,
+        "garmentHipCm": 104,
+        "thighCircumferenceCm": 72,
+        "kneeCircumferenceCm": 65,
+        "hemCircumferenceCm": 33,
+        "inseamCm": 71,
+        "frontRiseCm": 32.0,
+        "shoulderToWaistCm": 41.0,
+        "shoulderToHemCm": 144.0,
+        "euEquivalent": "36",
+        "usEquivalent": "4"
+      },
+      {
+        "size": "10",
+        "garmentBustCm": 92,
+        "garmentWaistCm": 74,
+        "garmentHipCm": 108,
+        "thighCircumferenceCm": 74,
+        "kneeCircumferenceCm": 67,
+        "hemCircumferenceCm": 34,
+        "inseamCm": 72,
+        "frontRiseCm": 32.5,
+        "shoulderToWaistCm": 41.5,
+        "shoulderToHemCm": 145.5,
+        "euEquivalent": "38",
+        "usEquivalent": "6"
+      },
+      {
+        "size": "12",
+        "garmentBustCm": 96,
+        "garmentWaistCm": 78,
+        "garmentHipCm": 112,
+        "thighCircumferenceCm": 76,
+        "kneeCircumferenceCm": 69,
+        "hemCircumferenceCm": 35,
+        "inseamCm": 73,
+        "frontRiseCm": 33.0,
+        "shoulderToWaistCm": 42.0,
+        "shoulderToHemCm": 147.0,
+        "euEquivalent": "40",
+        "usEquivalent": "8"
+      },
+      {
+        "size": "14",
+        "garmentBustCm": 100,
+        "garmentWaistCm": 82,
+        "garmentHipCm": 116,
+        "thighCircumferenceCm": 78,
+        "kneeCircumferenceCm": 71,
+        "hemCircumferenceCm": 36,
+        "inseamCm": 74,
+        "frontRiseCm": 33.5,
+        "shoulderToWaistCm": 42.5,
+        "shoulderToHemCm": 148.5,
+        "euEquivalent": "42",
+        "usEquivalent": "10"
+      }
+    ],
+    "note": "Illustrative garment measurements only; bust, waist, hip, thigh, knee and hem are full circumferences. Leg measurements are per leg. Shoulder-to-hem follows garment length; inseam follows inner leg seam. Physical construction and fit have not been tested."
+  },
+  "variants": [
+    {
+      "size": "6",
+      "sizeSystem": "UK",
+      "sku": "DEMO-DRS-0001-SIR-06",
+      "colourCode": "SIR",
+      "priceAmount": 990,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "8",
+      "sizeSystem": "UK",
+      "sku": "DEMO-DRS-0001-SIR-08",
+      "colourCode": "SIR",
+      "priceAmount": 990,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "10",
+      "sizeSystem": "UK",
+      "sku": "DEMO-DRS-0001-SIR-10",
+      "colourCode": "SIR",
+      "priceAmount": 990,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "12",
+      "sizeSystem": "UK",
+      "sku": "DEMO-DRS-0001-SIR-12",
+      "colourCode": "SIR",
+      "priceAmount": 990,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "14",
+      "sizeSystem": "UK",
+      "sku": "DEMO-DRS-0001-SIR-14",
+      "colourCode": "SIR",
+      "priceAmount": 990,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a01.webp",
+    "hoverImage": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen individually generated standalone colourway edits using exact matching Terracotta angle references and approved Smoked Iris product and fictional model references. No collage crops. Swatch derived from primary product photo.",
+    "qualityNote": "AI-generated concept imagery. Visual comparison of all thirteen photographs and the Terracotta reference checked the same shoulder fold orientation, curved front panel seams, rear closure, colour family, model identity and styling. Minor variations in tonal shading, drape, fold depth, seam visibility and footwear may remain. Exact closure length and technical construction are illustrative and not physically verified.",
+    "modelStyling": "Original fictional adult Black woman with deep warm brown skin, angular cheekbones, close-cropped natural black coils, natural skin texture and restrained editorial expression. Bare arms, chalk ivory pointed-toe low-heel leather slingback pumps; no jewellery or additional accessories. Warm cream seamless studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front ghost-mannequin view",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a01.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Front ghost-mannequin view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back ghost-mannequin view",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a02.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Back ghost-mannequin view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter front ghost-mannequin view",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a03.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Three-quarter front ghost-mannequin view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Folded right shoulder yoke and diagonal panel detail",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a04.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Folded right shoulder yoke and diagonal panel detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Curved barrel-leg panel seams and tapered ankle hems detail",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a05.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Curved barrel-leg panel seams and tapered ankle hems detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Rear neckline concealed zip, bodice darts and waist seam detail",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a06.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Rear neckline concealed zip, bodice darts and waist seam detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jumpsuit, full-length front view",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a07.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Model wearing jumpsuit, full-length front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jumpsuit, full-length three-quarter view",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a08.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Model wearing jumpsuit, full-length three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jumpsuit, full-length rear view",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a09.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Model wearing jumpsuit, full-length rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jumpsuit, full-length right side profile",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a10.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Model wearing jumpsuit, full-length right side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in jumpsuit",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a11.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Model walking in jumpsuit",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jumpsuit, alternate editorial stance",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a12.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Model wearing jumpsuit, alternate editorial stance",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jumpsuit, folded yoke and bodice detail",
+      "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a13.webp",
+      "alt": "Folded Yoke Barrel Leg Jumpsuit In Smoked Iris — Model wearing jumpsuit, folded yoke and bodice detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/dresses/womensFoldedYokeBarrelLegJumpsuitInSmokedIris_a01.webp"
+  }
+}
