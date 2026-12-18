@@ -1,0 +1,347 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Professional dry clean only; inform cleaner of the contrasting silk-wool faille panel and wool twill body.",
+    "Do not wash, bleach or tumble dry.",
+    "Steam gently from the reverse using a pressing cloth; preserve the structured folded waistband and pressed trouser creases.",
+    "Hang on a padded hanger and avoid crushing the contrast panel.",
+    "Follow verified care label before cleaning."
+  ],
+  "productKey": "womensAsymmetricApronWideLegJumpsuitInInkAndParchment",
+  "styleCode": "DEMO-DRS-0002",
+  "colourSku": "DEMO-DRS-0002-INP",
+  "name": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment",
+  "category": {
+    "department": "Women",
+    "major": "Dresses",
+    "category": "Jumpsuit",
+    "subcategory": "Asymmetric Panel Tailored Wide Leg Jumpsuit"
+  },
+  "colour": {
+    "name": "Ink And Parchment",
+    "code": "INP",
+    "swatchImage": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_c01.webp"
+  },
+  "price": {
+    "amount": 1190,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "An exercise in graphic tailoring and offset proportion, this long-sleeved jumpsuit is cut from deep ink wool twill, interrupted by a single architectural panel of parchment silk-wool faille. The clean square neckline and princess-seamed bodice define the upper silhouette, while subtly flared cuffs echo the sweeping width of the full-length trousers. A folded header at the left front waist anchors the asymmetric apron panel, which descends to a crisp diagonal point over the left thigh. Pressed leg creases and restrained back shaping balance the contrast of textures. Wear with oxblood pointed pumps for a considered accent of colour.",
+  "details": {
+    "Colour": "Deep ink navy with parchment ivory contrast panel",
+    "Composition": "Main: 100% Wool; apron panel: 55% Silk, 45% Wool",
+    "Fabric": "Compact matte wool twill (approximately 290 gsm) with ribbed, structured silk-wool faille (approximately 220 gsm); illustrative specifications",
+    "Lining": "Bodice and sleeves: 100% Cupro; trousers unlined (illustrative specification)",
+    "Silhouette": "Tailored fitted bodice, subtly flared long sleeves, defined high waist and full-length straight wide legs",
+    "Neckline": "Broad square front neckline; higher square back neckline",
+    "Sleeves": "Set-in long sleeves with relaxed flared wrist openings",
+    "Waist construction": "Narrow integrated ink waistband and fixed folded parchment header extending from centre-front to left side",
+    "Apron construction": "Single integrated faille panel attached at left front waist, angled edge and pointed asymmetric hem over left upper thigh; not detachable",
+    "Front construction": "Princess-shaped bodice, integrated waist seam and wide trousers with pressed central creases",
+    "Back construction": "Clean ink back, two shaping darts, centre seam, waistband and concealed zip; narrow contrast panel edge at left side",
+    "Closure": "Concealed centre-back zip with small tonal pull; design intent extends below waist for entry",
+    "Hardware": "Tonal concealed zipper only",
+    "Pockets": "No exterior pockets",
+    "Stitching": "Tonal seams, clean finished edges on contrast panel, pressed trouser creases",
+    "Hem": "Wide full-length trouser hems and angular pointed apron hem",
+    "Fit": "Fitted through bust and waist; generous straight width through legs",
+    "Inseam [Size UK 8]": "82 cm",
+    "Shoulder to hem [Size UK 8]": "155 cm",
+    "Sleeve length [Size UK 8]": "62 cm",
+    "Made in": "Italy",
+    "Model [Height]": "179 cm (illustrative reference only)",
+    "Model [Wears]": "UK 8 (illustrative reference only)",
+    "SKU": "DEMO-DRS-0002-INP"
+  },
+  "sizeGuide": {
+    "system": "UK",
+    "availableSizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "measurements": [
+      {
+        "size": "6",
+        "garmentBustCm": 84,
+        "garmentWaistCm": 66,
+        "garmentHipCm": 96,
+        "thighCircumferenceCm": 65,
+        "hemCircumferenceCm": 68,
+        "inseamCm": 81,
+        "frontRiseCm": 31.5,
+        "shoulderToWaistCm": 40.5,
+        "shoulderToHemCm": 153.5,
+        "sleeveLengthCm": 61.5,
+        "sleeveOpeningCircumferenceCm": 31,
+        "apronLongestLengthCm": 47.5,
+        "euEquivalent": "34",
+        "usEquivalent": "2"
+      },
+      {
+        "size": "8",
+        "garmentBustCm": 88,
+        "garmentWaistCm": 70,
+        "garmentHipCm": 100,
+        "thighCircumferenceCm": 67,
+        "hemCircumferenceCm": 70,
+        "inseamCm": 82,
+        "frontRiseCm": 32.0,
+        "shoulderToWaistCm": 41.0,
+        "shoulderToHemCm": 155.0,
+        "sleeveLengthCm": 62.0,
+        "sleeveOpeningCircumferenceCm": 32,
+        "apronLongestLengthCm": 48.0,
+        "euEquivalent": "36",
+        "usEquivalent": "4"
+      },
+      {
+        "size": "10",
+        "garmentBustCm": 92,
+        "garmentWaistCm": 74,
+        "garmentHipCm": 104,
+        "thighCircumferenceCm": 69,
+        "hemCircumferenceCm": 72,
+        "inseamCm": 83,
+        "frontRiseCm": 32.5,
+        "shoulderToWaistCm": 41.5,
+        "shoulderToHemCm": 156.5,
+        "sleeveLengthCm": 62.5,
+        "sleeveOpeningCircumferenceCm": 33,
+        "apronLongestLengthCm": 48.5,
+        "euEquivalent": "38",
+        "usEquivalent": "6"
+      },
+      {
+        "size": "12",
+        "garmentBustCm": 96,
+        "garmentWaistCm": 78,
+        "garmentHipCm": 108,
+        "thighCircumferenceCm": 71,
+        "hemCircumferenceCm": 74,
+        "inseamCm": 84,
+        "frontRiseCm": 33.0,
+        "shoulderToWaistCm": 42.0,
+        "shoulderToHemCm": 158.0,
+        "sleeveLengthCm": 63.0,
+        "sleeveOpeningCircumferenceCm": 34,
+        "apronLongestLengthCm": 49.0,
+        "euEquivalent": "40",
+        "usEquivalent": "8"
+      },
+      {
+        "size": "14",
+        "garmentBustCm": 100,
+        "garmentWaistCm": 82,
+        "garmentHipCm": 112,
+        "thighCircumferenceCm": 73,
+        "hemCircumferenceCm": 76,
+        "inseamCm": 85,
+        "frontRiseCm": 33.5,
+        "shoulderToWaistCm": 42.5,
+        "shoulderToHemCm": 159.5,
+        "sleeveLengthCm": 63.5,
+        "sleeveOpeningCircumferenceCm": 35,
+        "apronLongestLengthCm": 49.5,
+        "euEquivalent": "42",
+        "usEquivalent": "10"
+      }
+    ],
+    "note": "Illustrative garment measurements only; bust, waist, hip, thigh, hem and sleeve openings are full circumferences. Leg measurements are per leg. Sleeve length is measured from shoulder seam to cuff; apron length from waist to its longest point. Full-length trousers may need hemming based on height and footwear. Actual garment construction and fit have not been tested."
+  },
+  "variants": [
+    {
+      "size": "6",
+      "sizeSystem": "UK",
+      "sku": "DEMO-DRS-0002-INP-06",
+      "colourCode": "INP",
+      "priceAmount": 1190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "8",
+      "sizeSystem": "UK",
+      "sku": "DEMO-DRS-0002-INP-08",
+      "colourCode": "INP",
+      "priceAmount": 1190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "10",
+      "sizeSystem": "UK",
+      "sku": "DEMO-DRS-0002-INP-10",
+      "colourCode": "INP",
+      "priceAmount": 1190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "12",
+      "sizeSystem": "UK",
+      "sku": "DEMO-DRS-0002-INP-12",
+      "colourCode": "INP",
+      "priceAmount": 1190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "14",
+      "sizeSystem": "UK",
+      "sku": "DEMO-DRS-0002-INP-14",
+      "colourCode": "INP",
+      "priceAmount": 1190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a01.webp",
+    "hoverImage": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen individually generated standalone photographs, with a01 defining product construction, a02 defining rear construction and a07 defining fictional model identity and styling. No collage crops. Swatch derived from primary product photo.",
+    "qualityNote": "AI-generated concept imagery. Visual contact-sheet inspection checked apron panel orientation and colour, square neckline, flared sleeves, straight wide-leg cut, rear closure and model/footwear continuity. Minor variations in sheen, crease definition, fold depth, drape, lighting or pose may persist. Technical construction and closure length are fictional and not independently measured.",
+    "modelStyling": "Original fictional adult androgynous woman, light olive-toned skin with natural freckles, angular cheekbones, short copper-auburn side-parted pixie hair, restrained expression and natural makeup. Oxblood pointed-toe leather low block-heel pumps; no jewellery or layering. Warm neutral seamless studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front ghost-mannequin view",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a01.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Front ghost-mannequin view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back ghost-mannequin view",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a02.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Back ghost-mannequin view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter front ghost-mannequin view",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a03.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Three-quarter front ghost-mannequin view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Square neckline, fitted bodice and flared sleeve detail",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a04.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Square neckline, fitted bodice and flared sleeve detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Contrasting asymmetric apron panel, folded waist header and textile detail",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a05.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Contrasting asymmetric apron panel, folded waist header and textile detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Rear neckline, concealed zip, shaping darts and waistband detail",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a06.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Rear neckline, concealed zip, shaping darts and waistband detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jumpsuit, full-length front view",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a07.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Model wearing jumpsuit, full-length front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jumpsuit, full-length three-quarter view",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a08.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Model wearing jumpsuit, full-length three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jumpsuit, full-length rear view",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a09.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Model wearing jumpsuit, full-length rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jumpsuit, full-length left side profile",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a10.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Model wearing jumpsuit, full-length left side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in jumpsuit",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a11.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Model walking in jumpsuit",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jumpsuit, alternate editorial stance",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a12.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Model wearing jumpsuit, alternate editorial stance",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing jumpsuit, neckline, fitted bodice and asymmetric apron detail",
+      "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a13.webp",
+      "alt": "Asymmetric Apron Wide Leg Jumpsuit In Ink And Parchment — Model wearing jumpsuit, neckline, fitted bodice and asymmetric apron detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/dresses/womensAsymmetricApronWideLegJumpsuitInInkAndParchment_a01.webp"
+  }
+}
