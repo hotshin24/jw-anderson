@@ -1,0 +1,313 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "careInstructions": [
+    "Professional dry clean only; inform cleaner of silk satin inset and wool crêpe body.",
+    "Do not wash, bleach or tumble dry.",
+    "Steam from reverse on low setting using a pressing cloth; avoid direct pressing on satin.",
+    "Store hanging from a skirt hanger; protect silk inset from abrasion.",
+    "Follow verified care label before cleaning."
+  ],
+  "productKey": "womensCrescentInsetMidiSkirtInMineralTeal",
+  "styleCode": "DEMO-BTM-0007",
+  "colourSku": "DEMO-BTM-0007-MTL",
+  "name": "Crescent Inset Midi Skirt In Mineral Teal",
+  "category": {
+    "department": "Women",
+    "major": "Bottoms",
+    "category": "Midi Skirt",
+    "subcategory": "Mixed-Material Crescent Inset Midi Skirt"
+  },
+  "colour": {
+    "name": "Mineral Teal",
+    "code": "MTL",
+    "swatchImage": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_c01.webp"
+  },
+  "price": {
+    "amount": 690,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "An architectural interplay of depth and lustre, this high-waisted midi skirt is cut from compact mineral-teal wool crêpe and interrupted by a luminous jewel-tone teal silk satin crescent. A sweeping curved seam arcs from the waist to the opposite knee, opening into a single sculptural satin inset and a pointed asymmetric hem. Tailored through the waist and hips with a gentle A-line flare, the clean back is shaped by darts. Pair with pale pistachio knitwear and oxblood ankle boots to draw out the nuanced contrast of mineral hues and movement.",
+  "details": {
+    "Colour": "Deep muted mineral teal with a luminous jewel-tone teal satin inset",
+    "Composition": "Main: 100% Wool; inset: 100% Silk",
+    "Lining": "100% Cupro",
+    "Fabric": "Compact matte wool crêpe (approximately 300 gsm) and softly lustrous silk satin (approximately 130 gsm); illustrative specifications",
+    "Silhouette": "High-waisted gently flared A-line midi skirt",
+    "Waistband": "Narrow fitted waistband",
+    "Front construction": "Sweeping curved diagonal seam with a single curved lower-front satin inset",
+    "Back construction": "Clean matte wool back, two shaping darts and a central seam; satin tip visible at one side of hem",
+    "Closure": "Concealed side zip",
+    "Hardware": "Concealed tonal zipper only",
+    "Pockets": "No exterior pockets",
+    "Hem": "Asymmetric midi hem with single pointed satin extension",
+    "Stitching": "Tonal concealed finishing and sweeping curved inset seam",
+    "Fit": "Fitted waist and hip; gentle flare through calf",
+    "Front skirt length [Size UK 8]": "76 cm at shortest point, 85 cm at longest point",
+    "Centre back length [Size UK 8]": "78 cm",
+    "Made in": "Italy",
+    "Model [Height]": "178 cm (illustrative reference only)",
+    "Model [Wears]": "UK 8 (illustrative reference only)",
+    "SKU": "DEMO-BTM-0007-MTL"
+  },
+  "sizeGuide": {
+    "system": "UK",
+    "availableSizes": [
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "measurements": [
+      {
+        "size": "6",
+        "garmentWaistCm": 64,
+        "garmentHipCm": 90,
+        "frontLengthShortestCm": 75,
+        "frontLengthLongestCm": 84,
+        "centerBackLengthCm": 77,
+        "hemSweepCm": 140,
+        "euEquivalent": "34",
+        "usEquivalent": "2"
+      },
+      {
+        "size": "8",
+        "garmentWaistCm": 68,
+        "garmentHipCm": 94,
+        "frontLengthShortestCm": 76,
+        "frontLengthLongestCm": 85,
+        "centerBackLengthCm": 78,
+        "hemSweepCm": 145,
+        "euEquivalent": "36",
+        "usEquivalent": "4"
+      },
+      {
+        "size": "10",
+        "garmentWaistCm": 72,
+        "garmentHipCm": 98,
+        "frontLengthShortestCm": 77,
+        "frontLengthLongestCm": 86,
+        "centerBackLengthCm": 79,
+        "hemSweepCm": 150,
+        "euEquivalent": "38",
+        "usEquivalent": "6"
+      },
+      {
+        "size": "12",
+        "garmentWaistCm": 76,
+        "garmentHipCm": 102,
+        "frontLengthShortestCm": 78,
+        "frontLengthLongestCm": 87,
+        "centerBackLengthCm": 80,
+        "hemSweepCm": 155,
+        "euEquivalent": "40",
+        "usEquivalent": "8"
+      },
+      {
+        "size": "14",
+        "garmentWaistCm": 80,
+        "garmentHipCm": 106,
+        "frontLengthShortestCm": 79,
+        "frontLengthLongestCm": 88,
+        "centerBackLengthCm": 81,
+        "hemSweepCm": 160,
+        "euEquivalent": "42",
+        "usEquivalent": "10"
+      }
+    ],
+    "note": "Illustrative garment measurements only; waist, hip and hem sweep are full circumferences. Lengths from waistband top to shortest and longest points of hem. Physical construction and fit have not been tested."
+  },
+  "variants": [
+    {
+      "size": "6",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0007-MTL-06",
+      "colourCode": "MTL",
+      "priceAmount": 690,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "8",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0007-MTL-08",
+      "colourCode": "MTL",
+      "priceAmount": 690,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "10",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0007-MTL-10",
+      "colourCode": "MTL",
+      "priceAmount": 690,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "12",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0007-MTL-12",
+      "colourCode": "MTL",
+      "priceAmount": 690,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "14",
+      "sizeSystem": "UK",
+      "sku": "DEMO-BTM-0007-MTL-14",
+      "colourCode": "MTL",
+      "priceAmount": 690,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a01.webp",
+    "hoverImage": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen individually generated standalone colourway edits using matching Aubergine angle references and approved Mineral Teal product and fictional model references. No collage crops. Swatch derived from a01.",
+    "qualityNote": "AI-generated concept imagery. Visual inspection checked construction, colour, model consistency and angle coverage; minor differences in sheen, seam visibility, drape, pose and footwear may persist. Closure placement is an illustrative design specification, not independently verified from imagery.",
+    "modelStyling": "Original fictional adult East Asian woman with angular face, natural olive complexion and straight centre-parted jet-black jaw-length bob; pale muted pistachio fitted sleeveless mock-neck fine-gauge knit tucked into waistband, glossy burgundy pointed-square toe low block-heeled ankle boots. Warm cream seamless studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Front ghost-mannequin view",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a01.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Front ghost-mannequin view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Back ghost-mannequin view",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a02.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Back ghost-mannequin view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter front product view",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a03.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Three-quarter front product view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Waistband and sweeping curved seam detail",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a04.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Waistband and sweeping curved seam detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Crescent satin inset and pointed asymmetric hem detail",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a05.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Crescent satin inset and pointed asymmetric hem detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Rear waistband, darts and centre seam detail",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a06.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Rear waistband, darts and centre seam detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing skirt, front editorial view",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a07.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Model wearing skirt, front editorial view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing skirt, three-quarter view",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a08.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Model wearing skirt, three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing skirt, rear view",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a09.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Model wearing skirt, rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing skirt, side profile",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a10.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Model wearing skirt, side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking in skirt",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a11.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Model walking in skirt",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing skirt, alternate editorial stance",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a12.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Model wearing skirt, alternate editorial stance",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing skirt, waist-to-boots detail",
+      "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a13.webp",
+      "alt": "Crescent Inset Midi Skirt In Mineral Teal — Model wearing skirt, waist-to-boots detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/bottoms/womensCrescentInsetMidiSkirtInMineralTeal_a01.webp"
+  }
+}
