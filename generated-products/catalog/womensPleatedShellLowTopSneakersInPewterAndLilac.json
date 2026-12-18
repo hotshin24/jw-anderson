@@ -1,0 +1,337 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "womensPleatedShellLowTopSneakersInPewterAndLilac",
+  "styleCode": "DEMO-FTW-0004",
+  "colourSku": "DEMO-FTW-0004-PWTLIL",
+  "name": "Pleated Shell Low Top Sneakers In Pewter And Lilac",
+  "category": {
+    "department": "Women",
+    "major": "Shoes",
+    "category": "Sneakers",
+    "subcategory": "Low-Top Sneakers"
+  },
+  "colour": {
+    "name": "Pewter / Lilac",
+    "code": "PWTLIL",
+    "swatchImage": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_c01.webp"
+  },
+  "price": {
+    "amount": 590,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "An exploration of folded fabric and soft architectural volume, this low-top sneaker is cut from a subtly lustrous pewter technical satin. Three broad radiating pleats shape the shell-like vamp, secured beneath a single diagonally wrapped lilac leather strap that replaces conventional lacing. The gently rounded toe and padded collar balance sculptural proportion with an understated profile. A molded lilac sole echoes the pleats through three softly sculpted heel channels, tapering into a smooth forefoot above a thin charcoal rubber tread. Wear with asymmetric tailoring and tonal knitwear to reveal the interplay of volume, light and texture.",
+  "details": {
+    "Colour": "Pearlescent pewter gray / dusty lilac; charcoal outsole",
+    "Composition [Outer]": "80% Nylon | 20% Calf Leather (illustrative component proportion)",
+    "Composition [Lining]": "100% Polyester",
+    "Composition [Insole]": "Textile-covered cushioned foam footbed",
+    "Composition [Midsole]": "Molded lightweight EVA, dusty lilac",
+    "Composition [Outsole]": "100% Rubber, charcoal",
+    "Fabric": "Subtly lustrous technical satin nylon and matte calf-leather contrast strap",
+    "Silhouette": "Low-top shell-shaped closed vamp, broad rounded toe and low padded collar",
+    "Toe Shape": "Broad rounded toe",
+    "Closure": "Single broad diagonal calf-leather strap with concealed hook-and-loop fastening (illustrative design intent); no laces",
+    "Hardware": "No exposed metal hardware",
+    "Construction": "Three graduated fixed radiating vamp folds; one tonal stitched leather wrap strap with tapered rounded lateral end; sculptural heel sidewall with three curved channels",
+    "Collar": "Low padded textile collar and short padded tongue",
+    "Sole Height": "3.5 cm heel / 2.4 cm forefoot (illustrative)",
+    "Outsole": "Thin charcoal rubber tread with curved wave sections and central bridge",
+    "Fit": "Regular fit, generous rounded toe",
+    "Made in": "Portugal",
+    "Model [Wears]": "EU 38 (illustrative reference only)",
+    "Model [Height]": "177 cm (illustrative reference only)",
+    "SKU": "DEMO-FTW-0004-PWTLIL"
+  },
+  "careInstructions": [
+    "Remove loose dust using a soft dry cloth or brush.",
+    "Spot-clean technical satin nylon with a lightly dampened cloth; avoid soaking or vigorous scrubbing of folds.",
+    "Wipe matte leather strap separately with a soft cloth; test appropriate leather care products on a concealed area.",
+    "Air dry at room temperature away from heat and sunlight. Do not machine wash.",
+    "Store with soft tissue inside the toe to preserve sculptural folds. Follow verified manufacturer care instructions before cleaning."
+  ],
+  "sizeGuide": {
+    "system": "EU",
+    "fit": "Regular fit",
+    "availableSizes": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "measurements": [
+      {
+        "size": "35",
+        "recommendedFootLengthCm": 22.0,
+        "illustrativeInternalLengthCm": 23.0,
+        "illustrativeForefootWidthCm": 8.5
+      },
+      {
+        "size": "36",
+        "recommendedFootLengthCm": 22.7,
+        "illustrativeInternalLengthCm": 23.7,
+        "illustrativeForefootWidthCm": 8.6
+      },
+      {
+        "size": "37",
+        "recommendedFootLengthCm": 23.3,
+        "illustrativeInternalLengthCm": 24.3,
+        "illustrativeForefootWidthCm": 8.7
+      },
+      {
+        "size": "38",
+        "recommendedFootLengthCm": 24.0,
+        "illustrativeInternalLengthCm": 25.0,
+        "illustrativeForefootWidthCm": 8.9
+      },
+      {
+        "size": "39",
+        "recommendedFootLengthCm": 24.7,
+        "illustrativeInternalLengthCm": 25.7,
+        "illustrativeForefootWidthCm": 9.0
+      },
+      {
+        "size": "40",
+        "recommendedFootLengthCm": 25.4,
+        "illustrativeInternalLengthCm": 26.4,
+        "illustrativeForefootWidthCm": 9.1
+      },
+      {
+        "size": "41",
+        "recommendedFootLengthCm": 26.0,
+        "illustrativeInternalLengthCm": 27.0,
+        "illustrativeForefootWidthCm": 9.2
+      },
+      {
+        "size": "42",
+        "recommendedFootLengthCm": 26.7,
+        "illustrativeInternalLengthCm": 27.7,
+        "illustrativeForefootWidthCm": 9.3
+      }
+    ],
+    "note": "Fictional size and last measurements for portfolio demonstration only. Foot length is measured from heel to longest toe; internal length includes approximately 1 cm allowance. Actual fit and footbed dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "35",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0004-PWTLIL-35",
+      "colourCode": "PWTLIL",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "36",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0004-PWTLIL-36",
+      "colourCode": "PWTLIL",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "37",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0004-PWTLIL-37",
+      "colourCode": "PWTLIL",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "38",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0004-PWTLIL-38",
+      "colourCode": "PWTLIL",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "39",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0004-PWTLIL-39",
+      "colourCode": "PWTLIL",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "40",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0004-PWTLIL-40",
+      "colourCode": "PWTLIL",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "41",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0004-PWTLIL-41",
+      "colourCode": "PWTLIL",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "42",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0004-PWTLIL-42",
+      "colourCode": "PWTLIL",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a01.webp",
+    "hoverImage": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen individually generated standalone photographs. Approved a01 defines construction and color; a02 and a03 provide alternate angles, and a07 establishes fictional model identity and styling. No collage crops. Swatch derived from a01.",
+    "qualityNote": "AI-generated fictional concept photography; visual contact-sheet inspection checked the pleated shell vamp, single strap, sole heel channels, outsole, color, model and styling. Minor variations in fold depth, texture, sheen, stitch spacing, model pose or sole rendering may persist. Construction and fit are fictional and not verified on a physical prototype.",
+    "modelStyling": "Original fictional adult East Asian woman with light olive skin, angular features, straight black chin-length blunt bob and micro fringe; restrained editorial expression. Deep aubergine sleeveless sculpturally draped funnel-neck knit, charcoal asymmetric knee-length tailored wrap skirt, graphite ribbed ankle socks, no jewelry or accessories; warm neutral studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Lateral product side profile",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a01.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — Lateral product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear heel view",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a02.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — Product rear heel view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product front three-quarter view",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a03.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — Product front three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Pleated shell and leather strap detail",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a04.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — Pleated shell and leather strap detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Outsole tread view",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a05.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — Outsole tread view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Elevated collar and lining view",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a06.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — Elevated collar and lining view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front view",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a07.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — Model front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter view",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a08.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — Model three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a09.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a10.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — Model side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a11.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model alternate editorial pose",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a12.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — Model alternate editorial pose",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "On-foot close-up",
+      "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a13.webp",
+      "alt": "Pleated Shell Low Top Sneakers In Pewter And Lilac — On-foot close-up",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/shoes/womensPleatedShellLowTopSneakersInPewterAndLilac_a01.webp"
+  }
+}
