@@ -1,0 +1,337 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "womensOrbitFrameRunnerSneakersInGraphiteAndVermilion",
+  "styleCode": "DEMO-FTW-0006",
+  "colourSku": "DEMO-FTW-0006-GPHVER",
+  "name": "Orbit Frame Runner Sneakers In Graphite And Vermilion",
+  "category": {
+    "department": "Women",
+    "major": "Shoes",
+    "category": "Sneakers",
+    "subcategory": "Running Sneakers"
+  },
+  "colour": {
+    "name": "Graphite / Vermilion",
+    "code": "GPHVER",
+    "swatchImage": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_c01.webp"
+  },
+  "price": {
+    "amount": 650,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "An exploration of sculptural negative space, the Orbit Frame Runner is reimagined in cool graphite technical mesh and a vivid vermilion molded frame. Two apertures articulate the continuous orbit structure: an elongated slanted almond opening at the midfoot and a smaller rounded teardrop at the rear quarter. The frame extends into an integrated eyestay and curved toe rim, secured with flat tonal laces. The original chalk-coloured EVA midsole retains its sweeping oblique recessed channel and flared beveled heel above deep charcoal segmented rubber tread. Pair with a sculptural charcoal jacket and copper-brown tailored culottes for a bold yet balanced study in colour, line and athletic proportion.",
+  "details": {
+    "Colour": "Cool graphite / vermilion; chalk midsole and deep charcoal outsole",
+    "Composition [Outer]": "70% Polyester | 30% Thermoplastic Polyurethane (illustrative component proportion)",
+    "Composition [Lining]": "100% Polyester",
+    "Composition [Insole]": "Textile-covered cushioned foam footbed (illustrative)",
+    "Composition [Midsole]": "Molded EVA, chalk",
+    "Composition [Outsole]": "100% Rubber, deep charcoal",
+    "Fabric": "Fine open technical mesh and smooth matte molded TPU frame",
+    "Silhouette": "Low-cut running-inspired profile with rounded tapered toe, sculpted orbit cage and flared heel",
+    "Toe Shape": "Rounded tapered toe",
+    "Closure": "Five-pair integrated lace-up fastening with flat vermilion laces",
+    "Hardware": "Integrated molded eyelets; no exposed metal hardware",
+    "Construction": "Continuous sculpted TPU frame wrapping the heel and toe rim; two lateral mesh-revealing apertures; recessed single oblique midsole channel and beveled flared heel",
+    "Collar": "Low padded graphite mesh collar and tongue",
+    "Sole Height": "4.5 cm heel / 2.8 cm forefoot (illustrative)",
+    "Outsole": "Deep-charcoal segmented rubber traction tread",
+    "Fit": "Regular fit with rounded forefoot (illustrative)",
+    "Made in": "Portugal",
+    "Model [Wears]": "EU 38 (illustrative reference only)",
+    "Model [Height]": "176 cm (illustrative reference only)",
+    "SKU": "DEMO-FTW-0006-GPHVER"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "fit": "Regular fit",
+    "availableSizes": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "measurements": [
+      {
+        "size": "35",
+        "recommendedFootLengthCm": 22.0,
+        "illustrativeInternalLengthCm": 23.0,
+        "illustrativeForefootWidthCm": 8.5
+      },
+      {
+        "size": "36",
+        "recommendedFootLengthCm": 22.7,
+        "illustrativeInternalLengthCm": 23.7,
+        "illustrativeForefootWidthCm": 8.6
+      },
+      {
+        "size": "37",
+        "recommendedFootLengthCm": 23.3,
+        "illustrativeInternalLengthCm": 24.3,
+        "illustrativeForefootWidthCm": 8.7
+      },
+      {
+        "size": "38",
+        "recommendedFootLengthCm": 24.0,
+        "illustrativeInternalLengthCm": 25.0,
+        "illustrativeForefootWidthCm": 8.9
+      },
+      {
+        "size": "39",
+        "recommendedFootLengthCm": 24.7,
+        "illustrativeInternalLengthCm": 25.7,
+        "illustrativeForefootWidthCm": 9.0
+      },
+      {
+        "size": "40",
+        "recommendedFootLengthCm": 25.3,
+        "illustrativeInternalLengthCm": 26.3,
+        "illustrativeForefootWidthCm": 9.1
+      },
+      {
+        "size": "41",
+        "recommendedFootLengthCm": 26.0,
+        "illustrativeInternalLengthCm": 27.0,
+        "illustrativeForefootWidthCm": 9.2
+      },
+      {
+        "size": "42",
+        "recommendedFootLengthCm": 26.7,
+        "illustrativeInternalLengthCm": 27.7,
+        "illustrativeForefootWidthCm": 9.3
+      }
+    ],
+    "note": "Fictional size and last measurements for portfolio demonstration only. Recommended foot length is heel to longest toe; internal length includes approximately 1 cm allowance. Actual fit and internal dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "35",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0006-GPHVER-35",
+      "colourCode": "GPHVER",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "36",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0006-GPHVER-36",
+      "colourCode": "GPHVER",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "37",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0006-GPHVER-37",
+      "colourCode": "GPHVER",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "38",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0006-GPHVER-38",
+      "colourCode": "GPHVER",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "39",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0006-GPHVER-39",
+      "colourCode": "GPHVER",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "40",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0006-GPHVER-40",
+      "colourCode": "GPHVER",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "41",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0006-GPHVER-41",
+      "colourCode": "GPHVER",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "42",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0006-GPHVER-42",
+      "colourCode": "GPHVER",
+      "priceAmount": 650,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Remove surface dust with a soft dry brush.",
+    "Spot-clean mesh using a lightly dampened soft cloth; avoid saturating the lining.",
+    "Wipe the molded TPU frame and rubber outsole separately using a soft cloth.",
+    "Avoid strong solvents, machine washing and direct heat. Air dry at room temperature.",
+    "Store with soft tissue to maintain the shape of the upper; follow verified manufacturer care instructions before cleaning."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a01.webp",
+    "hoverImage": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen independently generated colour-variation photographs, each referencing its matching approved Sand / Ultramarine source. Approved a01 defines colour; a07 fixes the same original fictional model and styling. No collage crops. Swatch derived from a01.",
+    "qualityNote": "Original AI-generated fictional concept imagery. Visual side-by-side comparison with the original colourway checked the orbit frame, aperture shapes, flat lacing, midsole channel, tread, colour, model and clothing. Small variations in material texture, shoe curvature, lace spacing and tread rendering may remain. Construction and fitting specifications are fictional and have not been physically verified. This is a running-inspired fashion concept, not a tested performance shoe.",
+    "modelStyling": "Original fictional adult female model with light warm olive skin, short close-cropped chestnut-auburn natural curls, subtle freckles, strong eyebrows and high cheekbones, tall slim natural athletic proportions and understated editorial expression; cropped ink-charcoal technical twill jacket with sculptural asymmetric collar and concealed diagonal fastening, copper-brown knee-length structured pleated culottes and navy ribbed ankle socks, no jewellery or bag; warm ivory studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Lateral product side profile",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a01.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — Lateral product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear heel view",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a02.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — Product rear heel view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product front three-quarter view",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a03.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — Product front three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Orbit frame and mesh aperture detail",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a04.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — Orbit frame and mesh aperture detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Outsole tread view",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a05.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — Outsole tread view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Elevated collar and lace-up detail",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a06.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — Elevated collar and lace-up detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front view",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a07.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — Model front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter view",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a08.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — Model three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a09.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a10.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — Model side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a11.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model alternate editorial pose",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a12.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — Model alternate editorial pose",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "On-foot close-up",
+      "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a13.webp",
+      "alt": "Orbit Frame Runner Sneakers In Graphite And Vermilion — On-foot close-up",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/shoes/womensOrbitFrameRunnerSneakersInGraphiteAndVermilion_a01.webp"
+  }
+}
