@@ -1,0 +1,333 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "mensContrastPanelHighTopSneakersInInkAndApricot",
+  "styleCode": "DEMO-FTW-0002",
+  "colourSku": "DEMO-FTW-0002-INKAPR",
+  "name": "Contrast Panel High Top Sneakers In Ink And Apricot",
+  "category": {
+    "department": "Men",
+    "major": "Shoes",
+    "category": "Sneakers",
+    "subcategory": "High-Top Sneakers"
+  },
+  "colour": {
+    "name": "Ink / Apricot",
+    "code": "INKAPR",
+    "swatchImage": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_c01.webp"
+  },
+  "price": {
+    "amount": 390,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A graphic reinterpretation of the canvas high-top, this sneaker pairs deep ink-blue cotton canvas with a softly faded apricot overlay. The lower panel traces an undulating line along the side of the shoe, rising at the heel and midfoot before curving towards the toe, its construction emphasized by two rows of visible stitching. Flat ink-blue laces run through silver-tone eyelets, while a matching rear pull tab, ribbed cream rubber toe cap and substantial cream rubber sole complete the silhouette. Style with cropped black tailoring and a relaxed charcoal overshirt to frame the unexpected colour contrast.",
+  "details": {
+    "Colour": "Ink blue / dusty apricot; cream rubber",
+    "Composition [Outer]": "100% Cotton Canvas",
+    "Composition [Lining]": "100% Cotton",
+    "Composition [Outsole]": "100% Rubber",
+    "Closure": "Flat ink-blue cotton laces through silver-tone eyelets",
+    "Toe Shape": "Round Toe",
+    "Hardware": "Silver-tone eyelets",
+    "Construction": "Wave-shaped contrast canvas panel with two rows of visible topstitching, ribbed cream rubber toe cap, and ink-blue rear pull tab",
+    "Sole Height": "3.5 cm",
+    "Made in": "Vietnam",
+    "Fit": "Regular fit",
+    "Model [Wears]": "EU 42 (illustrative reference only)",
+    "Model [Height]": "182 cm (illustrative reference only)",
+    "SKU": "DEMO-FTW-0002-INKAPR",
+    "Fabric": "Matte woven cotton canvas with contrast cotton canvas overlay",
+    "Silhouette": "High-top ankle profile with sculpted wave-shaped side panels, rounded ribbed toe cap and substantial sole",
+    "Outsole": "Cream rubber, herringbone tread"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "fit": "Regular fit",
+    "availableSizes": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "note": "Fictional size and last measurements for portfolio demonstration only. Foot length is measured from heel to longest toe; internal length includes approximately 1 cm allowance. Actual fit and internal dimensions have not been physically tested. The size range matches the Cream And Black colourway.",
+    "measurements": [
+      {
+        "size": "39",
+        "recommendedFootLengthCm": 24.7,
+        "illustrativeInternalLengthCm": 25.7,
+        "illustrativeForefootWidthCm": 9.3
+      },
+      {
+        "size": "40",
+        "recommendedFootLengthCm": 25.4,
+        "illustrativeInternalLengthCm": 26.4,
+        "illustrativeForefootWidthCm": 9.4
+      },
+      {
+        "size": "41",
+        "recommendedFootLengthCm": 26.0,
+        "illustrativeInternalLengthCm": 27.0,
+        "illustrativeForefootWidthCm": 9.5
+      },
+      {
+        "size": "42",
+        "recommendedFootLengthCm": 26.7,
+        "illustrativeInternalLengthCm": 27.7,
+        "illustrativeForefootWidthCm": 9.7
+      },
+      {
+        "size": "43",
+        "recommendedFootLengthCm": 27.4,
+        "illustrativeInternalLengthCm": 28.4,
+        "illustrativeForefootWidthCm": 9.8
+      },
+      {
+        "size": "44",
+        "recommendedFootLengthCm": 28.0,
+        "illustrativeInternalLengthCm": 29.0,
+        "illustrativeForefootWidthCm": 9.9
+      },
+      {
+        "size": "45",
+        "recommendedFootLengthCm": 28.7,
+        "illustrativeInternalLengthCm": 29.7,
+        "illustrativeForefootWidthCm": 10.0
+      },
+      {
+        "size": "46",
+        "recommendedFootLengthCm": 29.4,
+        "illustrativeInternalLengthCm": 30.4,
+        "illustrativeForefootWidthCm": 10.1
+      }
+    ]
+  },
+  "variants": [
+    {
+      "size": "39",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-INKAPR-39",
+      "colourCode": "INKAPR",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "40",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-INKAPR-40",
+      "colourCode": "INKAPR",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "41",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-INKAPR-41",
+      "colourCode": "INKAPR",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "42",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-INKAPR-42",
+      "colourCode": "INKAPR",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "43",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-INKAPR-43",
+      "colourCode": "INKAPR",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-INKAPR-44",
+      "colourCode": "INKAPR",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "45",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-INKAPR-45",
+      "colourCode": "INKAPR",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0002-INKAPR-46",
+      "colourCode": "INKAPR",
+      "priceAmount": 390,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Remove loose dirt using a soft brush.",
+    "Spot-clean the canvas with a lightly dampened cloth.",
+    "Air dry away from direct heat.",
+    "Do not machine wash."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a01.webp",
+    "hoverImage": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen independently generated standalone second-colour photographs, referencing the corresponding Cream And Black image and new a01 as the product standard. New a07 is the model and styling reference. No collage crops. Swatch derived from a01.",
+    "qualityNote": "AI-generated fictional concept imagery. Visual contact-sheet comparison checked canvas wave panels, laces, silver-tone eyelets, toe cap, outsole, colour, model and styling. Minor differences in stitch spacing, laces, fabric texture, eyelet rendering and shadows may persist; construction and measurements have not been physically verified.",
+    "modelStyling": "Original fictional adult East Asian male model from the Cream And Black colourway, short tousled black hair, tall slim build, calm expression, charcoal open button-front overshirt with patch chest pocket, cream crewneck top, loose cropped straight black trousers and cream socks; warm neutral studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product side profile",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a01.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — Product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product three-quarter view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a02.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — Product three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product front view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a03.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — Product front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a04.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — Product rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Outsole view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a05.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — Outsole view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Canvas, stitching and eyelet detail",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a06.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — Canvas, stitching and eyelet detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a07.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — Model front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model side view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a08.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — Model side view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a09.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter view",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a10.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — Model three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model seated",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a11.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — Model seated",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a12.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "On-foot detail",
+      "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a13.webp",
+      "alt": "Contrast Panel High Top Sneakers In Ink And Apricot — On-foot detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/shoes/mensContrastPanelHighTopSneakersInInkAndApricot_a01.webp"
+  }
+}
