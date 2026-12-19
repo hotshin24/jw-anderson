@@ -1,0 +1,339 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "mensCrescentFoldDerbyShoesInParchmentAndPetrol",
+  "styleCode": "DEMO-FTW-0007",
+  "colourSku": "DEMO-FTW-0007-PRCPET",
+  "name": "Crescent Fold Derby Shoes In Parchment And Petrol",
+  "category": {
+    "department": "Men",
+    "major": "Shoes",
+    "category": "Dress Shoes",
+    "subcategory": "Derby / Oxford"
+  },
+  "colour": {
+    "name": "Parchment / Petrol",
+    "code": "PRCPET",
+    "swatchImage": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_c01.webp"
+  },
+  "price": {
+    "amount": 795,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A study in contrasting material and sculptural line, the Crescent Fold Derby pairs a warm parchment-toned smooth calf leather vamp with deep petrol finely pebbled calf leather quarters. The asymmetric raised crescent fold sweeps diagonally across the vamp, forming a subtle dimensional lip over the elongated chisel toe. A curved seam brings the two leather finishes together, while three pairs of tonal petrol eyelets and round waxed laces retain the characteristic open Derby construction. The original extended black welt, contoured waist and low flared trapezoidal block heel lend architectural precision to the silhouette. Style with a slate-blue wrap jacket and cropped olive-grey wool tailoring to reveal the distinctive folded upper.",
+  "details": {
+    "Colour": "Warm parchment beige / deep petrol blue-green; black welt, outsole and heel",
+    "Composition [Outer]": "100% Calf Leather (smooth and fine pebbled finishes; illustrative)",
+    "Composition [Lining]": "100% Leather (illustrative)",
+    "Composition [Insole]": "Leather-covered cushioned footbed (illustrative)",
+    "Composition [Welt]": "Leather (illustrative)",
+    "Composition [Outsole]": "100% Rubber (illustrative)",
+    "Composition [Heel]": "Molded rubber block heel (illustrative)",
+    "Fabric": "Smooth semi-matte calfskin vamp and toe; fine pebbled calfskin quarters and heel",
+    "Silhouette": "Open-laced low Derby with elongated rounded chisel toe, raised sculptural vamp fold and low flared block heel",
+    "Toe Shape": "Broad elongated chisel-square toe with rounded corners",
+    "Closure": "Three-pair open Derby lace-up fastening with deep petrol round waxed laces",
+    "Hardware": "Discreet deep petrol eyelets",
+    "Construction": "Asymmetric crescent-fold vamp overlay with a raised free edge and tonal curved stitching; open lace-facing quarters with sweeping seam; extended black welt, sculpted waist and trapezoidal heel",
+    "Stitching": "Subtle tonal topstitching around the folded vamp and curved quarter seam",
+    "Collar": "Low-cut unpadded leather collar and deep petrol lining",
+    "Sole Height": "3.5 cm heel / 1.5 cm forefoot (illustrative)",
+    "Outsole": "Black dress outsole with textured forefoot and heel traction areas (illustrative)",
+    "Fit": "Regular fit with a broad chisel toe (illustrative)",
+    "Made in": "Portugal",
+    "Model [Wears]": "EU 42 (illustrative reference only)",
+    "Model [Height]": "186 cm (illustrative reference only)",
+    "SKU": "DEMO-FTW-0007-PRCPET"
+  },
+  "careInstructions": [
+    "Remove dust using a soft dry cloth or brush.",
+    "Wipe smooth and pebbled calf leather separately with a lightly dampened soft cloth.",
+    "Use a suitable leather conditioner sparingly, testing first on a concealed area; protect the raised vamp fold and avoid flattening it.",
+    "Avoid water immersion, strong solvents, direct heat and prolonged sunlight. Air dry naturally.",
+    "Store in a dust bag with shoe trees or soft tissue. Follow verified manufacturer care instructions before cleaning."
+  ],
+  "sizeGuide": {
+    "system": "EU",
+    "fit": "Regular fit",
+    "availableSizes": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "measurements": [
+      {
+        "size": "39",
+        "recommendedFootLengthCm": 24.5,
+        "illustrativeInternalLengthCm": 25.7,
+        "illustrativeForefootWidthCm": 9.4
+      },
+      {
+        "size": "40",
+        "recommendedFootLengthCm": 25.2,
+        "illustrativeInternalLengthCm": 26.4,
+        "illustrativeForefootWidthCm": 9.5
+      },
+      {
+        "size": "41",
+        "recommendedFootLengthCm": 25.8,
+        "illustrativeInternalLengthCm": 27.0,
+        "illustrativeForefootWidthCm": 9.6
+      },
+      {
+        "size": "42",
+        "recommendedFootLengthCm": 26.5,
+        "illustrativeInternalLengthCm": 27.7,
+        "illustrativeForefootWidthCm": 9.8
+      },
+      {
+        "size": "43",
+        "recommendedFootLengthCm": 27.2,
+        "illustrativeInternalLengthCm": 28.4,
+        "illustrativeForefootWidthCm": 9.9
+      },
+      {
+        "size": "44",
+        "recommendedFootLengthCm": 27.8,
+        "illustrativeInternalLengthCm": 29.0,
+        "illustrativeForefootWidthCm": 10.0
+      },
+      {
+        "size": "45",
+        "recommendedFootLengthCm": 28.5,
+        "illustrativeInternalLengthCm": 29.7,
+        "illustrativeForefootWidthCm": 10.1
+      },
+      {
+        "size": "46",
+        "recommendedFootLengthCm": 29.2,
+        "illustrativeInternalLengthCm": 30.4,
+        "illustrativeForefootWidthCm": 10.2
+      }
+    ],
+    "note": "Fictional size and last measurements for portfolio demonstration only. Recommended foot length is heel to longest toe; internal length includes approximately 1.2 cm allowance. Actual last and fit have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "39",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0007-PRCPET-39",
+      "colourCode": "PRCPET",
+      "priceAmount": 795,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "40",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0007-PRCPET-40",
+      "colourCode": "PRCPET",
+      "priceAmount": 795,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "41",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0007-PRCPET-41",
+      "colourCode": "PRCPET",
+      "priceAmount": 795,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "42",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0007-PRCPET-42",
+      "colourCode": "PRCPET",
+      "priceAmount": 795,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "43",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0007-PRCPET-43",
+      "colourCode": "PRCPET",
+      "priceAmount": 795,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0007-PRCPET-44",
+      "colourCode": "PRCPET",
+      "priceAmount": 795,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "45",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0007-PRCPET-45",
+      "colourCode": "PRCPET",
+      "priceAmount": 795,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0007-PRCPET-46",
+      "colourCode": "PRCPET",
+      "priceAmount": 795,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a01.webp",
+    "hoverImage": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen separately generated individual colour-variation photographs, each referencing the corresponding original Aubergine / Black photograph. Approved a01 defines the new colours and unchanged shoe construction; approved a07 preserves the original fictional model and styling. No collage crops. Swatch derived from a01.",
+    "qualityNote": "AI-generated original fictional product photography. Visual side-by-side comparison checked the colour variation, preserved crescent fold geometry, leather finishes, lacing, quarter seams, heel and welt proportions, model identity, pose and styling. Minor variations in material texture, folds, lace tension and seam definition may remain. Construction and fitting specifications are fictional and have not been physically verified.",
+    "modelStyling": "Original fictional adult male model with medium warm brown complexion, angular features and strong cheekbones, dark ear-length wavy hair, clean-shaven, tall slender natural runway proportions; slate-blue cropped sculptural wrap-front technical twill jacket with broad asymmetric lapel, olive-grey cropped wide pleated wool trousers and charcoal ribbed ankle socks; no jewellery or bag. Warm ivory studio, restrained editorial expression."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product outer three-quarter hero view",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a01.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — Product outer three-quarter hero view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear heel view",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a02.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — Product rear heel view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Elevated front three-quarter view",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a03.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — Elevated front three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Crescent leather fold and grain detail",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a04.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — Crescent leather fold and grain detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Outsole and heel tread view",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a05.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — Outsole and heel tread view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Elevated collar, lacing and vamp view",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a06.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — Elevated collar, lacing and vamp view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front view",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a07.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — Model front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter view",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a08.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — Model three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a09.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a10.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — Model side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a11.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model alternate editorial pose",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a12.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — Model alternate editorial pose",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "On-foot close-up",
+      "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a13.webp",
+      "alt": "Crescent Fold Derby Shoes In Parchment And Petrol — On-foot close-up",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/shoes/mensCrescentFoldDerbyShoesInParchmentAndPetrol_a01.webp"
+  }
+}
