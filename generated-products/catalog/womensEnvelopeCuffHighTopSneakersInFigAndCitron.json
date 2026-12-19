@@ -1,0 +1,345 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "womensEnvelopeCuffHighTopSneakersInFigAndCitron",
+  "styleCode": "DEMO-FTW-0005",
+  "colourSku": "DEMO-FTW-0005-FIGCIT",
+  "name": "Envelope Cuff High Top Sneakers In Fig And Citron",
+  "category": {
+    "department": "Women",
+    "major": "Shoes",
+    "category": "Sneakers",
+    "subcategory": "High-Top Sneakers"
+  },
+  "colour": {
+    "name": "Fig / Citron",
+    "code": "FIGCIT",
+    "swatchImage": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_c01.webp"
+  },
+  "price": {
+    "amount": 720,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "An architectural study in overlapping planes, this laceless high-top sneaker pairs deep fig-coloured calf nubuck with smooth, subtly grained calf leather. The ankle is wrapped in an oversized envelope cuff that tapers into a sharp triangular point along the outer side, with tonal double topstitching tracing the folded edge. A diagonal seam articulates the rounded nubuck vamp while a recessed inner-ankle zipper preserves the clean silhouette. The sculpted citron cupsole rises dramatically at the heel, flowing into a streamlined forefoot above a thin fig-coloured rubber tread. Pair with cropped sculptural tailoring in slate blue or muted earth tones to highlight its unexpected colour and material contrast.",
+  "details": {
+    "Colour": "Deep fig / pale citron; tonal fig outsole",
+    "Composition [Outer]": "100% Calf Leather (smooth leather and nubuck)",
+    "Composition [Lining]": "100% Leather (illustrative)",
+    "Composition [Insole]": "Leather-covered cushioned foam footbed",
+    "Composition [Midsole]": "Molded rubber cupsole with lightweight cushioning insert (illustrative design intent)",
+    "Composition [Outsole]": "100% Rubber, deep fig",
+    "Fabric": "Matte calf nubuck and subtly grained smooth calf leather",
+    "Silhouette": "Laceless ankle-high sneaker with broad rounded toe, envelope cuff and swept heel bumper",
+    "Toe Shape": "Broad rounded toe",
+    "Closure": "Recessed tonal medial ankle zipper; no laces",
+    "Hardware": "Tonal zipper with small pull; no lateral hardware",
+    "Construction": "Single asymmetric overlapping envelope cuff with pointed outer flap; diagonal vamp seam; double tonal topstitch; sculpted continuous cupsole rising around the heel",
+    "Collar": "Ankle-high smooth wrap cuff with softly finished rim",
+    "Sole Height": "3.6 cm heel / 2.5 cm forefoot (illustrative)",
+    "Outsole": "Thin deep-fig rubber tread with geometric chevron recesses",
+    "Fit": "Regular fit, rounded toe and secure ankle cuff (illustrative)",
+    "Made in": "Portugal",
+    "Model [Wears]": "EU 38 (illustrative reference only)",
+    "Model [Height]": "178 cm (illustrative reference only)",
+    "SKU": "DEMO-FTW-0005-FIGCIT"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "fit": "Regular fit",
+    "availableSizes": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "measurements": [
+      {
+        "size": "35",
+        "recommendedFootLengthCm": 22.0,
+        "illustrativeInternalLengthCm": 23.0,
+        "illustrativeForefootWidthCm": 8.5,
+        "illustrativeAnkleOpeningCircumferenceCm": 25.0
+      },
+      {
+        "size": "36",
+        "recommendedFootLengthCm": 22.7,
+        "illustrativeInternalLengthCm": 23.7,
+        "illustrativeForefootWidthCm": 8.6,
+        "illustrativeAnkleOpeningCircumferenceCm": 25.4
+      },
+      {
+        "size": "37",
+        "recommendedFootLengthCm": 23.3,
+        "illustrativeInternalLengthCm": 24.3,
+        "illustrativeForefootWidthCm": 8.7,
+        "illustrativeAnkleOpeningCircumferenceCm": 25.9
+      },
+      {
+        "size": "38",
+        "recommendedFootLengthCm": 24.0,
+        "illustrativeInternalLengthCm": 25.0,
+        "illustrativeForefootWidthCm": 8.9,
+        "illustrativeAnkleOpeningCircumferenceCm": 26.4
+      },
+      {
+        "size": "39",
+        "recommendedFootLengthCm": 24.7,
+        "illustrativeInternalLengthCm": 25.7,
+        "illustrativeForefootWidthCm": 9.0,
+        "illustrativeAnkleOpeningCircumferenceCm": 26.8
+      },
+      {
+        "size": "40",
+        "recommendedFootLengthCm": 25.3,
+        "illustrativeInternalLengthCm": 26.3,
+        "illustrativeForefootWidthCm": 9.1,
+        "illustrativeAnkleOpeningCircumferenceCm": 27.2
+      },
+      {
+        "size": "41",
+        "recommendedFootLengthCm": 26.0,
+        "illustrativeInternalLengthCm": 27.0,
+        "illustrativeForefootWidthCm": 9.2,
+        "illustrativeAnkleOpeningCircumferenceCm": 27.7
+      },
+      {
+        "size": "42",
+        "recommendedFootLengthCm": 26.7,
+        "illustrativeInternalLengthCm": 27.7,
+        "illustrativeForefootWidthCm": 9.3,
+        "illustrativeAnkleOpeningCircumferenceCm": 28.1
+      }
+    ],
+    "note": "Fictional size and last measurements for portfolio demonstration only. Recommended foot length is heel to longest toe; internal length includes approximately 1 cm allowance. Ankle-opening circumference is an illustrative finished-garment measurement with zipper closed. Actual fit and dimensions have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "35",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0005-FIGCIT-35",
+      "colourCode": "FIGCIT",
+      "priceAmount": 720,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "36",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0005-FIGCIT-36",
+      "colourCode": "FIGCIT",
+      "priceAmount": 720,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "37",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0005-FIGCIT-37",
+      "colourCode": "FIGCIT",
+      "priceAmount": 720,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "38",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0005-FIGCIT-38",
+      "colourCode": "FIGCIT",
+      "priceAmount": 720,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "39",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0005-FIGCIT-39",
+      "colourCode": "FIGCIT",
+      "priceAmount": 720,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "40",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0005-FIGCIT-40",
+      "colourCode": "FIGCIT",
+      "priceAmount": 720,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "41",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0005-FIGCIT-41",
+      "colourCode": "FIGCIT",
+      "priceAmount": 720,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "42",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0005-FIGCIT-42",
+      "colourCode": "FIGCIT",
+      "priceAmount": 720,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Gently remove surface dust from nubuck with a soft dedicated nubuck brush.",
+    "Wipe smooth leather separately using a clean soft cloth; test appropriate leather care products in a concealed area.",
+    "Avoid soaking the leather, rubbing cuff edges, and direct heat.",
+    "Wipe rubber cupsole with a lightly dampened cloth, avoiding contact with nubuck.",
+    "Air dry at room temperature. Store with soft tissue to preserve the folded cuff shape. Follow verified manufacturer care instructions before cleaning."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a01.webp",
+    "hoverImage": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen separately generated standalone portfolio photographs. Approved a01 establishes construction and colour; a07 establishes the fictional model identity and styling. No collage crops. Swatch is derived from a01.",
+    "qualityNote": "AI-generated fictional concept imagery. Contact-sheet inspection reviewed the asymmetric overlapping cuff, diagonal vamp seam, medial closure, sculpted sole, colour, model and styling. Small variations in cuff fold depth, stitch appearance, seams, sole curvature and texture may persist. Construction and fitting specifications are fictional and not physically verified.",
+    "modelStyling": "Original fictional adult Black woman with deep brown skin, high cheekbones, closely cropped natural black coils, tall slim natural athletic proportions and a restrained runway expression. Dusty slate-blue sculptural sleeveless asymmetric wrap-front tailored vest; warm mushroom-beige cropped tapered barrel-leg trousers, no visible socks or jewellery, warm neutral studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Lateral product side profile",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a01.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — Lateral product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear heel view",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a02.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — Product rear heel view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product front three-quarter view",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a03.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — Product front three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Envelope cuff and diagonal seam detail",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a04.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — Envelope cuff and diagonal seam detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Outsole tread view",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a05.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — Outsole tread view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Medial zipper and inside profile",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a06.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — Medial zipper and inside profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front view",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a07.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — Model front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter view",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a08.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — Model three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a09.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a10.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — Model side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a11.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model alternate editorial pose",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a12.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — Model alternate editorial pose",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "On-foot close-up",
+      "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a13.webp",
+      "alt": "Envelope Cuff High Top Sneakers In Fig And Citron — On-foot close-up",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/shoes/womensEnvelopeCuffHighTopSneakersInFigAndCitron_a01.webp"
+  }
+}
