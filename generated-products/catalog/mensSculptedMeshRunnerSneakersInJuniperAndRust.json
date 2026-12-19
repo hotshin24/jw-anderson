@@ -1,0 +1,334 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "mensSculptedMeshRunnerSneakersInJuniperAndRust",
+  "styleCode": "DEMO-FTW-0001",
+  "colourSku": "DEMO-FTW-0001-JNPRST",
+  "name": "Sculpted Mesh Runner Sneakers In Juniper And Rust",
+  "category": {
+    "department": "Men",
+    "major": "Shoes",
+    "category": "Sneakers",
+    "subcategory": "Running-inspired Sneakers"
+  },
+  "colour": {
+    "name": "Juniper / Rust",
+    "code": "JNPRST",
+    "swatchImage": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_c01.webp"
+  },
+  "price": {
+    "amount": 490,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "An expressive study of athletic volume, this runner combines richly textured juniper-green mesh with layered, warm rust suede overlays. The sculptural cream rope laces expand into an oversized loop along the outer side, framing the precise curving panel construction and creating an unconventional sense of movement. A substantial off-white EVA midsole is carved into undulating contours, set above a segmented gum-brown rubber tread. Black heel and tongue pull loops add a restrained graphic contrast. Style with relaxed indigo denim and textured neutral knitwear to let the layered materials and unexpected colour pairing take focus.",
+  "details": {
+    "Colour": "Juniper green / rust brown; cream laces and off-white midsole, gum-brown outsole",
+    "Composition [Outer]": "60% Polyester | 40% Suede Leather",
+    "Composition [Lining]": "100% Polyester",
+    "Composition [Outsole]": "100% Rubber",
+    "Composition [Midsole]": "EVA",
+    "Closure": "Cream lace-up with oversized lateral rope-lace loop",
+    "Toe Shape": "Round Toe",
+    "Sole Height": "4.5 cm",
+    "Made in": "Vietnam",
+    "Fit": "Regular fit",
+    "Model [Wears]": "EU 42 (illustrative reference only)",
+    "Model [Height]": "185 cm (illustrative reference only)",
+    "SKU": "DEMO-FTW-0001-JNPRST",
+    "Fabric": "Open polyester mesh with layered suede overlays",
+    "Silhouette": "Rounded low-top running-inspired profile, oversized sculpted loop lacing and thick undulating sole",
+    "Construction": "Curved layered suede panels, sculpted side-loop lacing, black heel and tongue pull loops, padded mesh collar",
+    "Hardware": "No exposed metal hardware (illustrative)",
+    "Outsole": "Segmented gum-brown rubber tread"
+  },
+  "sizeGuide": {
+    "system": "EU",
+    "fit": "Regular fit",
+    "availableSizes": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "note": "Fictional size and last measurements for portfolio demonstration only. Foot length is measured from heel to longest toe; internal length includes approximately 1 cm allowance. Actual fit and internal dimensions have not been physically tested. The size range matches the Cream And Taupe colourway.",
+    "measurements": [
+      {
+        "size": "39",
+        "recommendedFootLengthCm": 24.7,
+        "illustrativeInternalLengthCm": 25.7,
+        "illustrativeForefootWidthCm": 9.5
+      },
+      {
+        "size": "40",
+        "recommendedFootLengthCm": 25.4,
+        "illustrativeInternalLengthCm": 26.4,
+        "illustrativeForefootWidthCm": 9.6
+      },
+      {
+        "size": "41",
+        "recommendedFootLengthCm": 26.0,
+        "illustrativeInternalLengthCm": 27.0,
+        "illustrativeForefootWidthCm": 9.8
+      },
+      {
+        "size": "42",
+        "recommendedFootLengthCm": 26.7,
+        "illustrativeInternalLengthCm": 27.7,
+        "illustrativeForefootWidthCm": 9.9
+      },
+      {
+        "size": "43",
+        "recommendedFootLengthCm": 27.4,
+        "illustrativeInternalLengthCm": 28.4,
+        "illustrativeForefootWidthCm": 10.0
+      },
+      {
+        "size": "44",
+        "recommendedFootLengthCm": 28.0,
+        "illustrativeInternalLengthCm": 29.0,
+        "illustrativeForefootWidthCm": 10.2
+      },
+      {
+        "size": "45",
+        "recommendedFootLengthCm": 28.7,
+        "illustrativeInternalLengthCm": 29.7,
+        "illustrativeForefootWidthCm": 10.3
+      },
+      {
+        "size": "46",
+        "recommendedFootLengthCm": 29.4,
+        "illustrativeInternalLengthCm": 30.4,
+        "illustrativeForefootWidthCm": 10.4
+      }
+    ]
+  },
+  "variants": [
+    {
+      "size": "39",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-JNPRST-39",
+      "colourCode": "JNPRST",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "40",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-JNPRST-40",
+      "colourCode": "JNPRST",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "41",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-JNPRST-41",
+      "colourCode": "JNPRST",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "42",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-JNPRST-42",
+      "colourCode": "JNPRST",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "43",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-JNPRST-43",
+      "colourCode": "JNPRST",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "44",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-JNPRST-44",
+      "colourCode": "JNPRST",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "45",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-JNPRST-45",
+      "colourCode": "JNPRST",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "46",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0001-JNPRST-46",
+      "colourCode": "JNPRST",
+      "priceAmount": 490,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Brush gently with a soft dry brush.",
+    "Wipe the mesh with a lightly dampened cloth; avoid soaking the suede panels.",
+    "Air dry away from direct heat.",
+    "Do not machine wash."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a01.webp",
+    "hoverImage": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen independently generated standalone second-colour photographs, referencing each corresponding Cream And Taupe photograph and approved new a01 as colour and construction standard. New a07 is the shared fictional model and styling standard. No collage crops. Swatch derived from a01.",
+    "qualityNote": "AI-generated fictional concept imagery. Full visual contact-sheet comparison reviewed curving suede panels, sculptural cream rope-lace loops, black pull tabs, undulating midsole, gum tread, colour, model identity and styling. Minor differences in lace routing, mesh texture, stitch spacing and outsole contours may remain. Construction and fit are fictional and have not been physically verified.",
+    "modelStyling": "Original fictional adult male model from Cream And Taupe with light skin, medium-length dark brown curly hair, tall slim build and understated expression; cream textured open-knit crewneck sweater, wide knee-length dark indigo denim Bermuda shorts with tonal contrast seams, cream ribbed crew socks, and black shoulder bag in corresponding existing editorial poses; warm ivory studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product side profile",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a01.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — Product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product three-quarter view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a02.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — Product three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product front view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a03.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — Product front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a04.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — Product rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Outsole view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a05.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — Outsole view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Material and loop-lace detail",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a06.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — Material and loop-lace detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a07.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — Model front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model side view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a08.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — Model side view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a09.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter view",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a10.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — Model three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model seated",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a11.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — Model seated",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a12.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "On-foot detail",
+      "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a13.webp",
+      "alt": "Sculpted Mesh Runner Sneakers In Juniper And Rust — On-foot detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/shoes/mensSculptedMeshRunnerSneakersInJuniperAndRust_a01.webp"
+  }
+}
