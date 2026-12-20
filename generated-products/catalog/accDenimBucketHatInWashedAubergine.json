@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "accDenimBucketHatInWashedAubergine",
+  "styleCode": "DEMO-ACC-0001",
+  "colourSku": "DEMO-ACC-0001-WAU",
+  "name": "Denim Bucket Hat In Washed Aubergine",
+  "category": {
+    "department": "Unisex",
+    "major": "Accessories",
+    "category": "Hats",
+    "subcategory": "Bucket Hats"
+  },
+  "colour": {
+    "name": "Washed Aubergine",
+    "code": "WAU",
+    "swatchImage": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_c01.webp"
+  },
+  "price": {
+    "amount": 190,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A softly structured bucket hat cut from washed aubergine cotton denim, with a muted plum cast and subtly weathered tonal variation. The tapered crown and flat top meet a gently descending brim articulated by closely spaced rings of golden-brown topstitching. A flat-felled side seam and a cream cotton lining complete the utilitarian construction. Wear it with a relaxed ecru shirt and charcoal tailoring for a considered contrast of texture and colour.",
+  "details": {
+    "Colour": "Washed Aubergine",
+    "Composition [Outer]": "100% Cotton Denim",
+    "Composition [Lining]": "100% Cotton",
+    "Finish": "Washed aubergine denim with muted plum-grey tonal variation",
+    "Construction": "Tapered crown, flat top and downward-sloping brim",
+    "Stitching": "Golden-brown contrast topstitching",
+    "Brim Width": "5.5 cm",
+    "Crown Height": "9 cm",
+    "Fit": "Regular fit",
+    "Made in": "Vietnam",
+    "Model [Wears]": "M (illustrative reference only)",
+    "SKU": "DEMO-ACC-0001-WAU"
+  },
+  "sizeGuide": {
+    "system": "INT",
+    "availableSizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "measurements": [
+      {
+        "size": "S",
+        "headCircumferenceCm": 56
+      },
+      {
+        "size": "M",
+        "headCircumferenceCm": 58
+      },
+      {
+        "size": "L",
+        "headCircumferenceCm": 60
+      }
+    ],
+    "note": "Illustrative portfolio dimensions. Measure around the head where the hat will sit. Fit and measurements have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "S",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0001-WAU-S",
+      "colourCode": "WAU",
+      "priceAmount": 190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "M",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0001-WAU-M",
+      "colourCode": "WAU",
+      "priceAmount": 190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "L",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0001-WAU-L",
+      "colourCode": "WAU",
+      "priceAmount": 190,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Spot-clean gently with cold water and a soft cloth.",
+    "Wash darker denim separately if hand washing is necessary.",
+    "Avoid bleach and tumble drying.",
+    "Reshape while damp and air dry in the shade."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a01.webp",
+    "hoverImage": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a07.webp",
+    "generationMethod": "Built-in image generation: 13 independent colour-variant photographs generated with corresponding original Indigo references and approved Washed Aubergine product and model masters. No contact-sheet crops.",
+    "qualityNote": "AI-generated concept photography; subtle differences in fabric folds, tonal shading and stitch spacing may occur between independently generated views.",
+    "swatchQuality": 85
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product front view",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a01.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Product front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product three-quarter view",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a02.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Product three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product side profile",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a03.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Direct overhead crown and brim view",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a04.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Direct overhead crown and brim view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Interior and cotton lining view",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a05.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Interior and cotton lining view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Denim weave and contrast stitching detail",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a06.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Denim weave and contrast stitching detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front portrait",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a07.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Model front portrait",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a08.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Model side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear portrait",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a09.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Model rear portrait",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter portrait",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a10.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Model three-quarter portrait",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model seated",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a11.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Model seated",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a12.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Hat worn close-up",
+      "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a13.webp",
+      "alt": "Denim Bucket Hat In Washed Aubergine — Hat worn close-up",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/accessories/accDenimBucketHatInWashedAubergine_a01.webp"
+  },
+  "modelStyling": {
+    "modelIdentity": "Same fictional model as Indigo colourway: warm olive-brown complexion, dark brown shoulder-length naturally curly hair, understated expression.",
+    "styling": "Relaxed ecru long-sleeved button-down shirt, charcoal relaxed trousers and simple black shoes; no distracting accessories.",
+    "note": "AI-generated fictional model and styling reference."
+  }
+}
