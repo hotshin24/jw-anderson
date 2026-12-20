@@ -1,0 +1,222 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "bagsCanvasFlapBackpackInSageGreen",
+  "styleCode": "DEMO-BAG-0001",
+  "colourSku": "DEMO-BAG-0001-SGE",
+  "name": "Canvas Flap Backpack In Sage Green",
+  "category": {
+    "department": "Unisex",
+    "major": "Bags",
+    "category": "Backpacks",
+    "subcategory": "Backpacks"
+  },
+  "colour": {
+    "name": "Sage Green",
+    "code": "SGE",
+    "swatchImage": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_c01.webp"
+  },
+  "price": {
+    "amount": 590,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A softly structured canvas backpack in a muted sage green, defined by a broad, rounded flap and two sculptural front patch pockets with softly curved edges. Dense matte cotton canvas contrasts with a central black leather buckle strap, finished with a silver-tone prong buckle and precise stitched detailing. The drawstring opening reveals a lined compartment and internal zip pocket, while adjustable padded black shoulder straps and a top handle allow versatile everyday carry. The restrained contrast of natural sage and black pairs effortlessly with stone-grey outerwear and charcoal tailoring.",
+  "details": {
+    "Colour": "Muted sage green / black trim",
+    "Composition [Outer]": "100% Cotton Canvas",
+    "Composition [Trim]": "100% Leather",
+    "Composition [Lining]": "100% Cotton",
+    "Composition [Straps]": "Polyester Webbing",
+    "Hardware": "Silver-tone metal rectangular prong buckle, strap adjusters and drawstring eyelets",
+    "Closure": "Drawstring opening with a central black leather buckle-fastened flap",
+    "Exterior": "Two rounded front flap pockets",
+    "Interior": "One black cotton-lined main compartment and one interior zip pocket",
+    "Carry Options": "Adjustable padded shoulder straps and top carry handle",
+    "Dimensions [H x W x D]": "42 x 31 x 15 cm",
+    "Shoulder Strap Length": "45–85 cm, adjustable",
+    "Top Handle Drop": "8 cm",
+    "Made in": "Vietnam",
+    "Model [Height]": "185 cm (illustrative reference only)",
+    "SKU": "DEMO-BAG-0001-SGE",
+    "Construction": "Rounded rectangular canvas body with a broad curved flap, two projecting rounded front flap pockets, reinforced central leather buckle tab and knotted black drawstrings.",
+    "Weight": "Approx. 780 g (illustrative reference; not measured)"
+  },
+  "sizeGuide": {
+    "system": "ONE_SIZE",
+    "availableSizes": [
+      "One Size"
+    ],
+    "dimensions": {
+      "heightCm": 42,
+      "widthCm": 31,
+      "depthCm": 15,
+      "strapMinLengthCm": 45,
+      "strapMaxLengthCm": 85,
+      "topHandleDropCm": 8,
+      "weightGrams": 780
+    },
+    "note": "Illustrative portfolio dimensions and weight. Capacity, fit, strap length, construction and measurements have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "One Size",
+      "sizeSystem": "ONE_SIZE",
+      "sku": "DEMO-BAG-0001-SGE-OS",
+      "colourCode": "SGE",
+      "priceAmount": 590,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Remove surface dirt with a soft brush.",
+    "Spot-clean the canvas with a damp cloth. Avoid soaking the leather trim.",
+    "Air dry away from direct heat.",
+    "Store in a breathable dust bag. Do not machine wash."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a01.webp",
+    "hoverImage": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen separately generated colour-variant fashion catalogue photographs referencing the same corresponding images of the original Black colourway plus approved sage a01 and a07 as appropriate. No collage crops. Swatch derived from a01.",
+    "qualityNote": "AI-generated original fictional concept photography. Contact-sheet comparison checked the same rounded flap and two front flap pockets, buckle and drawstrings, matte sage canvas and black trim, strap placement, lining, model identity and styling. Minor variations in canvas texture, folds, stitching, hardware visibility, bag proportions and strap length can remain. Physical specifications are illustrative and untested.",
+    "modelStyling": "Same fictional adult male from original black colourway: medium-light complexion, short tidy dark brown hair, tall slim build, neutral expression. Oversized warm stone-grey trench-style cotton coat over oatmeal knit crew-neck, charcoal straight-leg trousers, plain black derby shoes. Warm ivory studio, natural light. Full-length and backpack detail composition; two-shoulder carry except a10 single-shoulder carry."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product front view",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a01.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Product front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product three-quarter view",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a02.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Product three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product side profile",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a03.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear view",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a04.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Product rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Open main compartment and interior zip pocket",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a05.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Open main compartment and interior zip pocket",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Canvas and buckle detail",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a06.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Canvas and buckle detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model rear three-quarter view",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a07.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Model rear three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a08.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Model side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a09.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model front three-quarter, one-shoulder carry",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a10.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Model front three-quarter, one-shoulder carry",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model seated",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a11.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Model seated",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a12.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Backpack worn close-up",
+      "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a13.webp",
+      "alt": "Canvas Flap Backpack In Sage Green — Backpack worn close-up",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/bags/bagsCanvasFlapBackpackInSageGreen_a01.webp"
+  }
+}
