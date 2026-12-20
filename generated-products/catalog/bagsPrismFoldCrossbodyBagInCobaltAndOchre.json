@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "bagsPrismFoldCrossbodyBagInCobaltAndOchre",
+  "styleCode": "DEMO-BAG-0002",
+  "colourSku": "DEMO-BAG-0002-CBLOCH",
+  "name": "Prism Fold Crossbody Bag In Cobalt And Ochre",
+  "category": {
+    "department": "Unisex",
+    "major": "Bags",
+    "category": "Crossbody Bags",
+    "subcategory": "Crossbody"
+  },
+  "colour": {
+    "name": "Cobalt / Ochre",
+    "code": "CBLOCH",
+    "swatchImage": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_c01.webp"
+  },
+  "price": {
+    "amount": 1095,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "Inspired by folded geometric surfaces, the Prism Fold Crossbody Bag is crafted in deep cobalt calf leather with an origami-like ochre suede triangle forming a raised diagonal ridge across the asymmetric envelope flap. Its angular body, clipped lower corners and faceted gussets create an architectural silhouette with functional depth. A restrained brushed silver bar accents the lower flap tip, while the adjustable cobalt leather strap attaches at the side tabs for versatile crossbody or shoulder carry. A lined main compartment with an interior zip pocket provides organised space for daily essentials. Pair with sculptural tailoring or softly draped outerwear to highlight the contrast between saturated leather and tactile suede.",
+  "details": {
+    "Colour": "Deep cobalt ultramarine / golden-brown ochre",
+    "Composition [Outer]": "Calf Leather and Calf Suede (illustrative)",
+    "Composition [Trim]": "100% Calf Leather (illustrative)",
+    "Composition [Lining]": "Warm brown micro-suede (illustrative)",
+    "Composition [Straps]": "100% Calf Leather (illustrative)",
+    "Hardware": "Brushed silver-tone rectangular strap rings, slider and small horizontal flap bar",
+    "Closure": "Asymmetric envelope flap with central magnetic snap and decorative silver bar at lower right (illustrative construction)",
+    "Silhouette": "Compact asymmetric trapezoidal body with clipped lower corners and faceted gussets",
+    "Construction": "Single raised triangular ochre suede fold tapering diagonally across cobalt envelope flap; angled top edge; structured base; fine tonal stitching and blue edge paint",
+    "Exterior": "Sculptural front flap; clean cobalt back; no exterior pocket",
+    "Interior": "One main lined compartment and one interior zip pocket",
+    "Carry Options": "Single adjustable crossbody or shoulder strap",
+    "Dimensions [H x W x D]": "18 x 27 x 9 cm (illustrative)",
+    "Weight": "Approx. 650 g (illustrative)",
+    "Shoulder Strap Length": "85–125 cm, adjustable (illustrative)",
+    "Strap Width": "Approx. 3 cm (illustrative)",
+    "Made in": "Italy",
+    "Model [Height]": "185 cm (illustrative reference only)",
+    "SKU": "DEMO-BAG-0002-CBLOCH"
+  },
+  "sizeGuide": {
+    "system": "ONE_SIZE",
+    "availableSizes": [
+      "One Size"
+    ],
+    "dimensions": {
+      "heightCm": 18,
+      "widthCm": 27,
+      "depthCm": 9,
+      "strapMinLengthCm": 85,
+      "strapMaxLengthCm": 125,
+      "strapWidthCm": 3,
+      "weightGrams": 650
+    },
+    "note": "Illustrative portfolio dimensions and weight. Capacity, strap length, fit, hardware strength and all measurements have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "One Size",
+      "sizeSystem": "ONE_SIZE",
+      "sku": "DEMO-BAG-0002-CBLOCH-OS",
+      "colourCode": "CBLOCH",
+      "priceAmount": 1095,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Remove surface dust with a soft dry cloth on smooth leather and a dedicated soft brush on suede.",
+    "Protect suede from water, oil, abrasive surfaces and colour transfer. Test any approved treatment on a concealed area.",
+    "Use leather conditioner sparingly on smooth leather only, avoiding suede and hardware.",
+    "Wipe silver-tone hardware gently with a clean dry cloth. Keep away from solvents, direct heat and moisture.",
+    "Store in an individual dust bag with light stuffing to support the angular shape and folded panel. Follow verified manufacturer care instructions before cleaning."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a01.webp",
+    "hoverImage": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen individually generated fashion catalogue photographs. Approved a01 defines original product design and colour; approved a07 establishes fictional model identity and styling. No collage crops. Swatch derived from a01.",
+    "qualityNote": "AI-generated original fictional portfolio photography. Contact-sheet inspection checked cobalt/ochre colours, angular body, triangular suede ridge, flap-tip silver bar, matching side rings and strap adjuster, interior main compartment and pocket, model identity and styling. Minor AI variations in leather texture, fold depth, strap length, hardware position/visibility and reflections, proportions and opening geometry may remain. Physical dimensions, weight, closure function, capacity and structural performance have not been verified.",
+    "modelStyling": "Original fictional adult male editorial model with deep brown skin, natural complexion, close-cropped dark hair, defined cheekbones and tall natural proportions, restrained expression. Dusty lilac-grey structured collarless wool jacket with asymmetric overlapping closure and angular shoulders, dark espresso pleated wide tailored trousers; dark brown footwear when visible, no other bag, jewellery or accessories. Main carry left shoulder to right front hip; a09 slides bag to rear right hip, a12 single-shoulder carry. Same warm ivory studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product front three-quarter hero view",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a01.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — Product front three-quarter hero view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear three-quarter view",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a02.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — Product rear three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Elevated front three-quarter view",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a03.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — Elevated front three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Folded suede flap and bar clasp detail",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a04.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — Folded suede flap and bar clasp detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Open compartment and interior pocket",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a05.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — Open compartment and interior pocket",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Strap hardware and faceted gusset detail",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a06.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — Strap hardware and faceted gusset detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front crossbody view",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a07.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — Model front crossbody view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter crossbody view",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a08.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — Model three-quarter crossbody view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a09.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a10.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — Model side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking crossbody",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a11.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — Model walking crossbody",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model alternate editorial pose",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a12.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — Model alternate editorial pose",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "On-body bag detail",
+      "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a13.webp",
+      "alt": "Prism Fold Crossbody Bag In Cobalt And Ochre — On-body bag detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/bags/bagsPrismFoldCrossbodyBagInCobaltAndOchre_a01.webp"
+  }
+}
