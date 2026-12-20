@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, price, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "bagsCrescentShellBackpackInInkAndCopper",
+  "styleCode": "DEMO-BAG-0003",
+  "colourSku": "DEMO-BAG-0003-INKCPR",
+  "name": "Crescent Shell Backpack In Ink And Copper",
+  "category": {
+    "department": "Unisex",
+    "major": "Bags",
+    "category": "Backpacks",
+    "subcategory": "Backpacks"
+  },
+  "colour": {
+    "name": "Ink / Copper",
+    "code": "INKCPR",
+    "swatchImage": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_c01.webp"
+  },
+  "price": {
+    "amount": 985,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "The Crescent Shell Backpack explores the meeting of sculptural geometry and utilitarian construction. A single burnished copper calfskin crescent sweeps from the shoulder of the rounded midnight-ink technical nylon body towards the opposite lower corner, tracing an asymmetric, softly padded contour. A discreet curved zip follows the inner edge of the leather panel, while a dual-pull top zip opens into a lined main compartment. Adjustable padded shoulder straps and a short top handle offer versatile carry. Style with architectural tailoring, compact knits or fluid trousers to contrast the sculptural leather surface with the matte nylon ground.",
+  "details": {
+    "Colour": "Midnight ink navy / burnished copper brown",
+    "Composition [Outer]": "100% Nylon and 100% Calf Leather (illustrative)",
+    "Composition [Lining]": "Taupe-grey polyester microfibre (illustrative)",
+    "Composition [Straps]": "Padded nylon straps with nylon webbing (illustrative)",
+    "Fabric": "Dense matte technical nylon; smooth semi-matte grained calf leather crescent",
+    "Silhouette": "Rounded asymmetric tapered dome with a broad structured base and curved front panel",
+    "Construction": "One integrated sculptural raised calf leather crescent sweeping from upper left around lower front with tapered right tip; tonal topstitching, curved zip channel",
+    "Closure": "Two-way curved top zipper; single curved exterior pocket zip",
+    "Hardware": "Brushed silver-tone rectangular zipper pulls and two rectangular shoulder-strap adjusters",
+    "Exterior": "One curved front zip pocket; plain ink nylon back panel; no external flap",
+    "Interior": "One lined main compartment, one inside zip pocket and one padded slip sleeve (illustrative)",
+    "Carry Options": "Two adjustable padded shoulder straps and one short top loop",
+    "Dimensions [H x W x D]": "40 x 29 x 14 cm (illustrative)",
+    "Weight": "Approx. 920 g (illustrative)",
+    "Shoulder Strap Length": "45–90 cm, adjustable (illustrative)",
+    "Top Handle Drop": "7 cm (illustrative)",
+    "Made in": "Italy (illustrative)",
+    "Model [Height]": "177 cm (illustrative reference only)",
+    "SKU": "DEMO-BAG-0003-INKCPR"
+  },
+  "sizeGuide": {
+    "system": "ONE_SIZE",
+    "availableSizes": [
+      "One Size"
+    ],
+    "dimensions": {
+      "heightCm": 40,
+      "widthCm": 29,
+      "depthCm": 14,
+      "strapMinLengthCm": 45,
+      "strapMaxLengthCm": 90,
+      "topHandleDropCm": 7,
+      "weightGrams": 920
+    },
+    "note": "Illustrative portfolio dimensions and weight. Capacity, fit, durability, hardware and all measurements have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "One Size",
+      "sizeSystem": "ONE_SIZE",
+      "sku": "DEMO-BAG-0003-INKCPR-OS",
+      "colourCode": "INKCPR",
+      "priceAmount": 985,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Wipe nylon with a soft damp cloth; do not soak the leather panel or the lining.",
+    "Dust calf leather gently with a soft dry cloth and use a suitable leather conditioner sparingly after testing on a concealed area.",
+    "Avoid direct heat, prolonged sunlight, solvents and abrasive surfaces.",
+    "Clean metal hardware with a soft dry cloth.",
+    "Store in a breathable dust bag with light stuffing to support the sculptural shape; follow verified manufacturer guidance before cleaning."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store’s return policy.",
+    "note": "Illustrative portfolio policy; the live store’s verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a01.webp",
+    "hoverImage": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen separate individually generated original fashion catalogue photographs; approved a01 fixes the original bag design and a07 defines the fictional model and styling. No collages. Swatch derived from a01.",
+    "qualityNote": "AI-generated original fictional concept photography. Contact-sheet inspection compared the ink nylon body, copper crescent panel, curved front zip, top closure, shoulder straps, and model identity and styling. Minor variations in leather texture, crescent curvature, stitching, zipper pulls and visibility, strap hardware, lighting, bag proportions or opening geometry may remain. Physical specifications and closure functionality are unverified.",
+    "modelStyling": "Original fictional adult East Asian female editorial model, tall slim natural proportions, short straight dark bob, natural skin, and neutral expression. Cool parchment/ecru cropped sculptural wool-blend jacket with angular hem and exaggerated sleeves, muted aubergine high-neck knit, graphite wide pleated tailored trousers, dark oxblood derby shoes. No other accessories. Bag centered on back with both straps or carried on one shoulder in alternate styling. Same warm ivory studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product front three-quarter hero view",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a01.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — Product front three-quarter hero view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear view",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a02.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — Product rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product side profile",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a03.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — Product side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Crescent leather panel and curved pocket zip detail",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a04.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — Crescent leather panel and curved pocket zip detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Open main compartment and interior organisation",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a05.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — Open main compartment and interior organisation",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Padded shoulder strap and adjustment hardware detail",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a06.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — Padded shoulder strap and adjustment hardware detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model rear three-quarter hero view",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a07.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — Model rear three-quarter hero view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a08.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — Model side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a09.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model front three-quarter one-shoulder carry",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a10.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — Model front three-quarter one-shoulder carry",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking rear three-quarter",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a11.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — Model walking rear three-quarter",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model alternate editorial pose",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a12.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — Model alternate editorial pose",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "On-body backpack construction detail",
+      "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a13.webp",
+      "alt": "Crescent Shell Backpack In Ink And Copper — On-body backpack construction detail",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/bags/bagsCrescentShellBackpackInInkAndCopper_a01.webp"
+  }
+}
