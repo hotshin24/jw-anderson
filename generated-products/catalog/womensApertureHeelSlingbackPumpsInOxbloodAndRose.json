@@ -1,0 +1,347 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "womensApertureHeelSlingbackPumpsInOxbloodAndRose",
+  "styleCode": "DEMO-FTW-0010",
+  "colourSku": "DEMO-FTW-0010-OXBROS",
+  "name": "Aperture Heel Slingback Pumps In Oxblood And Rose",
+  "category": {
+    "department": "Women",
+    "major": "Shoes",
+    "category": "Heels",
+    "subcategory": "Pumps"
+  },
+  "colour": {
+    "name": "Oxblood / Rose",
+    "code": "OXBROS",
+    "swatchImage": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_c01.webp"
+  },
+  "price": {
+    "amount": 925,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "An exploration of negative space and asymmetric leatherwork, the Aperture Heel Slingback Pump pairs a polished oxblood calfskin vamp with a broad, dusty-rose leather band sweeping diagonally across the open instep. An elongated, tapered chisel-square toe contrasts with a compact sculptural heel, its broad oxblood block pierced by a softly rounded horizontal aperture. The open heel is secured by a slender adjustable slingback with antique-gold-tone hardware. Fine tonal topstitching, a tan leather lining and a slim dark outsole complete the design. Style with a sculptural wrap skirt or cropped tailored trousers to reveal the engineered heel and contrasting band.",
+  "details": {
+    "Colour": "Deep oxblood / muted dusty rose",
+    "Composition [Outer]": "100% Calf Leather (illustrative)",
+    "Composition [Lining]": "100% Leather, tan (illustrative)",
+    "Composition [Insole]": "Leather-covered cushioned footbed (illustrative)",
+    "Composition [Outsole]": "Dark leather with rubber heel cap and forefoot traction insert (illustrative)",
+    "Composition [Heel]": "Moulded structural heel with oxblood finish and rubber heel cap (illustrative)",
+    "Fabric": "Polished smooth oxblood calfskin complementing matte dusty-rose leather",
+    "Silhouette": "Elongated chisel-square-toe slingback with asymmetric wide contrast instep band, open instep and open back",
+    "Toe Shape": "Long tapered chisel-square toe",
+    "Closure": "Adjustable slim slingback strap",
+    "Hardware": "Small antique-gold-tone buckle on outer slingback strap",
+    "Construction": "Asymmetric cross-instep band framing an open vamp; continuous outer side attachment; open counter; single horizontal rounded aperture through the lateral face of a broad sculptural block heel",
+    "Stitching": "Fine tonal edge topstitching at rose band and slingback",
+    "Heel": "Oxblood aperture block heel with black heel cap",
+    "Heel Height": "5.5 cm (illustrative)",
+    "Sole Height": "Approx. 0.4 cm forefoot (illustrative)",
+    "Outsole": "Slim dark outsole with discrete traction surface and black heel cap (illustrative)",
+    "Fit": "Regular fit; adjustable slingback, elongated chisel toe (illustrative)",
+    "Made in": "Italy",
+    "Model [Wears]": "EU 38 (illustrative reference only)",
+    "Model [Height]": "177 cm (illustrative reference only)",
+    "SKU": "DEMO-FTW-0010-OXBROS"
+  },
+  "careInstructions": [
+    "Remove surface dust with a dry, soft cloth.",
+    "Wipe smooth calf leather gently with a slightly damp cloth; avoid saturating the contrasting matte band or transferring dyes between colours.",
+    "Test compatible leather conditioner on a concealed area before use. Avoid harsh solvent-based polish and detergents.",
+    "Clean the heel aperture, heel cap and outsole with a soft dry cloth. Keep away from water immersion and direct heat.",
+    "Store individually in dust bags with soft tissue to support the toe and slingback strap. Follow verified manufacturer instructions before cleaning."
+  ],
+  "sizeGuide": {
+    "system": "EU",
+    "fit": "Regular fit with adjustable slingback",
+    "availableSizes": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "measurements": [
+      {
+        "size": "35",
+        "recommendedFootLengthCm": 22.0,
+        "illustrativeInternalLengthCm": 23.3,
+        "illustrativeForefootWidthCm": 8.0,
+        "illustrativeHeelHeightCm": 5.5
+      },
+      {
+        "size": "36",
+        "recommendedFootLengthCm": 22.7,
+        "illustrativeInternalLengthCm": 24.0,
+        "illustrativeForefootWidthCm": 8.1,
+        "illustrativeHeelHeightCm": 5.5
+      },
+      {
+        "size": "37",
+        "recommendedFootLengthCm": 23.3,
+        "illustrativeInternalLengthCm": 24.6,
+        "illustrativeForefootWidthCm": 8.2,
+        "illustrativeHeelHeightCm": 5.5
+      },
+      {
+        "size": "38",
+        "recommendedFootLengthCm": 24.0,
+        "illustrativeInternalLengthCm": 25.3,
+        "illustrativeForefootWidthCm": 8.3,
+        "illustrativeHeelHeightCm": 5.5
+      },
+      {
+        "size": "39",
+        "recommendedFootLengthCm": 24.7,
+        "illustrativeInternalLengthCm": 26.0,
+        "illustrativeForefootWidthCm": 8.4,
+        "illustrativeHeelHeightCm": 5.5
+      },
+      {
+        "size": "40",
+        "recommendedFootLengthCm": 25.3,
+        "illustrativeInternalLengthCm": 26.6,
+        "illustrativeForefootWidthCm": 8.6,
+        "illustrativeHeelHeightCm": 5.5
+      },
+      {
+        "size": "41",
+        "recommendedFootLengthCm": 26.0,
+        "illustrativeInternalLengthCm": 27.3,
+        "illustrativeForefootWidthCm": 8.7,
+        "illustrativeHeelHeightCm": 5.5
+      },
+      {
+        "size": "42",
+        "recommendedFootLengthCm": 26.7,
+        "illustrativeInternalLengthCm": 28.0,
+        "illustrativeForefootWidthCm": 8.8,
+        "illustrativeHeelHeightCm": 5.5
+      }
+    ],
+    "note": "Fictional size and last measurements for portfolio demonstration only. Recommended foot length is heel to longest toe; internal length includes illustrative chisel-toe allowance. Actual last, strap fit, structural heel strength and heel stability have not been physically tested."
+  },
+  "variants": [
+    {
+      "size": "35",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0010-OXBROS-35",
+      "colourCode": "OXBROS",
+      "priceAmount": 925,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "36",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0010-OXBROS-36",
+      "colourCode": "OXBROS",
+      "priceAmount": 925,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "37",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0010-OXBROS-37",
+      "colourCode": "OXBROS",
+      "priceAmount": 925,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "38",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0010-OXBROS-38",
+      "colourCode": "OXBROS",
+      "priceAmount": 925,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "39",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0010-OXBROS-39",
+      "colourCode": "OXBROS",
+      "priceAmount": 925,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "40",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0010-OXBROS-40",
+      "colourCode": "OXBROS",
+      "priceAmount": 925,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "41",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0010-OXBROS-41",
+      "colourCode": "OXBROS",
+      "priceAmount": 925,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "42",
+      "sizeSystem": "EU",
+      "sku": "DEMO-FTW-0010-OXBROS-42",
+      "colourCode": "OXBROS",
+      "priceAmount": 925,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a01.webp",
+    "hoverImage": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a07.webp",
+    "generationMethod": "Built-in image generation: thirteen separately generated individual fashion catalogue photographs. Approved a01 defines the product construction and colour; approved a07 establishes the original fictional model identity and styling. No collage crops. Swatch derived from a01.",
+    "qualityNote": "AI-generated original fictional product photography. Contact-sheet inspection checked oxblood and rose colour consistency, chisel-square toe, diagonal band, open slingback, gold-tone buckle, aperture block heel, sole and lining, fictional model identity and identical sage/charcoal styling. Rear product shot is rear three-quarter to show heel construction. Minor variation in proportions, lighting, stitching, aperture contours, buckle visibility and outsole details may remain across generated angles. Materials, dimensions, fitting and structural heel strength have not been physically verified.",
+    "modelStyling": "Original fictional adult female editorial model with medium warm bronze complexion, distinct eyebrows and high cheekbones, sleek centrally parted dark hair gathered into a low neat bun, tall slender natural proportions and a poised restrained expression; dusty sage sleeveless high-neck sculptural top with asymmetric drape/tuck on right shoulder, graphite charcoal A-line wrap midi skirt with angular asymmetric diagonal hem lower on right side. Bare calves; no accessories or socks. Same warm ivory studio."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product outer three-quarter hero view",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a01.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — Product outer three-quarter hero view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear three-quarter heel view",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a02.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — Product rear three-quarter heel view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Elevated front three-quarter view",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a03.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — Elevated front three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Diagonal rose band and leather detail",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a04.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — Diagonal rose band and leather detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Outsole and heel cap view",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a05.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — Outsole and heel cap view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Lateral aperture heel construction detail",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a06.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — Lateral aperture heel construction detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front view",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a07.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — Model front view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter view",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a08.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — Model three-quarter view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a09.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — Model rear view",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a10.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — Model side profile",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a11.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — Model walking",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model alternate editorial pose",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a12.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — Model alternate editorial pose",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "On-foot close-up",
+      "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a13.webp",
+      "alt": "Aperture Heel Slingback Pumps In Oxblood And Rose — On-foot close-up",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/shoes/womensApertureHeelSlingbackPumpsInOxbloodAndRose_a01.webp"
+  }
+}
