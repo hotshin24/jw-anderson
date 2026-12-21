@@ -1,0 +1,275 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "category": {
+    "department": "Unisex",
+    "major": "Accessories",
+    "category": "Hats",
+    "subcategory": "Bucket Hats"
+  },
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "productKey": "accOffsetFoldBucketHatInParchmentAndUltramarine",
+  "styleCode": "DEMO-ACC-0003",
+  "colourSku": "DEMO-ACC-0003-PARULT",
+  "name": "Offset Fold Bucket Hat In Parchment And Ultramarine",
+  "colour": {
+    "name": "Parchment / Ultramarine",
+    "code": "PARULT",
+    "swatchImage": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_c01.webp"
+  },
+  "price": {
+    "amount": 295,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "An exercise in controlled asymmetry, the Offset Fold Bucket Hat pairs softly structured parchment cotton-nylon twill with a saturated ultramarine underside. A single crescent of overlapping fabric rises diagonally across the slanted oval crown, while the asymmetric brim curves upward on one side to reveal a vivid blue flash. Tonal stitched rings and a narrow parchment bound edge articulate the continuous shape without interrupting its clean surface. Balance its architectural proportions with muted greige utility tailoring and wide charcoal trousers.",
+  "details": {
+    "Colour": "Warm light parchment beige / saturated ultramarine blue",
+    "Composition [Outer]": "70% Cotton, 30% Nylon (illustrative)",
+    "Composition [Underbrim]": "100% Cotton (illustrative)",
+    "Composition [Lining]": "100% Cotton (illustrative)",
+    "Fabric": "Dense matte cotton-nylon twill with contrasting ultramarine cotton twill underbrim",
+    "Finish": "Dry-touch, softly structured twill",
+    "Construction": "Slanted oval-topped crown with one diagonal overlapping crescent fold across front, softly asymmetric brim with pronounced upturned left side, parchment bound outer edge",
+    "Stitching": "Tonal topstitching on crown, concentric stitched brim rows, narrow bound edge",
+    "Brim Width": "Approx. 5–7 cm, asymmetric (illustrative)",
+    "Crown Height": "Approx. 9–11 cm, slanted (illustrative)",
+    "Fit": "Regular fit, asymmetric silhouette",
+    "Closure": "Pull-on",
+    "Lining": "Warm-stone cotton lining and parchment inner sweatband (illustrative)",
+    "Made in": "Italy (illustrative)",
+    "Model [Height]": "183 cm (illustrative reference only)",
+    "Model [Wears]": "M (illustrative reference only)",
+    "SKU": "DEMO-ACC-0003-PARULT"
+  },
+  "sizeGuide": {
+    "system": "INT",
+    "availableSizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "measurements": [
+      {
+        "size": "S",
+        "headCircumferenceCm": 56,
+        "crownHeightCmRange": [
+          9,
+          11
+        ],
+        "brimWidthCmRange": [
+          5,
+          7
+        ]
+      },
+      {
+        "size": "M",
+        "headCircumferenceCm": 58,
+        "crownHeightCmRange": [
+          9,
+          11
+        ],
+        "brimWidthCmRange": [
+          5,
+          7
+        ]
+      },
+      {
+        "size": "L",
+        "headCircumferenceCm": 60,
+        "crownHeightCmRange": [
+          9,
+          11
+        ],
+        "brimWidthCmRange": [
+          5,
+          7
+        ]
+      }
+    ],
+    "note": "Illustrative portfolio measurements, not physically measured or fit-tested. Measure around the head where the hat will sit; the brim is intentionally asymmetric."
+  },
+  "variants": [
+    {
+      "size": "S",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0003-PARULT-S",
+      "colourCode": "PARULT",
+      "priceAmount": 295,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "M",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0003-PARULT-M",
+      "colourCode": "PARULT",
+      "priceAmount": 295,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "L",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0003-PARULT-L",
+      "colourCode": "PARULT",
+      "priceAmount": 295,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Spot-clean gently with a soft damp cloth.",
+    "Do not machine wash, bleach or tumble dry.",
+    "Avoid pressing or flattening the sculptural fold.",
+    "Allow to air dry away from direct heat; store supported in its original shape."
+  ],
+  "modelStyling": {
+    "modelIdentity": "Same original fictional androgynous adult East Asian male model as Petrol and Cinnabar: angular face, short choppy dark-black hair, natural skin texture, calm expression.",
+    "styling": "Same warm greige structured high stand-collar cotton jacket with diagonal hidden placket, charcoal wide-leg tailoring and black derby shoes; no distracting accessories.",
+    "note": "AI-generated fictional model and styling reference; height and size are illustrative."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "swatchQuality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a01.webp",
+    "hoverImage": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a07.webp",
+    "generationMethod": "Built-in image generation: 13 independently generated standalone colour-variant photographs guided by corresponding approved Petrol and Cinnabar references, a01 product master and a07 model master. No contact-sheet crops.",
+    "qualityNote": "AI-generated concept photographs may show subtle differences in folds, lighting, stitch spacing and drape between individually generated views."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product front view",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a01.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — Front view showing the slanted crown, diagonal fold and raised ultramarine-lined brim",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear view",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a02.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — Rear view showing asymmetric brim and plain parchment crown construction",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product three-quarter view",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a03.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — Three-quarter view of the diagonal crown overlap and upturned brim",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "High-angle crown and brim view",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a04.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — High-angle view of the oval crown and asymmetric brim outline",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Interior and underbrim view",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a05.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — Inverted hat showing contrasting ultramarine underbrim, cotton lining and bound edge",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Fold, fabric and edge detail",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a06.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — Close-up of parchment twill and layered crown fold with ultramarine underbrim detail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front portrait",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a07.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — Front portrait showing fit, slanted crown and sculptural brim",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter portrait",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a08.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — Three-quarter portrait showing the raised brim and layered crown",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear portrait",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a09.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — Rear portrait showing how the asymmetric hat fits the head",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model side profile",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a10.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — Side portrait showing the upturned brim and crown silhouette",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a11.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — Full-body walking look with greige jacket and charcoal trousers",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model seated editorial portrait",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a12.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — Seated editorial styling highlighting the asymmetric hat",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Hat worn close-up",
+      "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a13.webp",
+      "alt": "Offset Fold Bucket Hat In Parchment And Ultramarine — Close-up of the hat worn, showcasing the crown fold and contrasting underside",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/accessories/accOffsetFoldBucketHatInParchmentAndUltramarine_a01.webp"
+  }
+}
