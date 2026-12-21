@@ -1,0 +1,341 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "productKey": "accEccentricFrameLeatherBeltInOxblood",
+  "styleCode": "DEMO-ACC-0004",
+  "colourSku": "DEMO-ACC-0004-OXB",
+  "name": "Eccentric Frame Leather Belt In Oxblood",
+  "category": {
+    "department": "Unisex",
+    "major": "Accessories",
+    "category": "Belts",
+    "subcategory": "Belt"
+  },
+  "colour": {
+    "name": "Oxblood",
+    "code": "OXB",
+    "swatchImage": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_c01.webp"
+  },
+  "price": {
+    "amount": 425,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "The Eccentric Frame Leather Belt brings the language of small-scale sculpture to a wardrobe staple. A cast satin silver-tone open frame shifts from a broad rounded crescent to a narrow, off-centre arch, juxtaposed with the deep wine character of supple, finely grained oxblood calf leather. The clean, stitched strap is finished with an obliquely cut tail, burnished edges and a single matching leather keeper. Designed to sit beautifully over high-waisted tailoring, it gives a considered focal point to subdued separates.",
+  "details": {
+    "Colour": "Deep oxblood burgundy / satin silver-tone hardware",
+    "Composition [Outer]": "100% Calf Leather (illustrative)",
+    "Composition [Backing]": "100% Calf Leather (illustrative)",
+    "Fabric": "Fine pebble-grain calf leather, semi-matte finish",
+    "Hardware": "Cast brass with satin brushed silver-tone finish (illustrative); single eccentric oval open-frame buckle and hinged prong",
+    "Construction": "Continuous stitched leather strap with angled-cut tail, narrow burnished edges and one matching leather keeper",
+    "Closure": "Single-prong adjustable buckle",
+    "Adjustment": "Five evenly spaced round adjustment holes, 2.5 cm spacing (illustrative)",
+    "Belt Width": "3.5 cm (illustrative)",
+    "Buckle Dimensions": "Approx. 7.5 × 4.8 cm (illustrative)",
+    "Fit": "Adjustable waist or hip fit",
+    "Stitching": "Tonal perimeter stitching",
+    "Made in": "Italy (illustrative)",
+    "Model [Height]": "178 cm (illustrative reference only)",
+    "Model [Wears]": "75 (illustrative reference only)",
+    "SKU": "DEMO-ACC-0004-OXB"
+  },
+  "sizeGuide": {
+    "system": "CM",
+    "availableSizes": [
+      "70",
+      "75",
+      "80",
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "measurements": [
+      {
+        "size": "70",
+        "centreHoleLengthCm": 70,
+        "adjustableCircumferenceCmRange": [
+          65,
+          75
+        ],
+        "beltWidthCm": 3.5
+      },
+      {
+        "size": "75",
+        "centreHoleLengthCm": 75,
+        "adjustableCircumferenceCmRange": [
+          70,
+          80
+        ],
+        "beltWidthCm": 3.5
+      },
+      {
+        "size": "80",
+        "centreHoleLengthCm": 80,
+        "adjustableCircumferenceCmRange": [
+          75,
+          85
+        ],
+        "beltWidthCm": 3.5
+      },
+      {
+        "size": "85",
+        "centreHoleLengthCm": 85,
+        "adjustableCircumferenceCmRange": [
+          80,
+          90
+        ],
+        "beltWidthCm": 3.5
+      },
+      {
+        "size": "90",
+        "centreHoleLengthCm": 90,
+        "adjustableCircumferenceCmRange": [
+          85,
+          95
+        ],
+        "beltWidthCm": 3.5
+      },
+      {
+        "size": "95",
+        "centreHoleLengthCm": 95,
+        "adjustableCircumferenceCmRange": [
+          90,
+          100
+        ],
+        "beltWidthCm": 3.5
+      },
+      {
+        "size": "100",
+        "centreHoleLengthCm": 100,
+        "adjustableCircumferenceCmRange": [
+          95,
+          105
+        ],
+        "beltWidthCm": 3.5
+      }
+    ],
+    "note": "Illustrative portfolio dimensions. Belt size corresponds to the intended distance from the buckle attachment point to the centre adjustment hole, not total strap length. Measure around the desired wearing position; dimensions and fit are not physically tested."
+  },
+  "variants": [
+    {
+      "size": "70",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0004-OXB-70",
+      "colourCode": "OXB",
+      "priceAmount": 425,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "75",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0004-OXB-75",
+      "colourCode": "OXB",
+      "priceAmount": 425,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "80",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0004-OXB-80",
+      "colourCode": "OXB",
+      "priceAmount": 425,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "85",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0004-OXB-85",
+      "colourCode": "OXB",
+      "priceAmount": 425,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "90",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0004-OXB-90",
+      "colourCode": "OXB",
+      "priceAmount": 425,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "95",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0004-OXB-95",
+      "colourCode": "OXB",
+      "priceAmount": 425,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "100",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0004-OXB-100",
+      "colourCode": "OXB",
+      "priceAmount": 425,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Wipe gently with a soft, dry cloth.",
+    "Avoid prolonged contact with water, heat, oils, perfumes or harsh solvents.",
+    "Do not machine wash or immerse.",
+    "Store flat or loosely rolled in a dust bag; protect the metal finish from abrasion."
+  ],
+  "modelStyling": {
+    "modelIdentity": "Original fictional adult fashion model with deep ebony-brown complexion, angular cheekbones, short cropped platinum hair, natural skin texture and restrained editorial expression.",
+    "styling": "Muted pale smoky-lilac sleeveless high-neck fine rib knit tucked into high-waisted charcoal pleated wide-leg tailored trousers and minimal black leather square-toe shoes. No distracting jewellery or accessories.",
+    "note": "AI-generated fictional model and styling reference; height and size are illustrative."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "swatchQuality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a01.webp",
+    "hoverImage": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a07.webp",
+    "generationMethod": "Built-in image generation: 13 independently generated standalone photographs guided by approved a01 product master and a07 model master; no contact-sheet crops.",
+    "qualityNote": "AI-generated concept photography; minor variations in buckle reflection, leather folds, stitch spacing and visible hole positions may occur across separately generated views. Physical buckle mechanism and fit have not been prototyped."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product front view",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a01.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Front product view of the continuous oxblood belt and eccentric brushed silver-tone frame buckle",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear view",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a02.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Rear view of the continuous stitched oxblood leather strap",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product three-quarter view",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a03.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Three-quarter product view revealing buckle profile and sculptural cast frame",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Buckle detail",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a04.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Close-up of the asymmetric crescent frame, prong and brushed metal finish",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Leather and adjustment detail",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a05.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Close-up of the grained leather, angled strap tip, sizing holes and tonal stitching",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Unfastened buckle and hinge detail",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a06.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Close-up of the unfastened buckle hinge attachment and stitched leather keeper",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front portrait",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a07.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Front portrait showing the belt fastened at the waist with charcoal tailoring",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter portrait",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a08.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Three-quarter portrait showing the belt at the waist and the asymmetric buckle",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a09.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Rear view showing the belt across the trousers waistband",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model side view",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a10.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Side profile showing the fit and thickness of the belt",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a11.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Full-body walking look with lilac knit, charcoal trousers and oxblood belt",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model editorial pose",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a12.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Alternative editorial styling emphasizing the belt at the waist",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Belt worn close-up",
+      "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a13.webp",
+      "alt": "Eccentric Frame Leather Belt In Oxblood — Close-up showing the belt’s brushed silver-tone hardware and grained leather when worn",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/accessories/accEccentricFrameLeatherBeltInOxblood_a01.webp"
+  }
+}
