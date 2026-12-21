@@ -232,8 +232,9 @@
     "accDenimBucketHatInWashedAubergine",
     "accOffsetFoldBucketHatInPetrolAndCinnabar",
     "accOffsetFoldBucketHatInParchmentAndUltramarine",
-    "accEccentricFrameLeatherBeltInOxblood"
+    "accEccentricFrameLeatherBeltInOxblood",
+    "accEccentricFrameLeatherBeltInVerdigris"
   ],
-  "completedProductCount": 74,
-  "remainingProductCount": 8
+  "completedProductCount": 75,
+  "remainingProductCount": 7
 }
