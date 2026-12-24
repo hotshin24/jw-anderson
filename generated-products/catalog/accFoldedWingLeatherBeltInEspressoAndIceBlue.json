@@ -1,0 +1,348 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "productKey": "accFoldedWingLeatherBeltInEspressoAndIceBlue",
+  "styleCode": "DEMO-ACC-0005",
+  "colourSku": "DEMO-ACC-0005-ESPICE",
+  "name": "Folded Wing Leather Belt In Espresso And Ice Blue",
+  "category": {
+    "department": "Unisex",
+    "major": "Accessories",
+    "category": "Belts",
+    "subcategory": "Belt"
+  },
+  "colour": {
+    "name": "Espresso And Ice Blue",
+    "code": "ESPICE",
+    "swatchImage": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_c01.webp"
+  },
+  "price": {
+    "amount": 495,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "The Folded Wing Leather Belt draws on the precision of origami to create an asymmetric waist accent. A rich espresso-brown calf leather strap broadens into a sculptural curved wing, lifting at one edge to reveal a sharply defined triangle in cool ice blue. The compact antique-brass rectangular buckle warms the contrast, while tonal stitches, a pointed adjustable tail and a single leather keeper refine the silhouette. A clean back strap balances the expressive front. Style it against an ivory draped shirt and fluid aubergine tailoring for an unexpected interplay of warm and cool colour.",
+  "details": {
+    "Colour": "Warm medium-deep espresso brown / muted pale ice blue / satin antique brass",
+    "Composition [Outer]": "100% Calf Leather (illustrative)",
+    "Composition [Backing]": "100% Calf Leather (illustrative)",
+    "Fabric": "Smooth fine-grain matte calf leather, contrasting ice-blue leather fold",
+    "Hardware": "Cast brass with satin antique-brass finish (illustrative); softly rounded rectangular single-prong frame",
+    "Construction": "Continuous stitched espresso brown strap, widened asymmetric curved front wing with a single turned-back ice-blue triangular layer; pointed adjustable tail and one matching leather keeper",
+    "Closure": "Adjustable single-prong buckle (illustrative)",
+    "Adjustment": "Five round adjustment holes, nominal 2.5 cm spacing (illustrative)",
+    "Belt Width": "Approx. 4 cm at back and sides; up to 7 cm at folded wing (illustrative)",
+    "Buckle Dimensions": "Approx. 4.5 × 5 cm (illustrative)",
+    "Fit": "Adjustable waist or hip fit; expanded front panel",
+    "Stitching": "Tonal espresso perimeter stitching; ice-blue fold has matching ice-blue stitch line",
+    "Made in": "Italy (illustrative)",
+    "Model [Height]": "184 cm (illustrative reference only)",
+    "Model [Wears]": "80 (illustrative reference only)",
+    "SKU": "DEMO-ACC-0005-ESPICE"
+  },
+  "sizeGuide": {
+    "system": "CM",
+    "availableSizes": [
+      "70",
+      "75",
+      "80",
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "measurements": [
+      {
+        "size": "70",
+        "centreHoleLengthCm": 70,
+        "adjustableCircumferenceCmRange": [
+          65,
+          75
+        ],
+        "beltWidthCm": 4.0,
+        "maximumWingWidthCm": 7.0
+      },
+      {
+        "size": "75",
+        "centreHoleLengthCm": 75,
+        "adjustableCircumferenceCmRange": [
+          70,
+          80
+        ],
+        "beltWidthCm": 4.0,
+        "maximumWingWidthCm": 7.0
+      },
+      {
+        "size": "80",
+        "centreHoleLengthCm": 80,
+        "adjustableCircumferenceCmRange": [
+          75,
+          85
+        ],
+        "beltWidthCm": 4.0,
+        "maximumWingWidthCm": 7.0
+      },
+      {
+        "size": "85",
+        "centreHoleLengthCm": 85,
+        "adjustableCircumferenceCmRange": [
+          80,
+          90
+        ],
+        "beltWidthCm": 4.0,
+        "maximumWingWidthCm": 7.0
+      },
+      {
+        "size": "90",
+        "centreHoleLengthCm": 90,
+        "adjustableCircumferenceCmRange": [
+          85,
+          95
+        ],
+        "beltWidthCm": 4.0,
+        "maximumWingWidthCm": 7.0
+      },
+      {
+        "size": "95",
+        "centreHoleLengthCm": 95,
+        "adjustableCircumferenceCmRange": [
+          90,
+          100
+        ],
+        "beltWidthCm": 4.0,
+        "maximumWingWidthCm": 7.0
+      },
+      {
+        "size": "100",
+        "centreHoleLengthCm": 100,
+        "adjustableCircumferenceCmRange": [
+          95,
+          105
+        ],
+        "beltWidthCm": 4.0,
+        "maximumWingWidthCm": 7.0
+      }
+    ],
+    "note": "Illustrative portfolio dimensions, not measured or fit-tested. Belt size corresponds to the intended distance from buckle attachment point to centre adjustment hole, not total strap length. Measure the intended wearing position. Expanded wing is designed to lie over the waist."
+  },
+  "variants": [
+    {
+      "size": "70",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0005-ESPICE-70",
+      "colourCode": "ESPICE",
+      "priceAmount": 495,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "75",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0005-ESPICE-75",
+      "colourCode": "ESPICE",
+      "priceAmount": 495,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "80",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0005-ESPICE-80",
+      "colourCode": "ESPICE",
+      "priceAmount": 495,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "85",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0005-ESPICE-85",
+      "colourCode": "ESPICE",
+      "priceAmount": 495,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "90",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0005-ESPICE-90",
+      "colourCode": "ESPICE",
+      "priceAmount": 495,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "95",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0005-ESPICE-95",
+      "colourCode": "ESPICE",
+      "priceAmount": 495,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "100",
+      "sizeSystem": "CM",
+      "sku": "DEMO-ACC-0005-ESPICE-100",
+      "colourCode": "ESPICE",
+      "priceAmount": 495,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Wipe gently with a clean, soft, dry cloth.",
+    "Avoid prolonged contact with water, direct sunlight, heat, oils, perfumes and solvents.",
+    "Do not immerse or machine wash.",
+    "Store flat or loosely rolled in a dust bag; avoid compressing the folded wing or scratching the brass hardware."
+  ],
+  "modelStyling": {
+    "modelIdentity": "Same fictional adult androgynous male model as Ink And Saffron, warm olive complexion, angular cheekbones, chin-length dark espresso centre-parted hair, clean-shaven, natural skin texture.",
+    "styling": "Unchanged ivory crinkled high-neck draped long-sleeve silk shirt, deep aubergine pleated fluid wide-leg tailoring and ink-black leather square-toe shoes. No jewellery.",
+    "note": "AI-generated fictional model and styling reference; measurements are illustrative."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "swatchQuality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a01.webp",
+    "hoverImage": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a07.webp",
+    "generationMethod": "Built-in image generation: 13 independently generated standalone colour-variant photographs, each guided by the corresponding approved Ink And Saffron reference and Espresso And Ice Blue a01 product / a07 model master where applicable. No contact-sheet crops.",
+    "qualityNote": "Original AI-generated concept photography. Minor differences in reflected hardware, visible hole positions, stitching and drape may occur across independently generated views. Buckle mechanism, materials, measurements and fit are not physically prototyped or verified."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product front view",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a01.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Front product view of the espresso-brown belt, single ice-blue folded wing and antique-brass rectangular buckle",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product rear view",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a02.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Rear product view of the clean continuous stitched espresso-brown leather strap",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product three-quarter view",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a03.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Three-quarter product view of the folded triangular wing, buckle and pointed tail",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Folded wing and buckle detail",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a04.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Close-up of the ice-blue triangular reverse fold, curved espresso-brown wing and brushed brass rectangular buckle",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Leather and adjustment detail",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a05.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Close-up of the pointed espresso-brown strap tail, round adjustment holes, perimeter stitching and single keeper",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Interior buckle and fold detail",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a06.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Reverse interior close-up of the stitched espresso-brown facing, buckle attachment and folded wing edge",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front full-length",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a07.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Straight-on full-length portrait with the belt worn over aubergine tailoring and an ivory draped shirt",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter portrait",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a08.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Three-quarter model portrait showing the fold and antique-brass buckle at the waist",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a09.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Rear model portrait showing the clean stitched espresso-brown belt across the waistband",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model side view",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a10.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Side profile showing the belt thickness and folded wing near the front",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a11.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Full-body walking pose showing the belt, ivory silk shirt and fluid aubergine trousers",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model editorial pose",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a12.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Alternative editorial pose showing the asymmetric front wing at the waist",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Belt worn close-up",
+      "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a13.webp",
+      "alt": "Folded Wing Leather Belt In Espresso And Ice Blue — Close-up of the folded ice-blue panel, brass buckle, espresso-brown keeper and pointed tail when worn",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/accessories/accFoldedWingLeatherBeltInEspressoAndIceBlue_a01.webp"
+  }
+}
