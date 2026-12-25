@@ -1,0 +1,262 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "accCrescentCuffLeatherGlovesInSlateAndPersimmon",
+  "styleCode": "DEMO-ACC-0007",
+  "colourSku": "DEMO-ACC-0007-SLTPER",
+  "name": "Crescent Cuff Leather Gloves In Slate And Persimmon",
+  "category": {
+    "department": "Unisex",
+    "major": "Accessories",
+    "category": "Gloves",
+    "subcategory": "Leather Gloves"
+  },
+  "colour": {
+    "name": "Slate And Persimmon",
+    "code": "SLTPER",
+    "swatchImage": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_c01.webp"
+  },
+  "price": {
+    "amount": 495,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "An exploration of sculptural tension, these five-finger gloves pair supple, fine-grained slate lamb leather with a vivid persimmon suede facing. The tapered wrist opens into a dramatically flared gauntlet, its soft crescent fold sweeping diagonally across the back of each cuff. Mirrored construction creates a balanced pair, while the curved wrist seam, discreet tonal edge stitching and smooth palm preserve a considered, wearable form. Style with architectural short sleeves or a cropped jacket to reveal the contrasting cuff and its unexpected profile.",
+  "details": {
+    "Colour": "Slate blue-grey / persimmon orange",
+    "Composition [Outer]": "100% Lamb Leather (illustrative)",
+    "Composition [Contrast Facing]": "100% Lamb Suede (illustrative)",
+    "Composition [Lining]": "100% Silk (illustrative)",
+    "Finish": "Fine-grain matte leather and velvety suede",
+    "Construction": "Mirrored five-finger gloves; curved wrist seam; sculptural flared gauntlet with a single folded-back crescent facing and curved thumb gusset",
+    "Closure": "Pull-on",
+    "Length [Size M]": "33 cm including cuff (illustrative)",
+    "Cuff Extension [Size M]": "13 cm (illustrative)",
+    "Cuff Opening Circumference [Size M]": "33 cm (illustrative)",
+    "Fit": "Close-fitting hand and wrist with an exaggerated flared cuff",
+    "Stitching": "Tonal double curved wrist seam; discreet tonal edge stitching",
+    "Hardware": "None",
+    "Made in": "Italy (illustrative)",
+    "Model [Height]": "178 cm (illustrative reference only)",
+    "Model [Wears]": "M (illustrative reference only)",
+    "SKU": "DEMO-ACC-0007-SLTPER"
+  },
+  "sizeGuide": {
+    "system": "INT",
+    "availableSizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "measurements": [
+      {
+        "size": "S",
+        "handCircumferenceCm": 19,
+        "gloveLengthCm": 32,
+        "cuffExtensionCm": 12,
+        "cuffOpeningCircumferenceCm": 31
+      },
+      {
+        "size": "M",
+        "handCircumferenceCm": 21,
+        "gloveLengthCm": 33,
+        "cuffExtensionCm": 13,
+        "cuffOpeningCircumferenceCm": 33
+      },
+      {
+        "size": "L",
+        "handCircumferenceCm": 23,
+        "gloveLengthCm": 34,
+        "cuffExtensionCm": 14,
+        "cuffOpeningCircumferenceCm": 35
+      }
+    ],
+    "note": "Fictional illustrative portfolio dimensions; not physically measured or fit-tested. Hand circumference is a body measurement around the widest part of the hand, excluding the thumb. Glove length includes cuff; cuff extension is measured from the wrist seam to the longest opening edge."
+  },
+  "variants": [
+    {
+      "size": "S",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0007-SLTPER-S",
+      "colourCode": "SLTPER",
+      "priceAmount": 495,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "M",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0007-SLTPER-M",
+      "colourCode": "SLTPER",
+      "priceAmount": 495,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "L",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0007-SLTPER-L",
+      "colourCode": "SLTPER",
+      "priceAmount": 495,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Wipe the leather gently with a soft, dry cloth.",
+    "Brush suede gently with a suitable suede brush; avoid rubbing the contrasting colours together when wet.",
+    "Avoid moisture, direct heat and prolonged sunlight.",
+    "Store flat in a breathable dust bag, supporting the sculptural cuff.",
+    "Specialist leather and suede cleaning only. Do not machine wash."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a01.webp",
+    "hoverImage": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a07.webp",
+    "generationMethod": "Built-in image generation: 13 independent standalone reference-guided photographs, with approved a01 product and a07 model masters used where applicable. No contact-sheet crops.",
+    "qualityNote": "All 13 independent final photographs visually compared with a01 and a07. Mirrored crescent suede facing, flared cuff construction, slate leather colour, persimmon facing, model and wardrobe visually match the reference concept. a04, a07 and a12 regenerated to correct fold orientation and visibility. Minor variations in individual stitches, cuff proportions, leather texture, facial details and drape are possible; this concept is not physically prototyped, measured or fit-tested.",
+    "modelStyling": "Structured smoked aubergine short-sleeve wool top with angular sleeves and asymmetric hem; high-waisted stone-taupe wide tailored trousers; dark espresso square-toe ankle boots. Bare forearm gap above slate and persimmon crescent cuffs; no jewellery.",
+    "swatchQuality": 85
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Dorsal view, matching pair",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a01.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Mirrored slate leather gloves with flared persimmon crescent cuffs",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Palm view, matching pair",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a02.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Smooth slate palms and flared cuff backs with orange facing visible at the openings",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Three-quarter product view",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a03.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Angled pair showing the sculptural crescent folds and gauntlet volume",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Crescent cuff detail",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a04.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Close-up of the sweeping persimmon suede fold and rounded cuff opening",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Leather grain and curved seam detail",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a05.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Fine-grain slate leather, curved tonal wrist seam and suede contrast",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Cuff opening and facing detail",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a06.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Open gauntlet showing the orange suede facing and dark interior",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a07.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Full-length front view styled with an aubergine top, taupe trousers and slate crescent gloves",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a08.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Three-quarter full-length portrait with mirrored crescent cuffs visible",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a09.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Full-length rear view showing smooth slate glove backs and cuff shape",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model side",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a10.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Side portrait highlighting the flared cuff profile and crescent fold",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a11.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Full-length walking portrait with sculptural cuffs moving naturally",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model editorial portrait",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a12.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Waist-up editorial pose showing both persimmon crescent cuffs",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Worn glove detail",
+      "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a13.webp",
+      "alt": "Crescent Cuff Leather Gloves In Slate And Persimmon — Close-up of both gloves showing the orange suede folds and curved wrist seams",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/accessories/accCrescentCuffLeatherGlovesInSlateAndPersimmon_a01.webp"
+  },
+  "modelStyling": {
+    "modelIdentity": "Fictional adult female runway model with deep warm brown skin, close-cropped honey-blonde textured hair, strong cheekbones, natural skin texture and composed editorial expression.",
+    "styling": "Structured smoked aubergine short-sleeve wool top with angular sleeves and asymmetric hem; high-waisted stone-taupe wide tailored trousers; dark espresso square-toe ankle boots. Bare forearm gap above slate and persimmon crescent cuffs; no jewellery.",
+    "note": "AI-generated fictional model and styling; measurements are illustrative only."
+  }
+}
