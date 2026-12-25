@@ -1,0 +1,224 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "productKey": "accOffsetKeyholeRibKnitMufflerInPineAndApricot",
+  "styleCode": "DEMO-ACC-0006",
+  "colourSku": "DEMO-ACC-0006-PINAPR",
+  "name": "Offset Keyhole Rib Knit Muffler In Pine And Apricot",
+  "category": {
+    "department": "Unisex",
+    "major": "Accessories",
+    "category": "Scarves",
+    "subcategory": "Muffler"
+  },
+  "colour": {
+    "name": "Pine And Apricot",
+    "code": "PINAPR",
+    "swatchImage": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_c01.webp"
+  },
+  "price": {
+    "amount": 365,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "The Offset Keyhole Rib Knit Muffler juxtaposes a deep pine ground with a soft apricot terminal, bringing a graphic register to winter layering. The dense wool-cashmere rib follows an elongated asymmetrical silhouette, narrowing towards one end and widening into a rounded rectangular keyhole panel at the other. A slanted junction between the two colours accentuates the contrast in scale. Thread the tapered end through the single bound slot to form a sculptural crossed loop without knots or hardware. The distinctive warm-cool palette works particularly well against mushroom-toned wool tailoring and charcoal trousers.",
+  "details": {
+    "Colour": "Deep cool pine green / muted warm light apricot",
+    "Composition": "90% Wool, 10% Cashmere (illustrative)",
+    "Fabric": "Medium-gauge dense two-by-two lengthwise rib knit (illustrative)",
+    "Construction": "Continuous asymmetric rib-knit body; one broad rounded rectangular terminal with bound vertical through-slot, opposite tapered terminal; diagonal colour transition",
+    "Closure": "Pull-through self-fastening keyhole; no hardware",
+    "Finish": "Bound slot edge, clean knitted terminal edges; no fringe",
+    "Silhouette": "Asymmetric sculptural loop with a narrowed free tail",
+    "Fit": "One size, adjustable drape through keyhole",
+    "Dimensions": "Approx. 150 cm total length; 25 cm body and broad terminal width; 13 cm tapered tip width; 13 cm slot length; 30 cm apricot terminal length (illustrative)",
+    "Made in": "Italy (illustrative)",
+    "Model [Height]": "177 cm (illustrative reference only)",
+    "Model [Wears]": "OS (illustrative reference only)",
+    "SKU": "DEMO-ACC-0006-PINAPR"
+  },
+  "sizeGuide": {
+    "system": "OS",
+    "availableSizes": [
+      "OS"
+    ],
+    "measurements": [
+      {
+        "size": "OS",
+        "lengthCm": 150,
+        "bodyWidthCm": 25,
+        "broadTerminalWidthCm": 25,
+        "taperedTipWidthCm": 13,
+        "keyholeLengthCm": 13,
+        "apricotTerminalLengthCm": 30
+      }
+    ],
+    "note": "Illustrative portfolio dimensions, not measured or fit-tested. The keyhole is intended to accommodate the narrowed end; physical stretch, clearance and wearability have not been verified."
+  },
+  "variants": [
+    {
+      "size": "OS",
+      "sizeSystem": "OS",
+      "sku": "DEMO-ACC-0006-PINAPR-OS",
+      "colourCode": "PINAPR",
+      "priceAmount": 365,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Specialist dry clean recommended for the proposed wool-cashmere blend.",
+    "Do not bleach or tumble dry.",
+    "Reshape gently and dry flat if hand washing is approved on the final care label.",
+    "Store folded, avoiding prolonged tension at the keyhole."
+  ],
+  "modelStyling": {
+    "modelIdentity": "Same fictional adult East Asian woman as Aubergine And Celadon, raven-black pixie haircut with asymmetric fringe, warm light-medium complexion, angular cheekbones and natural skin texture.",
+    "styling": "Unchanged mushroom taupe longline collarless wool jacket, slate-charcoal wide-leg trousers and black square-toe boots; no jewellery. Narrow pine tail threaded through the broad apricot terminal slot.",
+    "note": "AI-generated fictional model and styling reference; measurements are illustrative."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "swatchQuality": 85,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a01.webp",
+    "hoverImage": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a07.webp",
+    "generationMethod": "Built-in image generation: 13 independent standalone reference-guided colour-variant photographs. Each uses the corresponding first-colour photograph and approved new a01 product / a06 threaded product / a07 model master(s) where applicable. No contact-sheet crops.",
+    "qualityNote": "All 13 independent final photographs visually compared with the matching Aubergine And Celadon references using an internal contact sheet. The single bound keyhole, rounded terminal, opposing tapered tail, diagonal transition, continuous rib structure, styling, model identity and wearing configuration are consistent. Minor differences in individual stitches, relative proportions, facial details and drape are possible with independent AI-generation; proposed knit material, measurements, physical construction and fit have not been verified."
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Product front view",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a01.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Full flat front view of the pine rib-knit muffler, tapered tail and broad apricot keyhole terminal",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product reverse view",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a02.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Reverse view with the single vertical keyhole and diagonal two-tone transition",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Product three-quarter view",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a03.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Angled view of the curved scarf body and asymmetric terminal widths",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Keyhole construction detail",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a04.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Close-up of the bound vertical slot, rounded apricot terminal and diagonal colour boundary",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Tapered terminal detail",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a05.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Close-up of the pine rib knit and clean narrowed tip",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Threaded product view",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a06.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Product alone arranged with the tapered pine tail passed through the apricot keyhole",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model front full-length",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a07.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Front full-length portrait with the threaded muffler over a mushroom taupe jacket and charcoal trousers",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model three-quarter portrait",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a08.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Angled model portrait showing the crossed knit folds and contrasting terminal",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model rear view",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a09.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Back portrait showing the layered pine rib-knit loop across the neck",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model side view",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a10.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Side profile showing the thickness of the loop and the threaded terminal",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a11.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Full-length walking pose with the threaded scarf styled over collarless tailoring",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model editorial pose",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a12.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Alternative editorial portrait emphasising the asymmetric arrangement and colour contrast",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Muffler worn close-up",
+      "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a13.webp",
+      "alt": "Offset Keyhole Rib Knit Muffler In Pine And Apricot — Close-up of the broad apricot keyhole terminal, narrow pine tail and sculptural crossed folds",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/accessories/accOffsetKeyholeRibKnitMufflerInPineAndApricot_a01.webp"
+  }
+}
