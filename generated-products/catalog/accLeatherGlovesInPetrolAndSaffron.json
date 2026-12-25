@@ -1,0 +1,257 @@
+{
+  "schemaVersion": "1.0",
+  "status": "PORTFOLIO_DEMO",
+  "disclaimer": "Original AI-generated concept product and model imagery. All specifications, materials, measurements, prices, origin and fitting references are fictional portfolio data, not verified manufacturer claims. Not a JW Anderson product.",
+  "productKey": "accLeatherGlovesInPetrolAndSaffron",
+  "styleCode": "DEMO-ACC-0002",
+  "colourSku": "DEMO-ACC-0002-PETSAF",
+  "name": "Leather Gloves In Petrol And Saffron",
+  "category": {
+    "department": "Unisex",
+    "major": "Accessories",
+    "category": "Gloves",
+    "subcategory": "Leather Gloves"
+  },
+  "colour": {
+    "name": "Petrol And Saffron",
+    "code": "PETSAF",
+    "swatchImage": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_c01.webp"
+  },
+  "price": {
+    "amount": 250,
+    "currency": "USD",
+    "type": "DEMO_REGULAR_PRICE"
+  },
+  "description": "A considered contrast of texture and colour, these pull-on leather gloves are rendered in deep petrol-blue lambskin and finished with a saffron rib-knit wool cuff. Fine-grain leather frames a clean five-finger silhouette, with three understated tonal stitch lines drawing the eye along the back of the hand. A curved thumb gusset and smooth palm preserve the original construction, while the soft wool lining and contrasting cuffs lend an unexpected warmth to the palette. Wear them with charcoal outerwear and washed indigo denim, allowing the saturated cuffs to punctuate the look.",
+  "details": {
+    "Colour": "Deep muted petrol blue / saffron gold",
+    "Composition [Outer]": "100% Lamb Leather (illustrative)",
+    "Composition [Lining]": "100% Wool (illustrative)",
+    "Composition [Cuffs]": "100% Wool (illustrative)",
+    "Finish": "Fine-grain leather with tonal stitching",
+    "Construction": "Five-finger glove with thumb gusset and rib-knit cuff",
+    "Closure": "Pull-on",
+    "Length [Size M]": "25 cm including cuff (illustrative)",
+    "Exposed Cuff Length": "2 cm (illustrative)",
+    "Fit": "Regular fit",
+    "Made in": "Vietnam (illustrative)",
+    "Model [Wears]": "M (illustrative reference only)",
+    "SKU": "DEMO-ACC-0002-PETSAF",
+    "Stitching": "Three tonal backhand stitch details; matching petrol edge seams",
+    "Hardware": "None",
+    "Model [Height]": "183 cm (illustrative reference only)"
+  },
+  "sizeGuide": {
+    "system": "INT",
+    "availableSizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "measurements": [
+      {
+        "size": "S",
+        "handCircumferenceCm": 19,
+        "gloveLengthCm": 24,
+        "exposedCuffLengthCm": 2
+      },
+      {
+        "size": "M",
+        "handCircumferenceCm": 21,
+        "gloveLengthCm": 25,
+        "exposedCuffLengthCm": 2
+      },
+      {
+        "size": "L",
+        "handCircumferenceCm": 23,
+        "gloveLengthCm": 26,
+        "exposedCuffLengthCm": 2
+      }
+    ],
+    "note": "Illustrative portfolio dimensions, not measured or fit-tested. Hand circumference is a body measurement; glove length includes the knitted cuff. Measure around the widest part of the dominant hand, excluding the thumb."
+  },
+  "variants": [
+    {
+      "size": "S",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0002-PETSAF-S",
+      "colourCode": "PETSAF",
+      "priceAmount": 250,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "M",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0002-PETSAF-M",
+      "colourCode": "PETSAF",
+      "priceAmount": 250,
+      "currency": "USD",
+      "inventoryQuantity": null
+    },
+    {
+      "size": "L",
+      "sizeSystem": "INT",
+      "sku": "DEMO-ACC-0002-PETSAF-L",
+      "colourCode": "PETSAF",
+      "priceAmount": 250,
+      "currency": "USD",
+      "inventoryQuantity": null
+    }
+  ],
+  "careInstructions": [
+    "Gently wipe the leather with a soft, dry cloth.",
+    "Avoid soaking, direct heat and prolonged sunlight.",
+    "Reshape gently after wear and store flat in a dry place.",
+    "Use a specialist leather cleaner when necessary. Do not machine wash."
+  ],
+  "shippingAndReturns": {
+    "shipping": "Delivery options and charges are displayed at checkout based on the selected destination.",
+    "returns": "Eligible items may be returned within 14 days of delivery subject to the store's return policy.",
+    "note": "Illustrative portfolio policy; the live store's verified policies must take precedence."
+  },
+  "imageSpecification": {
+    "format": "WEBP",
+    "quality": 88,
+    "galleryCount": 13,
+    "productOnlyCount": 6,
+    "modelWearCount": 7,
+    "swatchCount": 1,
+    "primaryImage": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a01.webp",
+    "hoverImage": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a07.webp",
+    "generationMethod": "Built-in image generation: 13 independent standalone reference-guided colour-variant photographs, each guided by the corresponding original Dark Brown photograph and approved new a01 product / a07 model masters where applicable. No contact-sheet crops.",
+    "qualityNote": "All 13 independently generated final photographs visually compared with the corresponding Dark Brown original photographs and with a01 and a07 masters. Five-finger glove geometry, backhand stitch details, smooth palm, thumb gusset, ribbed cuffs, material colours, model and wardrobe visually match the reference concept. Minor variations in leather grain, stitch line length, cuff exposure, pose, facial details and hand proportions are possible; this is not physically prototyped, measured or fit-tested.",
+    "modelStyling": "Unchanged boxy charcoal work jacket, ivory rib-knit crew neck, relaxed indigo denim and black leather shoes, warm-grey editorial studio. Gloves in deep petrol leather with saffron wool cuffs.",
+    "swatchQuality": 85
+  },
+  "images": [
+    {
+      "position": 1,
+      "role": "PRIMARY",
+      "view": "Pair of gloves, back view",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a01.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Pair of petrol blue leather gloves with three backhand stitch lines and contrasting saffron knit cuffs",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 2,
+      "role": "PRODUCT_DETAIL",
+      "view": "Single glove, back view",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a02.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Single glove viewed from the back, showing three tonal stitch details and rib-knit cuff",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 3,
+      "role": "PRODUCT_DETAIL",
+      "view": "Single glove, palm view",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a03.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Single glove palm view with smooth petrol leather and curved thumb gusset",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 4,
+      "role": "PRODUCT_DETAIL",
+      "view": "Side profile and edge seam",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a04.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Side profile showing the leather edge seam and saffron cuff",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 5,
+      "role": "PRODUCT_DETAIL",
+      "view": "Rib-knit cuff and lining",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a05.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Close-up of saffron wool rib cuff and matching interior lining with petrol leather edge",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 6,
+      "role": "PRODUCT_DETAIL",
+      "view": "Leather grain and decorative stitching detail",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a06.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Macro of the petrol leather grain and three tonal backhand stitch details",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 7,
+      "role": "MODEL_WEAR",
+      "view": "Model wearing gloves, front portrait",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a07.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Front model portrait wearing both petrol and saffron gloves over charcoal jacket and indigo denim",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 8,
+      "role": "MODEL_WEAR",
+      "view": "Model adjusting cuff",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a08.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Three-quarter portrait as model adjusts the contrasting cuff",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 9,
+      "role": "MODEL_WEAR",
+      "view": "Model showing palm fit",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a09.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Front model portrait showing the smooth glove palm and thumb gusset",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 10,
+      "role": "MODEL_WEAR",
+      "view": "Model touching jacket front",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a10.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Alternate portrait holding the jacket front with a gloved hand",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 11,
+      "role": "MODEL_WEAR",
+      "view": "Model seated",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a11.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Seated editorial portrait with both gloves visible",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 12,
+      "role": "MODEL_WEAR",
+      "view": "Model walking",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a12.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Full-length walking portrait with the gloves worn over relaxed denim styling",
+      "width": 700,
+      "height": 880
+    },
+    {
+      "position": 13,
+      "role": "MODEL_WEAR",
+      "view": "Gloves worn close-up",
+      "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a13.webp",
+      "alt": "Leather Gloves In Petrol And Saffron — Close-up of both gloves worn, showing tonal backhand stitching and saffron cuffs",
+      "width": 700,
+      "height": 880
+    }
+  ],
+  "swatch": {
+    "path": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_c01.webp",
+    "width": 75,
+    "height": 95,
+    "source": "images/generated-products/accessories/accLeatherGlovesInPetrolAndSaffron_a01.webp"
+  },
+  "modelStyling": {
+    "modelIdentity": "Same fictional adult slender clean-shaven male model as Dark Brown, medium-length wavy dark chestnut hair, light skin with freckles, angular features and natural skin texture.",
+    "styling": "Unchanged boxy charcoal work jacket, ivory rib-knit crew neck, relaxed indigo denim and black leather shoes, warm-grey editorial studio. Gloves in deep petrol leather with saffron wool cuffs.",
+    "note": "AI-generated fictional model and styling; measurements are illustrative only."
+  }
+}
